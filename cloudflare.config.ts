@@ -10,8 +10,8 @@ export default defineConfig({
 		entrypoint: "./worker/index.ts",
 		// 公開先。自分のアカウントに反映するときは、自分の持っているドメインに替えるか、この行を消す
 		domains: ["grants.kojok.dev"],
-		// 独自のドメインで公開する前に試すための住所。検索には出さない (public/_headers)
-		workersDev: true,
+		// 公開は上のドメインだけで行い、workers.dev では開けないようにする (アカウントの名前が住所に入る)
+		workersDev: false,
 		previewUrls: false,
 		// 自前の記録 (console.log) だけを残す。呼び出しごとの自動の記録 (invocation logs) と traces には、IP (cf-connecting-ip) などの要求の情報が入りうるので止める
 		observability: {

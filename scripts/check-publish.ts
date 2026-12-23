@@ -1,5 +1,4 @@
 // 反映の前の確認。反映先のアカウントが未設定のとき、仮の値のまま公開しようとしたときに止める。pnpm run deploy が先に走らせる
-// --trial (pnpm run deploy:trial) は、作者が workers.dev で試すあいだだけ使う。仮の値は知らせるだけで止めない (アカウントの未設定は止める)
 // --account は、アカウントだけを確かめる (scripts/put-winners.sh --remote が使う)
 import { readFileSync } from "node:fs";
 
@@ -30,7 +29,6 @@ if (import.meta.main) {
 	if (process.argv.includes("--account")) process.exit(0);
 
 	const problems = termsProblems(JSON.parse(readFileSync(new URL("../public/data/programs.jsonld", import.meta.url), "utf8")));
-	const trial = process.argv.includes("--trial");
-	for (const p of problems) console.error(`${trial ? "試用のため続けます (公開はできません)" : "公開できません"}: ${p}`);
-	if (problems.length > 0 && !trial) process.exit(1);
+	for (const p of problems) console.error(`公開できません: ${p}`);
+	if (problems.length > 0) process.exit(1);
 }

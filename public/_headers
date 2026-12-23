@@ -1,4 +1,4 @@
-# 作者が試すための workers.dev は検索に出さない (公開は独自のドメインで行う)
+# workers.dev は閉じている (cloudflare.config.ts の workersDev)。開けて試すときも検索には出さない
 https://:worker.:account.workers.dev/*
   X-Robots-Tag: noindex
 
