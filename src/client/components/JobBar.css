@@ -4,6 +4,8 @@
 .jobs~.org{margin-left:0}
 .jobs~.dr-word{margin-left:0}
 .jobs svg,.jobs .wait-spin{flex:none;color:#1c2f6b}
+/* 帯の高さ (40px) を変えない大きさ */
+.jobs-kt{width:35px;height:36px;margin:0 -2px 0 -4px}
 .jobs .wait-spin{width:16px;height:16px;box-sizing:border-box}
 .top .jobs span,.top .jobs a{display:inline;min-height:0;white-space:nowrap}
 /* 下書きの画面の帯は、狭い幅でリンクを 1 行に広げるので、知らせの中では戻す */
@@ -36,5 +38,7 @@
 .jobs-more{min-height:44px}
 .jobs-pop{left:8px;right:8px;top:calc(100% + 4px);width:auto}
 }
+/* 1 行に入らない幅では、文を折り返して、画面から横にはみ出さないようにする */
+@media (max-width:760px){.top .jobs>.jobs-x,.top .jobs>a:not(.btn){min-width:0;white-space:normal;word-break:auto-phrase}}
 @media (max-width:760px){.top:has(.jobs)>.brand,.top:has(.jobs)>.org,.top:has(.jobs)>nav>*{min-height:44px}.dr-top:has(.jobs){padding-bottom:0}}
 @media print{.jobs{display:none!important}}

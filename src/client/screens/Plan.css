@@ -45,6 +45,8 @@
 /* 狭い幅では「入力」「修正」「閉じる」を指で押せる高さにする */
 @media (max-width:760px){.pl-in{min-height:40px}.pl-need>span+.pl-in{margin-top:-8px}.t .pl-more{border-bottom:0;padding-bottom:0}}
 /* 選んでいるあいだ */
+/* 見出しの左にキャラクターを置く */
+.pl-now{display:flex;align-items:flex-end;gap:20px;margin-top:-8px}.pl-now .pl-h1{min-width:0;padding-bottom:20px}
 .pl-wait{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:48px;align-items:start}
 .pl-live{display:flex;flex-direction:column;gap:6px}
 .pl-grp{font-size:13px;font-weight:700;color:#4a5672;margin-top:16px;padding-bottom:4px;border-bottom:1px solid #d9dfe9}
@@ -56,3 +58,4 @@
 .pl-nm{font-weight:700;font-size:15px}
 .pl-rs{grid-column:2}
 @media (max-width:900px){.pl-wait{grid-template-columns:1fr;gap:32px}}
+@media (max-width:760px){.pl-now{gap:14px;margin-top:0}.pl-now .pl-h1{padding-bottom:10px}.pl-kt{width:72px;height:93px}}

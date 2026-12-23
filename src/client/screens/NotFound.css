@@ -1,3 +1,5 @@
-.nf-paper{gap:24px}
+.nf-paper{flex-direction:row;align-items:center;gap:36px}
+.nf-main{min-width:0;display:flex;flex-direction:column;gap:24px}
 .nf-lead{margin:8px 0 0;font-size:15px;line-height:1.8}
 .nf-go{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){.nf-paper{flex-direction:column;align-items:flex-start;gap:16px}.nf-kt{width:91px;height:100px}}

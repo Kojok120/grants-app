@@ -2,6 +2,7 @@
 // 読んだページは確定、団体の情報・事業と実績は確認前。届いた行の中身だけから描くので、答え直しで空に戻れば表示も戻る
 import type { ReadHpPreview, ReadHpResponse } from "../../shared/api.ts";
 import type { ProgressWith } from "../api.ts";
+import { Kintaro } from "../components/Kintaro.tsx";
 import { Check, Skeleton } from "../components/Wait.tsx";
 import { hpRows, shortUrl } from "../hpWait.ts";
 
@@ -26,7 +27,8 @@ export function HpLive({ progress, done = false }: { progress: ProgressWith<Read
 	const works = activities.length + track.length;
 	return (
 		<div class="mn-side">
-			<section class="mn-sheet mn-live" aria-label="読み取った内容">
+			{!done && <Kintaro pose="search" class="mn-look" />}
+			<section class={done ? "mn-sheet mn-live" : "mn-sheet mn-live has-kt"} aria-label="読み取った内容">
 				<h2 class="mn-live-h">読み取った内容</h2>
 				{!done && <p class="sub mn-live-sub">読み取った内容がホームページの記載と合っているかを自動で確かめてから、次の画面に表示します。</p>}
 				<h3 class="mn-grp">読んだページ{pages.length > 0 && `（${pages.length}ページ）`}</h3>

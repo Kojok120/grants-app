@@ -1,0 +1,6 @@
+/* キャラクター。大きさと場所は、置く側の CSS で決める */
+.kt{display:block;flex:none}
+.kt.is-search{transform-origin:50% 100%;animation:kt-look 2.4s ease-in-out infinite}
+@keyframes kt-look{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){.kt.is-search{animation:none}}
+@media print{.kt{display:none}}

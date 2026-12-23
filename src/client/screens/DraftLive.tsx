@@ -3,6 +3,7 @@
 import type { ComponentChildren } from "preact";
 import type { DraftPreview } from "../../shared/api.ts";
 import type { ProgressWith } from "../api.ts";
+import { Kintaro } from "../components/Kintaro.tsx";
 import { Announce, Check, Elapsed, Skeleton, Spinner } from "../components/Wait.tsx";
 import { draftWaitView } from "../draftWait.ts";
 import type { StepState } from "../wait.ts";
@@ -43,15 +44,18 @@ export function DraftWait({ startedAt, progress, takes, onCancel, aside }: WaitP
 			<main class="desk dr-desk">
 				<article class="dr-paper" tabIndex={-1} aria-label="応募書類の下書き（作成中）">
 					<Announce text={v.announce} />
-					<div class="dr-status">
-						<Spinner />
-						<strong>{v.now}</strong>
-						<button type="button" class="btn btn2 dr-small" onClick={onCancel}>
-							中止する
-						</button>
-						<span class="dr-status-2">
-							{v.count && `${v.count}　`}経過 <Elapsed startedAt={startedAt} />
-						</span>
+					<div class="dr-now">
+						<Kintaro pose="write" class="dr-kt" />
+						<div class="dr-status">
+							<Spinner />
+							<strong>{v.now}</strong>
+							<button type="button" class="btn btn2 dr-small" onClick={onCancel}>
+								中止する
+							</button>
+							<span class="dr-status-2">
+								{v.count && `${v.count}　`}経過 <Elapsed startedAt={startedAt} />
+							</span>
+						</div>
 					</div>
 					<p class="sub dr-note">
 						書き終えた項目から表示します。{takes}。ほかの画面を見ていても、作成は続きます。このタブを閉じるか、ページを再読み込みすると、作成は中止されます。団体の情報だけでは書けない数字や名前は、下書きの中に黄色で示します。

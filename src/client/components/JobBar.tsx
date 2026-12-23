@@ -7,6 +7,7 @@ import { noticesFor, noticeSummary, type Notice } from "../notices.ts";
 import { href, type Route } from "../router.ts";
 import { useSampleTrial } from "../store.ts";
 import { HpAsk } from "./HpAsk.tsx";
+import { Kintaro } from "./Kintaro.tsx";
 import { Announce, Check, Elapsed, Spinner } from "./Wait.tsx";
 import "./JobBar.css";
 
@@ -54,7 +55,7 @@ export function JobBar({ route }: { route: Route }) {
 				<div class={one && one.state !== "running" ? "jobs is-end" : "jobs"} ref={box}>
 					{one ? (
 						<>
-							<Mark n={one} />
+							{isNewDraft(one) ? <Kintaro pose="done" class="jobs-kt" /> : <Mark n={one} />}
 							{one.state === "running" ? (
 								<>
 									<a href={href(one.to)}>{one.text}</a>
@@ -99,6 +100,9 @@ export function JobBar({ route }: { route: Route }) {
 		</>
 	);
 }
+
+/** 下書きができた知らせ。1 件だけのときは、印の代わりにキャラクターを出す */
+const isNewDraft = (n: Notice): boolean => n.kind === "draft" && n.state === "done";
 
 const Mark = ({ n }: { n: Notice }) => (n.state === "running" ? <Spinner /> : n.state === "done" ? <Check /> : null);
 

@@ -3,6 +3,7 @@
 import type { RankPreview } from "../../shared/api.ts";
 import type { CandidateFilter } from "../../shared/catalog.ts";
 import type { ProgressWith } from "../api.ts";
+import { Kintaro } from "../components/Kintaro.tsx";
 import { Skeleton, WaitPanel } from "../components/Wait.tsx";
 import { findProgram } from "../data.ts";
 import { filterText, picksDone, rankWaitView } from "../rankWait.ts";
@@ -22,9 +23,12 @@ export function PlanWait({ startedAt, progress, takes, onCancel }: PlanWaitProps
 	});
 	return (
 		<>
-			<h1 class="pl-h1" tabIndex={-1}>
-				おすすめの制度を選んでいます
-			</h1>
+			<div class="pl-now">
+				<Kintaro pose="search" class="pl-kt" />
+				<h1 class="pl-h1" tabIndex={-1}>
+					おすすめの制度を選んでいます
+				</h1>
+			</div>
 			<div class="pl-wait">
 				<WaitPanel view={rankWaitView(progress)} startedAt={startedAt} takes={takes} closing="ほかの画面を見ていても、制度選びは続きます。このタブを閉じるか、ページを再読み込みすると、制度選びは中止されます。" onCancel={onCancel} />
 				<section class="pl-live" aria-label="途中の結果">

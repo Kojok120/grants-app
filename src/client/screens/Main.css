@@ -19,8 +19,14 @@
 .mn-error{margin:8px 0 0;padding:10px 16px;border-left:4px solid #fff;background:rgba(255,255,255,.12)}
 .mn-stopped{margin:8px 0 0}
 .mn-host{font-size:15px;color:rgba(255,255,255,.85);overflow-wrap:anywhere}
-.mn-side{overflow:hidden;padding:0 48px}
+.mn-side{position:relative;overflow:hidden;padding:0 48px}
 .mn-sheet{margin-top:56px;max-width:540px;box-sizing:border-box;height:calc(100vh - 164px);min-height:480px;overflow:hidden;background:#fff;padding:44px 46px 0;box-shadow:0 0 0 1px #c3ccdb,0 1px 3px rgba(23,32,46,.12)}
+/* 紙の上の端から顔を出すキャラクターの分、紙を下げる。高さの下限も同じだけ減らし、低い画面で左の欄を下へ動かさない */
+.mn-sheet.has-kt{position:relative;margin-top:106px;height:calc(100vh - 214px);min-height:430px}
+/* 右の端からの位置。紙は 540px より広がらないので、広い画面では紙の右の端に合わせる */
+.mn-peek{position:absolute;top:14px;right:max(104px,calc(100% - 582px))}
+/* 読み取りの途中。全身の絵を紙の後ろに置き、胸から下を紙で隠す。顔の位置は .mn-peek と揃える */
+.mn-look{position:absolute;top:12px;right:max(131px,calc(100% - 555px));width:98px;height:126px}
 .mn-ex-title{margin:10px 0 18px;font-size:20px}
 .mn-ex-src{margin:10px 0 26px}
 .mn-ex-h{margin:0 0 8px;font-size:20px}
@@ -31,6 +37,7 @@
 .is-reading .mn-lead{align-items:flex-start;padding-top:0;padding-bottom:0}
 .is-reading .mn-in{position:sticky;top:60px;box-sizing:border-box;min-height:calc(100vh - 108px);padding:40px 0;justify-content:center}
 .mn-live{display:flex;flex-direction:column;gap:6px;height:auto;min-height:calc(100vh - 164px);padding-bottom:28px;margin-bottom:32px}
+.mn-live.has-kt{height:auto;min-height:calc(100vh - 214px)}
 .mn-live-h{font-size:18px;line-height:1.7}
 .mn-live-sub{margin:0}
 .mn-grp{font-size:13px;font-weight:700;color:#4a5672;margin-top:16px;padding-bottom:4px;border-bottom:1px solid #d9dfe9}
@@ -50,4 +57,5 @@
 .mn-works li{padding:6px 0;font-size:14px;line-height:1.6;border-bottom:1px solid #eef2f8}
 /* 狭い画面では、例を途中で切らず、黄色の空欄が入る 1 段落目までを出す (切ると、説明にある黄色の部分が 1 つも見えない) */
 @media (max-width:900px){.mn-hero{display:block;min-height:0}.mn-lead{padding:24px 20px 32px}.mn-in{gap:24px}.mn-h1,.mn-h1.is-wait{font-size:clamp(24px,7.4vw,30px)}.mn-sub{font-size:15px;line-height:1.7}.mn-url{flex-direction:column}.mn-url input{min-height:44px}.mn-side{padding:0 16px}.mn-sheet{height:auto;min-height:0;margin:28px 0;padding:28px 24px}.mn-ex-p{display:none}
+.mn-sheet.has-kt{height:auto;min-height:0;margin-top:91px}.mn-peek{top:20px;right:max(34px,calc(100% - 538px));width:112px;height:71px}.mn-look{top:19px;right:max(55px,calc(100% - 517px));width:75px;height:97px}
 .is-reading .mn-lead{padding:36px 20px 40px}.is-reading .mn-in{position:static;min-height:0;padding:0}.mn-live{height:auto;min-height:0;padding-bottom:28px}}

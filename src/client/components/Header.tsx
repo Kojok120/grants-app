@@ -2,6 +2,7 @@ import { orgLabel } from "../../shared/profile.ts";
 import type { Route } from "../router.ts";
 import { useProfile } from "../store.ts";
 import { JobBar } from "./JobBar.tsx";
+import { KinMark } from "./Kintaro.tsx";
 
 const NAV = [
 	{ name: "plan", label: "おすすめの制度", to: "/plan" },
@@ -16,8 +17,10 @@ export function Header({ route, showOrg = true }: { route: Route; showOrg?: bool
 	const org = orgLabel(p) ?? "団体の情報";
 	return (
 		<header class="top">
-			<a class="brand" href="/">
-				助成金太郎
+			<a class="brand" href="/" aria-label="助成金太郎">
+				助成
+				<KinMark />
+				太郎
 			</a>
 			<nav aria-label="メニュー">
 				{NAV.map((n) =>
