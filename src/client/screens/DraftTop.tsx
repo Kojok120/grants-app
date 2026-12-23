@@ -25,7 +25,7 @@ export function DraftTop({ id, creating }: { id: string; creating: boolean }) {
 	const profile = useProfile();
 	const saved = useDraft(profile, id);
 	return (
-		<header class="dr-top">
+		<header class="dr-top" data-kt-top data-kt-stage>
 			<a href={p ? href({ name: "detail", id }) : "/search"}>
 				<svg aria-hidden="true" width="8" height="13" viewBox="0 0 8 13" fill="none" stroke="currentColor" stroke-width="1.8">
 					<path d="M7 1 1.5 6.5 7 12" />

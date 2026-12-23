@@ -18,7 +18,8 @@ export const HpRead = ({ res: { pages, fields, activities, track } }: { res: Rea
 	<HpLive progress={{ stage: "verify", content: { pages, provisional: { fields, activities, track } } }} done />
 );
 
-export function HpLive({ progress, done = false }: { progress: ProgressWith<ReadHpPreview> | null; done?: boolean }) {
+/** away: 走る姿が出ているあいだ、止まった絵を隠す */
+export function HpLive({ progress, done = false, away = false }: { progress: ProgressWith<ReadHpPreview> | null; done?: boolean; away?: boolean }) {
 	const pages = progress?.content?.pages ?? [];
 	const { fields = {}, activities = [], track = [] } = progress?.content?.provisional ?? {};
 	const reading = progress === null || progress.stage === "fetch";
@@ -27,8 +28,8 @@ export function HpLive({ progress, done = false }: { progress: ProgressWith<Read
 	const works = activities.length + track.length;
 	return (
 		<div class="mn-side">
-			{!done && <Kintaro pose="search" class="mn-look" />}
-			<section class={done ? "mn-sheet mn-live" : "mn-sheet mn-live has-kt"} aria-label="読み取った内容">
+			{!done && <Kintaro pose="search" class="mn-look" away={away} />}
+			<section class={done ? "mn-sheet mn-live" : "mn-sheet mn-live has-kt"} aria-label="読み取った内容" data-kt="sheet">
 				<h2 class="mn-live-h">読み取った内容</h2>
 				{!done && <p class="sub mn-live-sub">読み取った内容がホームページの記載と合っているかを自動で確かめてから、次の画面に表示します。</p>}
 				<h3 class="mn-grp">読んだページ{pages.length > 0 && `（${pages.length}ページ）`}</h3>
@@ -51,7 +52,7 @@ export function HpLive({ progress, done = false }: { progress: ProgressWith<Read
 				<h3 class="mn-grp">読み取った団体の情報{!done && "（確認前）"}</h3>
 				<dl class="mn-kv">
 					{hpRows(fields).map((r, i) => (
-						<div key={r.label}>
+						<div key={r.label} data-kt="row" data-kt-state={r.status === "waiting" ? "waiting" : "done"}>
 							<dt>{r.label}</dt>
 							{r.status === "waiting" ? (
 								<dd key="waiting">

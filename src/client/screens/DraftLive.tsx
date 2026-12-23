@@ -1,9 +1,11 @@
 // 下書きを作っているあいだの画面。目次に印を付け、書き終えた節から本文を出す (どれも確認前)。
 // 届いた行の中身だけから描くので、答え直しで空に戻れば表示も戻る。最後の結果が届くと Draft.tsx が書類に置き換える
 import type { ComponentChildren } from "preact";
+import { useState } from "preact/hooks";
 import type { DraftPreview } from "../../shared/api.ts";
 import type { ProgressWith } from "../api.ts";
 import { Kintaro } from "../components/Kintaro.tsx";
+import { useKintaro } from "../components/useKintaro.ts";
 import { Announce, Check, Elapsed, Skeleton, Spinner } from "../components/Wait.tsx";
 import { draftWaitView } from "../draftWait.ts";
 import type { StepState } from "../wait.ts";
@@ -22,6 +24,9 @@ interface WaitProps {
 
 export function DraftWait({ startedAt, progress, takes, onCancel, aside }: WaitProps) {
 	const v = draftWaitView(progress);
+	const kt = useKintaro("draft");
+	/** まだ書いていない所。動きを出すときは、走る姿が線を引く */
+	const blank = (key: string, widths: readonly number[]) => (kt.moving ? <PencilLines item={key} single={widths.length === 1} /> : <Skeleton widths={widths} />);
 	return (
 		<>
 			<nav class="dr-toc" aria-label="目次">
@@ -42,10 +47,10 @@ export function DraftWait({ startedAt, progress, takes, onCancel, aside }: WaitP
 				</div>
 			</nav>
 			<main class="desk dr-desk">
-				<article class="dr-paper" tabIndex={-1} aria-label="応募書類の下書き（作成中）">
+				<article class="dr-paper" tabIndex={-1} aria-label="応募書類の下書き（作成中）" data-kt-stage>
 					<Announce text={v.announce} />
 					<div class="dr-now">
-						<Kintaro pose="write" class="dr-kt" />
+						{!kt.moving && <Kintaro pose="write" class="dr-kt" />}
 						<div class="dr-status">
 							<Spinner />
 							<strong>{v.now}</strong>
@@ -64,20 +69,20 @@ export function DraftWait({ startedAt, progress, takes, onCancel, aside }: WaitP
 						<strong>表示しているのは、確認前の文です。</strong>すべて書き終えると、数字・名前・出典を自動で確かめて、完成した下書きに切り替わります。
 					</p>
 					<section class="dr-head">
-						<div>
+						<div data-kt="item" data-kt-key="title" data-kt-state={v.title === null ? "waiting" : "done"}>
 							<div class="dr-lab">応募内容のタイトル（確認前）</div>
 							{v.title === null ? (
-								<Skeleton widths={[70]} />
+								blank("title", [70])
 							) : (
 								<p class="dr-h wait-new">
 									<DocText text={v.title} />
 								</p>
 							)}
 						</div>
-						<div>
+						<div data-kt="item" data-kt-key="summary" data-kt-state={v.summary === null ? "waiting" : "done"}>
 							<div class="dr-lab">応募内容のサマリー（確認前）</div>
 							{v.summary === null ? (
-								<Skeleton widths={[96, 90, 50]} />
+								blank("summary", [96, 90, 50])
 							) : (
 								<p class="dr-doc wait-new">
 									<DocText text={v.summary} />
@@ -88,7 +93,7 @@ export function DraftWait({ startedAt, progress, takes, onCancel, aside }: WaitP
 					{v.sections.map(
 						(s, i) =>
 							s.state !== "todo" && (
-								<section key={s.key} class="dr-sec">
+								<section key={s.key} class="dr-sec" data-kt="item" data-kt-key={s.key} data-kt-state={s.section ? "done" : "waiting"}>
 									<h2 class="dr-h">
 										{i + 1}　{s.heading}
 									</h2>
@@ -99,16 +104,33 @@ export function DraftWait({ startedAt, progress, takes, onCancel, aside }: WaitP
 											</p>
 										))
 									) : (
-										<div>
-											<Skeleton widths={[96, 88, 92, 40]} />
-										</div>
+										<div>{blank(s.key, [96, 88, 92, 40])}</div>
 									)}
 								</section>
 							),
 					)}
+					<div class="kt-layer" ref={kt.layer} aria-hidden="true" />
 				</article>
 			</main>
 			{aside}
 		</>
+	);
+}
+
+/** 線の幅 (%)。最後の線は、段落の終わりらしく短くする */
+const LINE_WIDTHS = [97, 92, 95, 90];
+const LINE_WIDTHS_PHONE = [...LINE_WIDTHS, 96];
+const LAST_LINE = 46;
+
+/** 走る姿が線を引く所。引いた長さは kintaro/sceneDraft.ts が入れる */
+function PencilLines({ item, single }: { item: string; single: boolean }) {
+	const [phone] = useState(() => matchMedia("(max-width:760px)").matches);
+	const widths = single ? LINE_WIDTHS.slice(0, 1) : [...(phone ? LINE_WIDTHS_PHONE : LINE_WIDTHS).slice(0, -1), LAST_LINE];
+	return (
+		<div class="dr-lines" aria-hidden="true">
+			{widths.map((w, i) => (
+				<span key={i} data-kt="line" data-kt-key={item} style={{ width: `${w}%` }} />
+			))}
+		</div>
 	);
 }

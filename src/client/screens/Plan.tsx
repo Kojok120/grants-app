@@ -102,7 +102,7 @@ export function Plan() {
 		);
 	};
 	return (
-		<main class="desk" ref={box} aria-busy={saved.status === "loading"}>
+		<main class="desk" ref={box} aria-busy={saved.status === "loading"} data-kt-stage={state.status === "running" ? "" : undefined}>
 			<article class="paper wide">{body()}</article>
 		</main>
 	);

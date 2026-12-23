@@ -25,6 +25,8 @@
 .mn-sheet.has-kt{position:relative;margin-top:106px;height:calc(100vh - 214px);min-height:430px}
 /* 右の端からの位置。紙は 540px より広がらないので、広い画面では紙の右の端に合わせる */
 .mn-peek{position:absolute;top:14px;right:max(104px,calc(100% - 582px))}
+/* 押すと走る。走っているあいだは書類の裏に隠れる */
+.mn-peek.is-live{cursor:pointer;transition:transform .5s ease-out}.mn-peek.is-down{transform:translateY(110%)}
 /* 読み取りの途中。全身の絵を紙の後ろに置き、胸から下を紙で隠す。顔の位置は .mn-peek と揃える */
 .mn-look{position:absolute;top:12px;right:max(131px,calc(100% - 555px));width:98px;height:126px}
 .mn-ex-title{margin:10px 0 18px;font-size:20px}

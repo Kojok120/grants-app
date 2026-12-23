@@ -16,7 +16,7 @@ export function Header({ route, showOrg = true }: { route: Route; showOrg?: bool
 	// 見本の団体には「（架空）」を付ける
 	const org = orgLabel(p) ?? "団体の情報";
 	return (
-		<header class="top">
+		<header class="top" data-kt-top data-kt-stage>
 			<a class="brand" href="/" aria-label="助成金太郎">
 				助成
 				<KinMark />

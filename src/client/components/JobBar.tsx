@@ -1,24 +1,45 @@
 // 上の帯の中の知らせ。ほかの画面を見ているあいだの、AI の処理の進み具合と、終わったことを出す。
 // 1 件ならそのまま、2 件以上なら件数を出し、押すと一覧を開く。何を出すかは notices.ts
-import { useEffect, useRef, useState } from "preact/hooks";
+import { useEffect, useLayoutEffect, useRef, useState } from "preact/hooks";
 import { findProgram } from "../data.ts";
 import { acceptHp, hpJob, useJobStatuses } from "../jobs.ts";
-import { noticesFor, noticeSummary, type Notice } from "../notices.ts";
+import { newDrafts, noticesFor, noticeSummary, type JobStatus, type Notice } from "../notices.ts";
 import { href, type Route } from "../router.ts";
 import { useSampleTrial } from "../store.ts";
 import { HpAsk } from "./HpAsk.tsx";
 import { Kintaro } from "./Kintaro.tsx";
+import { useKintaro } from "./useKintaro.ts";
 import { Announce, Check, Elapsed, Spinner } from "./Wait.tsx";
 import "./JobBar.css";
 
 const POP_ID = "job-pop";
 
+/** 前からある、できた下書きの知らせ。画面を移って帯が作り直されても残るよう、部品の外に置く (知らせのキャラクターを二度走らせない) */
+let knownDrafts: ReadonlySet<string> = new Set();
+
+/** 「下書きができました」が、新しく届いて 1 件だけで出ているか。真のあいだ、キャラクターが走ってきて知らせに入る */
+function useArrival(jobs: readonly JobStatus[], one: Notice | undefined): boolean {
+	const [key, setKey] = useState<string | null>(null);
+	const shown = one && isNewDraft(one) ? one : null;
+	useLayoutEffect(() => {
+		const { fresh, next } = newDrafts(jobs, knownDrafts);
+		knownDrafts = next;
+		if (shown && fresh.some((j) => j.programId === shown.programId && j.sample === shown.sample)) setKey(shown.key);
+		// 知らせが消えるか、ほかの知らせとまとまったら終わり。また 1 件に戻っても走らない
+		else if (key !== null && key !== shown?.key) setKey(null);
+	});
+	return shown !== null && key === shown.key;
+}
+
 export function JobBar({ route }: { route: Route }) {
-	const list = noticesFor(useJobStatuses(), route, useSampleTrial() !== null);
+	const jobs = useJobStatuses();
+	const list = noticesFor(jobs, route, useSampleTrial() !== null);
 	const [open, setOpen] = useState(false);
 	const box = useRef<HTMLDivElement>(null);
 	const opener = useRef<HTMLButtonElement>(null);
 	const one = list.length === 1 ? list[0] : undefined;
+	const arrived = useArrival(jobs, one);
+	const kt = useKintaro("notice", { on: arrived, startsAway: true });
 	// 開くものが無くなったら (知らせを見た・置き換えた) 閉じておく。次の知らせで勝手に開かないように
 	const canOpen = list.length > 1 || one?.asks === true;
 	const shown = open && canOpen;
@@ -52,10 +73,10 @@ export function JobBar({ route }: { route: Route }) {
 		<>
 			<Announce text={said} />
 			{list.length > 0 && (
-				<div class={one && one.state !== "running" ? "jobs is-end" : "jobs"} ref={box}>
+				<div class={`jobs${one && one.state !== "running" ? " is-end" : ""}${kt.moving ? " is-new" : ""}`} ref={box}>
 					{one ? (
 						<>
-							{isNewDraft(one) ? <Kintaro pose="done" class="jobs-kt" /> : <Mark n={one} />}
+							{isNewDraft(one) ? <Kintaro pose="done" class="jobs-kt" away={kt.away} /> : <Mark n={one} />}
 							{one.state === "running" ? (
 								<>
 									<a href={href(one.to)}>{one.text}</a>
@@ -97,6 +118,7 @@ export function JobBar({ route }: { route: Route }) {
 					)}
 				</div>
 			)}
+			{kt.moving && <div class="kt-layer" ref={kt.layer} aria-hidden="true" />}
 		</>
 	);
 }

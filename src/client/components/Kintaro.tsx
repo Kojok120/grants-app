@@ -1,23 +1,14 @@
 // 案内役のキャラクター (鉛筆をかついだ金太郎) と、題字の中の印「金」。
 // どれも飾りなので読み上げない。出す所と出さない所は限ってあり、読む所 (結果の一覧・制度の詳細・下書きの本文) には出さない。
-// 髪が紺なので、紺の地に直に置かない
+// 髪が紺なので、紺の地に直に置かない。走る姿 (useKintaro.ts) が画面にいるあいだは away で隠す
 import type { ComponentChildren } from "preact";
+import { BIB, BIB_TOP, BROWS, CHEEK, CREAM, FACE, HAIR, HAPPY_EYES, INK, KIN, MOUTH, PENCIL, RED, RED_DARK, SKIN, SMILE, TEXT_LINE, TUFT } from "./kintaroShapes.ts";
 import "./Kintaro.css";
-
-const INK = "#1B2233";
-const SKIN = "#F6BE98";
-const CHEEK = "#EC8468";
-const RED = "#D63A2B";
-const RED_DARK = "#A92A1E";
-const CREAM = "#FFF6E6";
-const MOUTH = "#8E2C22";
-/** 紙に書いた文字の線 */
-const TEXT_LINE = "#8D99B3";
 
 /** 「金」の字。書体に頼らず線で描く。x・y は左上、size は 1 辺 */
 const Kin = ({ x, y, size, color, width }: { x: number; y: number; size: number; color: string; width: number }) => (
 	<g transform={`translate(${x} ${y}) scale(${size / 24})`} fill="none" stroke={color} stroke-width={width} stroke-linecap="round" stroke-linejoin="round">
-		<path d="M12 2.2 2.6 9.6M12 2.2l9.4 7.4M7.4 10.6h9.2M4.8 15h14.4M12 10.6v11M7.4 17.3l1.3 2.3M16.6 17.3l-1.3 2.3M3 21.8h18" />
+		<path d={KIN} />
 	</g>
 );
 
@@ -52,23 +43,23 @@ const EYES = {
 			<OpenEye x={73} dx={-1.5} dy={3} r={3.3} />
 		</>
 	),
-	happy: () => <path d="M41 54c2-6 10-6 12 0M67 54c2-6 10-6 12 0" fill="none" stroke={INK} stroke-width="3.2" stroke-linecap="round" />,
+	happy: () => <path d={HAPPY_EYES} fill="none" stroke={INK} stroke-width="3.2" stroke-linecap="round" />,
 	/** 片方は虫めがねに隠れる */
 	one: () => <OpenEye x={47} dx={1} />,
 };
 
 const MOUTHS = {
-	smile: () => <path d="M53 64c3 5.5 11 5.5 14 0z" fill={MOUTH} stroke={INK} stroke-width="2" stroke-linejoin="round" />,
+	smile: () => <path d={SMILE} fill={MOUTH} stroke={INK} stroke-width="2" stroke-linejoin="round" />,
 	shut: () => <path d="M55 66c3 2.4 7 2.4 10 0" fill="none" stroke={INK} stroke-width="2.6" stroke-linecap="round" />,
 	round: () => <circle cx="60" cy="67" r="3" fill={MOUTH} stroke={INK} stroke-width="1.6" />,
 };
 
 const Head = ({ eyes, mouth }: { eyes: keyof typeof EYES; mouth: keyof typeof MOUTHS }) => (
 	<>
-		<path d="M60 7C33 7 18 25 18 48v18c0 4 2 6 6 6h72c4 0 6-2 6-6V48C102 25 87 7 60 7z" fill={INK} />
-		<path d="M28 35h64v17c0 18-14 28-32 28S28 70 28 52z" fill={SKIN} />
-		<path d="M60 8v-5M55 9l-4-4M65 9l4-4" stroke={INK} stroke-width="3.4" stroke-linecap="round" />
-		<path d="M40 43c3-2 8-2.2 11-.6M80 43c-3-2-8-2.2-11-.6" fill="none" stroke={INK} stroke-width="4.2" stroke-linecap="round" />
+		<path d={HAIR} fill={INK} />
+		<path d={FACE} fill={SKIN} />
+		<path d={TUFT} stroke={INK} stroke-width="3.4" stroke-linecap="round" />
+		<path d={BROWS} fill="none" stroke={INK} stroke-width="4.2" stroke-linecap="round" />
 		{EYES[eyes]()}
 		<ellipse cx="38" cy="63" rx="5.6" ry="4.4" fill={CHEEK} />
 		<ellipse cx="82" cy="63" rx="5.6" ry="4.4" fill={CHEEK} />
@@ -82,8 +73,8 @@ const Legs = () => <path d="M49 112v14M71 112v14" stroke={SKIN} stroke-width="13
 const Body = () => (
 	<>
 		<rect x="38" y="74" width="44" height="46" rx="18" fill={SKIN} />
-		<path d="M45 77h30l9 15c1 16-10 26-24 26S35 108 36 92z" fill={RED} />
-		<path d="M45 77h30" stroke={RED_DARK} stroke-width="4" stroke-linecap="round" />
+		<path d={BIB} fill={RED} />
+		<path d={BIB_TOP} stroke={RED_DARK} stroke-width="4" stroke-linecap="round" />
 		<Kin x={48} y={86} size={24} color={CREAM} width={2.5} />
 	</>
 );
@@ -98,12 +89,12 @@ function Pencil({ x, y, turn, length, width: w }: { x: number; y: number; turn: 
 	const wood = length - 26;
 	return (
 		<g transform={`translate(${x} ${y}) rotate(${turn})`}>
-			<path d={`M${-w / 2} ${14 - h}L0 ${-h}L${w / 2} ${14 - h}z`} fill="#F3D9B1" />
+			<path d={`M${-w / 2} ${14 - h}L0 ${-h}L${w / 2} ${14 - h}z`} fill={PENCIL.wood} />
 			<path d={`M-2.4 ${5.2 - h}L0 ${-h}L2.4 ${5.2 - h}z`} fill={INK} />
-			<rect x={-w / 2} y={14 - h} width={w} height={wood} fill="#F2B321" />
-			<path d={`M${-w / 6} ${14 - h}v${wood}M${w / 6} ${14 - h}v${wood}`} stroke="#C98B0E" stroke-width="1.4" />
-			<rect x={-w / 2} y={h - 12} width={w} height="5" fill="#C9D2E0" />
-			<rect x={-w / 2} y={h - 7} width={w} height="8" rx="3" fill="#EF8D86" />
+			<rect x={-w / 2} y={14 - h} width={w} height={wood} fill={PENCIL.body} />
+			<path d={`M${-w / 6} ${14 - h}v${wood}M${w / 6} ${14 - h}v${wood}`} stroke={PENCIL.stripe} stroke-width="1.4" />
+			<rect x={-w / 2} y={h - 12} width={w} height="5" fill={PENCIL.metal} />
+			<rect x={-w / 2} y={h - 7} width={w} height="8" rx="3" fill={PENCIL.rubber} />
 		</g>
 	);
 }
@@ -200,11 +191,11 @@ const POSES = {
 	},
 } satisfies Record<string, Pose>;
 
-/** キャラクター。class は置く場所と大きさ */
-export function Kintaro({ pose, class: place = "" }: { pose: keyof typeof POSES; class?: string }) {
+/** キャラクター。class は置く場所と大きさ。away のあいだは、場所を空けたまま隠す (走る姿と 2 人いるように見せない) */
+export function Kintaro({ pose, class: place = "", away = false }: { pose: keyof typeof POSES; class?: string; away?: boolean }) {
 	const { viewBox, size, draw } = POSES[pose];
 	return (
-		<svg aria-hidden="true" class={`kt is-${pose} ${place}`} width={size[0]} height={size[1]} viewBox={viewBox}>
+		<svg aria-hidden="true" class={`kt is-${pose} ${place}${away ? " is-away" : ""}`} width={size[0]} height={size[1]} viewBox={viewBox} data-kt="still">
 			{draw()}
 		</svg>
 	);

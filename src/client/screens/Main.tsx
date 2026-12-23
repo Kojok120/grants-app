@@ -8,6 +8,7 @@ import type { ReadHpPreview, ReadHpResponse } from "../../shared/api.ts";
 import { useJob } from "../call.ts";
 import { EMPTY_URL, hpErrorText, isUrlProblem, type ErrorText } from "../callErrors.ts";
 import { HpAsk } from "../components/HpAsk.tsx";
+import { useKintaro } from "../components/useKintaro.ts";
 import { WaitPanel } from "../components/Wait.tsx";
 import { hostOf, hpWaitView, toHpUrl } from "../hpWait.ts";
 import { hpAsks, hpJob, keepOwn, startHp } from "../jobs.ts";
@@ -154,10 +155,11 @@ interface ReadingProps {
 }
 
 function Reading({ url, startedAt, progress, onCancel }: ReadingProps) {
+	const kt = useKintaro("reading");
 	const head = useRef<HTMLHeadingElement>(null);
 	useEffect(() => head.current?.focus({ preventScroll: true }), []);
 	return (
-		<main class="mn-hero is-reading">
+		<main class="mn-hero is-reading" data-kt-stage>
 			<div class="mn-lead">
 				<div class="mn-in">
 					<h1 class="mn-h1 is-wait" tabIndex={-1} ref={head}>
@@ -175,7 +177,8 @@ function Reading({ url, startedAt, progress, onCancel }: ReadingProps) {
 					</WaitPanel>
 				</div>
 			</div>
-			<HpLive progress={progress} />
+			<HpLive progress={progress} away={kt.away} />
+			<div class="kt-layer" ref={kt.layer} aria-hidden="true" />
 		</main>
 	);
 }

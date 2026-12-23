@@ -3,4 +3,12 @@
 .kt.is-search{transform-origin:50% 100%;animation:kt-look 2.4s ease-in-out infinite}
 @keyframes kt-look{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(5deg)}}
 @media (prefers-reduced-motion:reduce){.kt.is-search{animation:none}}
-@media print{.kt{display:none}}
+@media print{.kt,.kt-layer{display:none}}
+/* 走る姿 (useKintaro.ts) */
+.kt.is-away{visibility:hidden}
+/* 動く範囲。上の帯のように、もう位置が決まっている要素はそのまま使う */
+:where([data-kt-stage]){position:relative}
+/* 走る姿を置く層。押せる所を邪魔せず、上の帯 (z-index 2) より奥に置き、横にはみ出した分は見せない */
+.kt-layer{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+.kt-layer.is-behind{z-index:0}
+@supports (overflow:clip){.kt-layer{overflow-x:clip;overflow-y:visible}}

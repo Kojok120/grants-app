@@ -6,6 +6,9 @@
 .jobs svg,.jobs .wait-spin{flex:none;color:#1c2f6b}
 /* 帯の高さ (40px) を変えない大きさ */
 .jobs-kt{width:35px;height:36px;margin:0 -2px 0 -4px}
+/* 届いたとき、キャラクターを待たずに現れる */
+.jobs.is-new{animation:jobs-new .4s ease-out}
+@keyframes jobs-new{from{opacity:0;transform:translateY(-10px) scale(.94)}}
 .jobs .wait-spin{width:16px;height:16px;box-sizing:border-box}
 .top .jobs span,.top .jobs a{display:inline;min-height:0;white-space:nowrap}
 /* 下書きの画面の帯は、狭い幅でリンクを 1 行に広げるので、知らせの中では戻す */

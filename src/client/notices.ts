@@ -55,6 +55,14 @@ export function noticesFor(jobs: readonly JobStatus[], route: Route, sample: boo
 	});
 }
 
+/** できた下書きの見分け。作り直すと、あいだに「作っています」が挟まるので、同じ制度でも次は新しく届いたものになる */
+const draftKey = (j: JobStatus): string => `${j.sample} ${j.programId ?? ""}`;
+/** できた下書きのうち、known に無い (新しく届いた) もの。next は、次に比べるときの known */
+export function newDrafts(jobs: readonly JobStatus[], known: ReadonlySet<string>): { fresh: JobStatus[]; next: ReadonlySet<string> } {
+	const done = jobs.filter((j) => j.kind === "draft" && j.state === "done");
+	return { fresh: done.filter((j) => !known.has(draftKey(j))), next: new Set(done.map(draftKey)) };
+}
+
 /** 2 件以上あるときの、まとめた文 (例: 進行中 1件、完了 1件) */
 export function noticeSummary(list: readonly Pick<Notice, "state">[]): string {
 	const n = (s: Notice["state"]) => list.filter((x) => x.state === s).length;

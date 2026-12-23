@@ -50,7 +50,7 @@ export function StepList({ steps }: { steps: WaitView["steps"] }) {
 
 /** 進み具合の棒 (ratio は 0〜1)。段階の一覧と同じことを示す飾りなので、読み上げない */
 export const Bar = ({ ratio }: { ratio: number }) => (
-	<div class="wait-bar" aria-hidden="true">
+	<div class="wait-bar" aria-hidden="true" data-kt="bar">
 		<i style={{ width: `${Math.round(ratio * 100)}%` }} />
 	</div>
 );
