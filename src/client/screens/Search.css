@@ -1,0 +1,22 @@
+/* 制度を探す */
+.srch{gap:18px}
+.srch-lead{margin:0}
+.srch-bar{display:flex;flex-wrap:wrap;gap:12px}
+.srch-q{flex:1 1 240px;min-width:0;height:44px;box-sizing:border-box;padding:0 14px;font-size:16px;color:inherit;border:1px solid #74809b;border-radius:6px;background:#fff}
+.srch-tabs{display:flex;flex-wrap:wrap;border:1px solid #74809b;border-radius:6px;overflow:hidden}
+.srch-tabs button{flex:1 1 auto;word-break:keep-all;min-height:44px;padding:0 clamp(6px,1.1vw,14px);font-size:14px;border:0;background:#fff;color:#141c33;font-weight:400}
+.srch-tabs button[aria-pressed="true"]{background:#1c2f6b;color:#fff;font-weight:700}
+.srch-name{text-decoration:none}
+.srch-org{font-weight:400}
+.srch-d{width:120px}
+.srch-w{width:112px}
+.srch-why{width:200px}
+/* 右の欄が並ぶ幅のうち狭いところでは、理由の列があると制度名が読めなくなるので、採択先は制度の詳細だけに出す */
+@media (min-width:1061px) and (max-width:1240px){.srch-4 tr>:nth-child(3){display:none}}
+.srch-reasons{gap:4px}
+.srch-empty{font-size:15px;padding:12px 0}
+.srch-more{align-self:flex-start}
+.srch-now{margin:2px 0 0}
+.srch-edit{display:inline-flex;align-items:center;min-height:44px}
+.srch-total{display:flex;align-items:baseline;gap:10px}
+.srch-total strong{font-size:24px;font-variant-numeric:tabular-nums}

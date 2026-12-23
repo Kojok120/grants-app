@@ -1,0 +1,35 @@
+{
+  "name": "grants-app",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-or-later",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/gate.test.ts test/fit.test.ts test/conditions.test.ts test/catalog.test.ts test/answers.test.ts test/searchUrl.test.ts test/url.test.ts test/robots.test.ts test/links.test.ts test/text.test.ts test/hp.test.ts test/pricing.test.ts test/purge.test.ts test/claude.test.ts test/rank.test.ts test/wording.test.ts test/draft.test.ts test/api.test.ts test/progress.test.ts test/stream.test.ts test/preview.test.ts test/ndjson.test.ts test/profile.test.ts test/sample.test.ts test/schedule.test.ts test/ics.test.ts test/zone.test.ts test/results.test.ts test/ahead.test.ts test/store.test.ts test/wait.test.ts test/plan.test.ts test/rankWait.test.ts test/call.test.ts test/profileForm.test.ts test/draftDoc.test.ts test/prep.test.ts test/draftWait.test.ts test/drafts.test.ts test/material.test.ts test/docx.test.ts test/attachments.test.ts test/openData.test.ts test/licenses.test.ts test/erase.test.ts test/about.test.ts test/sampleStart.test.ts test/sampleExit.test.ts test/jobs.test.ts test/notices.test.ts test/resultPages.test.ts test/exampleText.test.ts",
+    "typecheck": "tsc --noEmit",
+    "make-sample": "node scripts/make-sample.ts",
+    "deploy": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-publish.ts && cf deploy",
+    "deploy:trial": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-publish.ts --trial && cf deploy"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "fflate": "^0.8.4",
+    "pdfjs-dist": "^6.5.438",
+    "preact": "^11.3.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@preact/preset-vite": "^2.10.6",
+    "cf": "^1.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "wrangler": "^4.176.2"
+  }
+}

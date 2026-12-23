@@ -1,0 +1,25 @@
+/* AI を待つあいだの表示 */
+.wait{--wait-done:#4a5672;--wait-todo:#5f6b86;--wait-note:#4a5672;display:flex;flex-direction:column;gap:18px}
+.wait.is-dark{--wait-done:rgba(255,255,255,.8);--wait-todo:rgba(255,255,255,.62);--wait-note:rgba(255,255,255,.85)}
+.wait-steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.wait-steps li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px;line-height:1.5;word-break:auto-phrase}
+.wait-steps .is-done{color:var(--wait-done,#4a5672)}.wait-steps .is-now{font-weight:700}.wait-steps .is-todo{color:var(--wait-todo,#5f6b86)}
+.wait-cnt{font-size:14px;font-variant-numeric:tabular-nums}
+.wait-ic{width:22px;height:22px;display:flex;align-items:center;justify-content:center}
+.wait-spin{box-sizing:border-box;display:inline-block;width:18px;height:18px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:wait-spin .9s linear infinite}
+@keyframes wait-spin{to{transform:rotate(360deg)}}
+.wait-dot{box-sizing:border-box;width:12px;height:12px;border:2px solid currentColor;border-radius:50%}
+.wait-bar{height:6px;border-radius:3px;overflow:hidden;background:#d9dfe9}.wait-bar>i{display:block;height:100%;background:#4a5672;transition:width .3s ease-out}
+.is-dark .wait-bar{background:rgba(255,255,255,.25)}.is-dark .wait-bar>i{background:#fff}
+.wait-note{margin:0;font-size:13px;color:var(--wait-note)}.is-dark .wait-note{font-size:14px}
+.wait-time{font-variant-numeric:tabular-nums;white-space:nowrap}
+.wait-stop{padding-top:16px}
+.is-dark .btn2{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}.is-dark .btn2:hover{background:rgba(255,255,255,.12);color:#fff}
+.wait-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* まだ届いていない所。ゆっくり明滅させ、届くまでのあいだも止まって見えないようにする */
+.wait-sk{display:block;height:12px;border-radius:3px;background:#e3e8f0;margin:6px 0;animation:wait-sk 1.8s ease-in-out infinite}
+@keyframes wait-sk{50%{opacity:.45}}
+/* 届いた中身が現れるときに付ける */
+.wait-new{animation:wait-in .6s ease-out}
+@keyframes wait-in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.wait-spin{animation:none;border-right-color:currentColor;opacity:.6}.wait-sk,.wait-new{animation:none}.wait-bar>i{transition:none}}

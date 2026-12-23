@@ -1,0 +1,7 @@
+# 作者が試すための workers.dev は検索に出さない (公開は独自のドメインで行う)
+https://:worker.:account.workers.dev/*
+  X-Robots-Tag: noindex
+
+/*
+  X-Content-Type-Options: nosniff
+  Content-Security-Policy: frame-ancestors 'self'

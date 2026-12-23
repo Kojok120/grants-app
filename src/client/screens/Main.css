@@ -1,0 +1,53 @@
+/* 入口 */
+/* 高さは、上の帯 (60px) と下の帯 (48px) を引いて、最初の画面に下の帯まで収める */
+.mn-hero{min-height:calc(100vh - 108px);display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.mn-lead{background:#1c2f6b;color:#fff;display:flex;align-items:center;justify-content:flex-end;padding:40px 56px}
+.mn-in{width:100%;max-width:560px;display:flex;flex-direction:column;gap:34px}
+/* 見出しは 2 行に収め、低い画面でも入力欄と下の 2 つのリンクまで最初の画面に入れる */
+.mn-h1{font-size:clamp(32px,3.5vw,42px);line-height:1.5}
+.mn-h1.is-wait{font-size:36px;outline:none}
+.mn-sub{margin:-14px 0 0;font-size:16px;line-height:1.8}
+.mn-form{display:flex;flex-direction:column;gap:8px}
+.mn-url{display:flex;gap:8px;padding:6px;background:#fff;color:#141c33;border-radius:9px}.mn-url:focus-within{box-shadow:0 0 0 3px #ffe14d}
+.mn-url input{flex:1;min-width:0;border:0;outline:none;background:none;padding:0 12px;font-size:17px;color:inherit}
+.mn-url .btn{min-height:48px}
+.mn-links{display:flex;flex-direction:column;align-items:flex-start;padding-top:6px}
+.mn-links a,.mn-links button{padding:10px 0;color:#fff;font-size:14px;line-height:1.7;text-align:left;text-decoration:underline;text-underline-offset:3px;background:none;border:0;cursor:pointer}
+.mn-links a:hover,.mn-links button:hover{color:#fff;text-decoration-thickness:2px}
+.mn-lead a:focus-visible,.mn-lead button:focus-visible{outline-color:#fff}
+/* 失敗の文。黄は要入力だけに使うので、白い線で示す */
+.mn-error{margin:8px 0 0;padding:10px 16px;border-left:4px solid #fff;background:rgba(255,255,255,.12)}
+.mn-stopped{margin:8px 0 0}
+.mn-host{font-size:15px;color:rgba(255,255,255,.85);overflow-wrap:anywhere}
+.mn-side{overflow:hidden;padding:0 48px}
+.mn-sheet{margin-top:56px;max-width:540px;box-sizing:border-box;height:calc(100vh - 164px);min-height:480px;overflow:hidden;background:#fff;padding:44px 46px 0;box-shadow:0 0 0 1px #c3ccdb,0 1px 3px rgba(23,32,46,.12)}
+.mn-ex-title{margin:10px 0 18px;font-size:20px}
+.mn-ex-src{margin:10px 0 26px}
+.mn-ex-h{margin:0 0 8px;font-size:20px}
+.mn-doc{font-family:'BIZ UDPMincho','Yu Mincho','Hiragino Mincho ProN',serif;font-size:16px;line-height:2;margin:0;text-align:justify}
+.mn-doc.mn-ex-p{margin-top:14px}
+.mn-blank{font-family:'IBM Plex Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif;font-size:14px;font-weight:600;background:#ffe14d;padding:0 2px;white-space:nowrap}
+/* 読み取りの途中。右は中身の分だけ伸ばし、左の段階は画面の中に留める */
+.is-reading .mn-lead{align-items:flex-start;padding-top:0;padding-bottom:0}
+.is-reading .mn-in{position:sticky;top:60px;box-sizing:border-box;min-height:calc(100vh - 108px);padding:40px 0;justify-content:center}
+.mn-live{display:flex;flex-direction:column;gap:6px;height:auto;min-height:calc(100vh - 164px);padding-bottom:28px;margin-bottom:32px}
+.mn-live-h{font-size:18px;line-height:1.7}
+.mn-live-sub{margin:0}
+.mn-grp{font-size:13px;font-weight:700;color:#4a5672;margin-top:16px;padding-bottom:4px;border-bottom:1px solid #d9dfe9}
+.mn-pages,.mn-works{list-style:none;margin:0;padding:0}
+.mn-pages li{display:grid;grid-template-columns:20px minmax(0,1fr) minmax(0,auto);gap:8px;align-items:baseline;padding:6px 0;font-size:14px;line-height:1.6}
+.mn-pages li>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mn-pages .mn-page-url{max-width:200px;color:#4a5672;font-size:13px}
+@media (max-width:760px){.mn-pages .mn-page-url{max-width:110px}}
+.mn-ck{color:#4a5672;align-self:center;display:inline-flex}
+.mn-more summary{cursor:pointer;padding:6px 0;font-size:13px;color:#1c2f6b}
+.mn-kv{margin:0}
+.mn-kv>div{display:grid;grid-template-columns:128px minmax(0,1fr);gap:0 12px;border-bottom:1px solid #eef2f8}
+.mn-kv dt,.mn-kv dd{margin:0;padding:6px 0;font-size:14px;line-height:1.6}
+.mn-kv dt{color:#4a5672;font-size:13px}
+.mn-kv dd{font-weight:600;overflow-wrap:anywhere}
+.mn-kv dd.is-none{font-weight:400;color:#4a5672}
+.mn-works li{padding:6px 0;font-size:14px;line-height:1.6;border-bottom:1px solid #eef2f8}
+/* 狭い画面では、例を途中で切らず、黄色の空欄が入る 1 段落目までを出す (切ると、説明にある黄色の部分が 1 つも見えない) */
+@media (max-width:900px){.mn-hero{display:block;min-height:0}.mn-lead{padding:24px 20px 32px}.mn-in{gap:24px}.mn-h1,.mn-h1.is-wait{font-size:clamp(24px,7.4vw,30px)}.mn-sub{font-size:15px;line-height:1.7}.mn-url{flex-direction:column}.mn-url input{min-height:44px}.mn-side{padding:0 16px}.mn-sheet{height:auto;min-height:0;margin:28px 0;padding:28px 24px}.mn-ex-p{display:none}
+.is-reading .mn-lead{padding:36px 20px 40px}.is-reading .mn-in{position:static;min-height:0;padding:0}.mn-live{height:auto;min-height:0;padding-bottom:28px}}

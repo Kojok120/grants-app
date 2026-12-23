@@ -1,0 +1,5832 @@
+{
+ "@context": {
+  "@vocab": "https://schema.org/",
+  "条件": "https://grants.kojok.dev/terms#",
+  "url": {
+   "@id": "https://schema.org/url",
+   "@type": "@id"
+  },
+  "isBasedOn": {
+   "@id": "https://schema.org/isBasedOn",
+   "@type": "@id"
+  },
+  "過去の採択先の公式ページ": {
+   "@id": "https://grants.kojok.dev/terms#過去の採択先の公式ページ",
+   "@type": "@id"
+  }
+ },
+ "@graph": [
+  {
+   "@id": "urn:grant:soil-mufg",
+   "@type": "MonetaryGrant",
+   "name": "SoilxMUFG (Soil の助成プログラム)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 Soil"
+   },
+   "url": "https://soil-foundation.org/programs/soil_x_mufg3/",
+   "isBasedOn": [
+    "https://soil-foundation.org/programs/soil_x_mufg3/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://soil-foundation.org/programs/soil_x_mufg3/"
+   ],
+   "条件:締切": "2026-12-11",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:jizokuka",
+   "@type": "MonetaryGrant",
+   "name": "小規模事業者持続化補助金 (一般型 通常枠)",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁・日本商工会議所/全国商工会連合会"
+   },
+   "url": "https://r6.jizokukahojokin.info/",
+   "isBasedOn": [
+    "https://r6.jizokukahojokin.info/doc/r6_koubover9_ip20.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://r6.jizokukahojokin.info/saitaku.php"
+   ],
+   "条件:締切": "2026-12-15",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "収益事業を行い、確定申告をしているNPO法人に限る（認定NPO法人は対象外）",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:sushitech-challenge",
+   "@type": "MonetaryGrant",
+   "name": "SusHi Tech Challenge (スタートアップのピッチコンテスト)",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都"
+   },
+   "url": "https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch",
+   "isBasedOn": [
+    "https://sushitech-startup.metro.tokyo.lg.jp/en/recruiting-pitch",
+    "https://sushitech-startup.metro.tokyo.lg.jp/recruiting-pitch/index/pdf/SusHi_Tech_Challenge_Application_Guidelines.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://sushitech-startup.metro.tokyo.lg.jp/2026/en/challenge2026/index03.html",
+    "https://sushitech-startup.metro.tokyo.lg.jp/2024/en/challenge2024/"
+   ],
+   "条件:締切": "2026-12-21",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kyumin-etic-kumamoto",
+   "@type": "MonetaryGrant",
+   "name": "休眠預金 緊急枠 令和8年熊本地震 県南エリアの生活・生業・地域コミュニティ緊急復旧支援事業 (実行団体の公募)",
+   "funder": {
+    "@type": "Organization",
+    "name": "特定非営利活動法人 ETIC."
+   },
+   "url": "https://saigaishienfund.etic.or.jp/kinkyu-kumamoto",
+   "isBasedOn": [
+    "https://saigaishienfund.etic.or.jp/kinkyu-kumamoto"
+   ],
+   "条件:締切": "2026-12-21",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:kumamoto-chuo-community",
+   "@type": "MonetaryGrant",
+   "name": "熊本市中央区 地域コミュニティづくり支援補助金 (地域魅力アップモデル事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市中央区役所"
+   },
+   "url": "https://www.city.kumamoto.jp/chuo/kiji00373852/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/chuo/kiji00373852/index.html",
+    "https://www.city.kumamoto.jp/chuo/kiji00373852/3_73852_524744_up_owm4kt5v.pdf"
+   ],
+   "条件:締切": "2026-12-21",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:NPO法人に加わる条件": "応募できるのは「地域魅力アップモデル事業」の枠だけ",
+   "条件:一般社団法人・一般財団法人に加わる条件": "応募できるのは「地域魅力アップモデル事業」の枠だけ",
+   "条件:任意団体に加わる条件": "応募できるのは「地域魅力アップモデル事業」の枠だけ",
+   "条件:対象の地域": "熊本県",
+   "条件:活動人数の下限": 5,
+   "条件:支払い": "後払い（申請して認められれば、一部を先に受け取れる）",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:japan-entrepreneur-award",
+   "@type": "MonetaryGrant",
+   "name": "日本アントレプレナー大賞 (ソーシャルビジネス部門)",
+   "funder": {
+    "@type": "Organization",
+    "name": "賢者の選択リーダーズ倶楽部"
+   },
+   "url": "https://kenja-club.com/lc/entrepreneur",
+   "isBasedOn": [
+    "https://kenja-club.com/lc/oubo_entre",
+    "https://kenja-club.com/lc/entrepreneur"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://kenja-club.com/lc/entrepreneur"
+   ],
+   "条件:締切": "2027-01-18",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kumamoto-city-tenjikai",
+   "@type": "MonetaryGrant",
+   "name": "熊本市 展示会等出展支援事業補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00372965/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00372965/index.html"
+   ],
+   "条件:締切": "2027-02-12",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "中小企業や小規模企業が中心となってつくる団体に限る",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:pwc-foundation",
+   "@type": "MonetaryGrant",
+   "name": "PwC財団 助成事業 (春期・秋期)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 PwC財団"
+   },
+   "url": "https://www.pwc.com/jp/ja/about-us/member/pwc-foundation/grant.html",
+   "isBasedOn": [
+    "https://www.pwc.com/jp/ja/about-us/member/pwc-foundation/grant/2026/01.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.pwc.com/jp/ja/about-us/member/pwc-foundation/grant.html"
+   ],
+   "条件:締切": "2027-03-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:nissay-chiiki-fukushi",
+   "@type": "MonetaryGrant",
+   "name": "日本生命財団 地域福祉チャレンジ活動助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 日本生命財団"
+   },
+   "url": "https://www.nihonseimei-zaidan.or.jp/kourei/02.html",
+   "isBasedOn": [
+    "https://www.nihonseimei-zaidan.or.jp/kourei/02.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.nihonseimei-zaidan.or.jp/kourei/04.html"
+   ],
+   "条件:締切": "2027-05-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 1,
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:poc-ground-tokyo",
+   "@type": "MonetaryGrant",
+   "name": "PoC Ground Tokyo (スタートアップ社会実装促進事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都"
+   },
+   "url": "https://poc-ground.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://poc-ground.metro.tokyo.lg.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://poc-ground.metro.tokyo.lg.jp/startups/"
+   ],
+   "条件:締切": "2027-04-23",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kumamoto-mirai-startup",
+   "@type": "MonetaryGrant",
+   "name": "くまもと未来づくりスタートアップ補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本県"
+   },
+   "url": "https://www.town.mashiki.lg.jp/kiji0037982/3_7982_26656_up_63a6re6v.pdf",
+   "isBasedOn": [
+    "https://www.town.mashiki.lg.jp/kiji0037982/3_7982_26656_up_63a6re6v.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.pref.kumamoto.jp/soshiki/21/50451.html"
+   ],
+   "条件:締切": "2027-03-24",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:NPO法人に加わる条件": "応募できるのは一般枠と復興枠だけ",
+   "条件:一般社団法人・一般財団法人に加わる条件": "応募できるのは一般枠と復興枠だけ",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い（申請して認められれば、一部を先に受け取れる）",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-23"
+  },
+  {
+   "@id": "urn:grant:toyota-kokunai",
+   "@type": "MonetaryGrant",
+   "name": "トヨタ財団 国内助成プログラム",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 トヨタ財団"
+   },
+   "url": "https://www.toyotafound.or.jp/grant/community/data/gp4ca2026_youkou.pdf",
+   "isBasedOn": [
+    "https://www.toyotafound.or.jp/grant/community/data/gp4ca2026_youkou.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://toyotafound.my.salesforce-sites.com/pSearch2"
+   ],
+   "条件:締切": "2027-06-03",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "ほかの団体と組めばできる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:sti-for-sdgs",
+   "@type": "MonetaryGrant",
+   "name": "「STI for SDGs」アワード",
+   "funder": {
+    "@type": "Organization",
+    "name": "国立研究開発法人 科学技術振興機構"
+   },
+   "url": "https://www.jst.go.jp/ristex/sdgs-award/proposal/index.html",
+   "isBasedOn": [
+    "https://www.jst.go.jp/ristex/sdgs-award/proposal/index.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jst.go.jp/ristex/sdgs-award/result/index.html"
+   ],
+   "条件:締切": "2027-06-01",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kumamoto-city-shotengai",
+   "@type": "MonetaryGrant",
+   "name": "熊本市 商店街出店支援事業費補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00338591/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00338591/index.html"
+   ],
+   "条件:締切": "2027-07-09",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "応募できるのは「にぎわい創出支援」の枠だけ",
+   "条件:一般社団法人・一般財団法人に加わる条件": "応募できるのは「にぎわい創出支援」の枠だけ",
+   "条件:任意団体に加わる条件": "応募できるのは、町内自治会などが「にぎわい創出支援」の枠に応募するときだけ",
+   "条件:個人に加わる条件": "応募できるのは新規出店支援などの枠だけ",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mutech-rd",
+   "@type": "MonetaryGrant",
+   "name": "三菱UFJ技術育成財団 研究開発助成金",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 三菱UFJ技術育成財団"
+   },
+   "url": "https://www.mutech.or.jp/subsidy/",
+   "isBasedOn": [
+    "https://www.mutech.or.jp/subsidy/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.mutech.or.jp/subsidy/"
+   ],
+   "条件:締切": "2027-05-20",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:設立からの年数の上限": 5,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kitakyushu-sdgs-station",
+   "@type": "MonetaryGrant",
+   "name": "「北九州SDGsステーション」事業運営等業務 (公募型プロポーザル)",
+   "funder": {
+    "@type": "Organization",
+    "name": "北九州市"
+   },
+   "url": "https://www.city.kitakyushu.lg.jp/contents/352_00027.html",
+   "過去の採択先の公式ページ": [
+    "https://www.city.kitakyushu.lg.jp/contents/352_00027.html",
+    "https://ssl.city.kitakyushu.lg.jp/contents/285_00041.html",
+    "https://www.city.kitakyushu.lg.jp/contents/285_00002.html"
+   ],
+   "条件:締切": "2027-05-11",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kumamoto-ux-project",
+   "@type": "MonetaryGrant",
+   "name": "熊本県 UXプロジェクト 実証実験サポート事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本県"
+   },
+   "url": "https://www.pref.kumamoto.jp/soshiki/65/267412.html",
+   "isBasedOn": [
+    "https://www.pref.kumamoto.jp/soshiki/65/267412.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://ux-project.jp/project/%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%BA%A6%EF%BC%882026%E5%B9%B4%EF%BC%89%E5%AE%9F%E8%A8%BC%E5%AE%9F%E9%A8%93%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%BE%E3%81%99%EF%BC%81/",
+    "https://ux-project.jp/project/r7ux_zissyo2025/",
+    "https://ux-project.jp/project/%E4%BB%A4%E5%92%8C6%E5%B9%B4%E5%BA%A6%EF%BC%882024%E5%B9%B4%E5%BA%A6%EF%BC%89%E5%AE%9F%E8%A8%BC%E5%AE%9F%E9%A8%93%E3%82%92%E9%96%8B%E5%A7%8B%E3%81%97%E3%81%BE%E3%81%99%EF%BC%81/"
+   ],
+   "条件:締切": "2027-06-22",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:bunka-katsuji",
+   "@type": "MonetaryGrant",
+   "name": "文化庁 文字・活字文化資源活用推進事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "文化庁"
+   },
+   "url": "https://www.bunka.go.jp/shinsei_boshu/kobo/94379801.html",
+   "isBasedOn": [
+    "https://www.bunka.go.jp/shinsei_boshu/kobo/pdf/94379801_01.pdf",
+    "https://www.bunka.go.jp/shinsei_boshu/kobo/94379801.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/94223401.html"
+   ],
+   "条件:締切": "2027-06-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:共同応募": "必要",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:higin-kumadai-innovation",
+   "@type": "MonetaryGrant",
+   "name": "肥後銀行イノベーション応援プログラム (熊本大学との共同研究)",
+   "funder": {
+    "@type": "Organization",
+    "name": "国立大学法人 熊本大学"
+   },
+   "url": "https://kico.kumamoto-u.ac.jp/wp/wp-content/uploads/2026/05/higin_tsuchi_2026.pdf",
+   "isBasedOn": [
+    "https://kico.kumamoto-u.ac.jp/wp/wp-content/uploads/2026/05/higin_tsuchi_2026.pdf"
+   ],
+   "条件:締切": "2027-06-29",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "ほかの団体と組めばできる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "熊本大学の研究代表者向けの枠と、個人事業主向けの枠がある",
+   "条件:対象の地域": "福岡県・佐賀県・長崎県・熊本県・大分県・宮崎県・鹿児島県",
+   "条件:共同応募": "必要",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kitakyushu-startup-growth",
+   "@type": "MonetaryGrant",
+   "name": "北九州市 企業変革・スタートアップ・グロースサポート事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "北九州市"
+   },
+   "url": "https://www.city.kitakyushu.lg.jp/contents/326_00048.html",
+   "isBasedOn": [
+    "https://www.city.kitakyushu.lg.jp/contents/326_00048.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.city.kitakyushu.lg.jp/contents/326_00050.html",
+    "https://www.city.kitakyushu.lg.jp/files/001161133.pdf",
+    "https://www.city.kitakyushu.lg.jp/contents/326_00045.html"
+   ],
+   "条件:締切": "2027-07-12",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "福岡県",
+   "条件:設立からの年数の上限": 15,
+   "条件:支払い": "後払い（申請して認められれば、一部を先に受け取れる）",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-23"
+  },
+  {
+   "@id": "urn:grant:kanagawa-bak",
+   "@type": "MonetaryGrant",
+   "name": "ビジネスアクセラレーターかながわ (BAK) 大企業提示テーマ型",
+   "funder": {
+    "@type": "Organization",
+    "name": "神奈川県"
+   },
+   "url": "https://www.pref.kanagawa.jp/docs/sr4/prs/r0007254.html",
+   "isBasedOn": [
+    "https://www.pref.kanagawa.jp/docs/sr4/prs/r0007254.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.pref.kanagawa.jp/docs/sr4/prs/r7843982.html",
+    "https://www.pref.kanagawa.jp/docs/sr4/prs/r8012763.html",
+    "https://www.pref.kanagawa.jp/docs/sr4/prs/r7879004.html"
+   ],
+   "条件:締切": "2027-07-20",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "神奈川県",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:ashita-machi-award",
+   "@type": "MonetaryGrant",
+   "name": "あしたのまち・くらしづくり活動賞",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 あしたの日本を創る協会"
+   },
+   "url": "http://www.ashita.or.jp/prize/",
+   "isBasedOn": [
+    "http://www.ashita.or.jp/prize/"
+   ],
+   "過去の採択先の公式ページ": [
+    "http://www.ashita.or.jp/prize/08/08summary.html",
+    "http://www.ashita.or.jp/prize/07/07summary.html",
+    "http://www.ashita.or.jp/06com.html"
+   ],
+   "条件:締切": "2027-07-01",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "ほかの団体と組めばできる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 2,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kumamoto-sdgs-award",
+   "@type": "MonetaryGrant",
+   "name": "くまもとSDGsアワード",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本県"
+   },
+   "url": "https://www.pref.kumamoto.jp/soshiki/18/240000.html",
+   "isBasedOn": [
+    "https://www.pref.kumamoto.jp/soshiki/18/240000.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.pref.kumamoto.jp/soshiki/18/281115.html",
+    "https://www.pref.kumamoto.jp/soshiki/18/251509.html",
+    "https://www.pref.kumamoto.jp/soshiki/18/243594.html"
+   ],
+   "条件:締切": "2027-08-20",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "熊本県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kumamoto-city-dx",
+   "@type": "MonetaryGrant",
+   "name": "熊本市 DX環境整備事業補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00371665/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00371665/index.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "中小企業や小規模企業が中心となってつくる団体に限る",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:social-startup-award",
+   "@type": "MonetaryGrant",
+   "name": "日本ソーシャル・スタートアップAWARD",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 日本フィランソロピック財団"
+   },
+   "url": "https://np-foundation.or.jp/information/000411.html",
+   "isBasedOn": [
+    "https://np-foundation.or.jp/information/media/2nd_nihonstart_FAQ_updated20260904.pdf",
+    "https://np-foundation.or.jp/information/000411.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.np-foundation.or.jp/list/nihonstart.html"
+   ],
+   "条件:締切": "2027-09-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:higo-link",
+   "@type": "MonetaryGrant",
+   "name": "HIGO LINK (熊本市のオープンイノベーションプログラム)",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00371952/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00371952/index.html"
+   ],
+   "条件:締切": "2027-09-02",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "熊本県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:xoss-innovation-kumamoto",
+   "@type": "MonetaryGrant",
+   "name": "XOSS INNOVATION KUMAMOTO (スタートアップ実証実験サポート事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00366940/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00366940/index.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "熊本県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:digital-ai-donyu",
+   "@type": "MonetaryGrant",
+   "name": "デジタル化・AI導入補助金 (旧 IT導入補助金)",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁・独立行政法人 中小企業基盤整備機構"
+   },
+   "url": "https://it-shien.smrj.go.jp/schedule/",
+   "isBasedOn": [
+    "https://it-shien.smrj.go.jp/schedule/",
+    "https://it-shien.smrj.go.jp/applicant/subsidy/",
+    "https://it-shien.smrj.go.jp/about/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://it-shien.smrj.go.jp/download/grantdecision_list/"
+   ],
+   "条件:締切": "2027-01-07",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:jr-kyushu-dream-station",
+   "@type": "MonetaryGrant",
+   "name": "九州 DREAM STATION (駅のにぎわいパートナーの募集)",
+   "funder": {
+    "@type": "Organization",
+    "name": "九州旅客鉄道株式会社"
+   },
+   "url": "https://www.jrkyushu.co.jp/campaign/dreamstation/",
+   "isBasedOn": [
+    "https://www.jrkyushu.co.jp/campaign/dreamstation/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jrkyushu.co.jp/campaign/dreamstation/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "福岡県・佐賀県・長崎県・熊本県・大分県・宮崎県・鹿児島県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kumamoto-sdgs-partner-itaku",
+   "@type": "MonetaryGrant",
+   "name": "熊本連携中枢都市圏 SDGsパートナー事業運営等業務委託 (公募型プロポーザル)",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/list04401.html",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "募集の記載なし",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:fukuoka-jissho-fullsupport",
+   "@type": "MonetaryGrant",
+   "name": "福岡市 実証実験フルサポート事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "福岡市"
+   },
+   "url": "https://www.city.fukuoka.lg.jp/keizai/r-support/mirai/fullsup/fullsupport.html",
+   "isBasedOn": [
+    "https://www.city.fukuoka.lg.jp/keizai/kigyo-renkei/mirai/fullsup/documents/fullsupport_bosyuuyoukou.pdf",
+    "https://www.city.fukuoka.lg.jp/keizai/r-support/mirai/fullsup/fullsupport.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://mirai.city.fukuoka.lg.jp/project/2224/",
+    "https://mirai.city.fukuoka.lg.jp/project/1772/",
+    "https://mirai.city.fukuoka.lg.jp/project/453/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "福岡県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kodomo-yume-kikin",
+   "@type": "MonetaryGrant",
+   "name": "子どもゆめ基金 (子どもの体験活動・読書活動の助成)",
+   "funder": {
+    "@type": "Organization",
+    "name": "独立行政法人 国立青少年教育振興機構"
+   },
+   "url": "https://yumekikin.niye.go.jp/jyosei/index.html",
+   "isBasedOn": [
+    "https://yumekikin.niye.go.jp/jyosei/index.html",
+    "https://yumekikin.niye.go.jp/wp-content/uploads/2026/09/Recruitment_2027_p59-82_QA.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://yumekikin.niye.go.jp/jyosei/koufu/index.html"
+   ],
+   "条件:締切": "2027-06-23",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:任意団体に加わる条件": "活動を実施する体制が整っていると認められる団体に限る",
+   "条件:支払い": "後払い（申請して認められれば、一部を先に受け取れる）",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:yume-award",
+   "@type": "MonetaryGrant",
+   "name": "みんなの夢AWARD17",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 みんなの夢をかなえる会"
+   },
+   "url": "https://yumeaward.jp/",
+   "isBasedOn": [
+    "https://yumeaward.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://yumeaward.jp/1001",
+    "https://yumeaward.jp/947"
+   ],
+   "条件:締切": "2026-12-04",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:soil-nagoya",
+   "@type": "MonetaryGrant",
+   "name": "Soil x Nagoya (名古屋市との共同の助成)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 Soil・名古屋市"
+   },
+   "url": "https://soil-foundation.org/programs/soil_x_nagoya",
+   "isBasedOn": [
+    "https://soil-foundation.org/programs/soil_x_nagoya"
+   ],
+   "条件:締切": "2026-12-11",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "愛知県",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:manual-h9okhi",
+   "@type": "MonetaryGrant",
+   "name": "中小企業省力化投資補助金 (一般型)",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁・独立行政法人 中小企業基盤整備機構"
+   },
+   "url": "https://shoryokuka.smrj.go.jp/ippan/",
+   "isBasedOn": [
+    "https://shoryokuka.smrj.go.jp/ippan/",
+    "https://shoryokuka.smrj.go.jp/assets/pdf/application_guidelines_ippan_09.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://shoryokuka.smrj.go.jp/ippan/grant_adoption/"
+   ],
+   "条件:締切": "2026-12-24",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "収益事業を行い、経営力向上計画の認定を受けるNPO法人に限る（認定NPO法人は対象外）",
+   "条件:従業員数の下限": 1,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kumamoto-city-koueki-kikin",
+   "@type": "MonetaryGrant",
+   "name": "熊本市 市民公益活動支援基金 助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本市"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00373773/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00373773/3_73773_523858_up_1177vbgk.pdf",
+    "https://www.city.kumamoto.jp/kiji00373773/index.html",
+    "https://www.city.kumamoto.jp/kiji00373773/3_73773_523857_up_32iwtsr5.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.kumamoto-aiport.com/city_kumamoto_kouekikatsudou/kiji/pub/detail.aspx?c_id=40&id=2239&type=top"
+   ],
+   "条件:締切": "2026-12-11",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "非営利型の一般社団法人に限る",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:jizokuka-saigai-kumamoto",
+   "@type": "MonetaryGrant",
+   "name": "小規模事業者持続化補助金 (一般型 災害支援枠 令和8年熊本地震)",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁・日本商工会議所/全国商工会連合会"
+   },
+   "url": "https://r6.jizokukahojokin.info/kumamoto/",
+   "isBasedOn": [
+    "https://r6.jizokukahojokin.info/kumamoto/doc/r6_koubover5_kumamoto3.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://r6.jizokukahojokin.info/kumamoto/saitaku1.php"
+   ],
+   "条件:締切": "2027-02-12",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "収益事業を行い、確定申告をしているNPO法人に限る（認定NPO法人は対象外）",
+   "条件:対象の地域": "熊本県",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:social-good-kikin",
+   "@type": "MonetaryGrant",
+   "name": "ソーシャル・グッド基金 (日本フィランソロピック財団)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 日本フィランソロピック財団"
+   },
+   "url": "https://np-foundation.or.jp/information/000437.html",
+   "isBasedOn": [
+    "https://np-foundation.or.jp/information/media/6th_socialgood_bosyuyoukou.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://np-foundation.or.jp/sg_infolist.html"
+   ],
+   "条件:締切": "2026-12-24",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:活動実績の年数の下限": 2,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:shinjigyo-monodukuri",
+   "@type": "MonetaryGrant",
+   "name": "新事業進出・ものづくり商業サービス補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁・独立行政法人 中小企業基盤整備機構"
+   },
+   "url": "https://shinjigyou-monodukuri.smrj.go.jp/",
+   "isBasedOn": [
+    "https://shinjigyou-monodukuri.smrj.go.jp/assets/documents/shinmono_application_guidelines_02.pdf",
+    "https://shinjigyou-monodukuri.smrj.go.jp/assets/documents/shinmono_application_rules_01.pdf"
+   ],
+   "条件:締切": "2026-12-25",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "収益事業を行い、経営力向上計画の認定を受けるNPO法人に限る（認定NPO法人は対象外）",
+   "条件:従業員数の下限": 1,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:itochu-kodomo-bunko",
+   "@type": "MonetaryGrant",
+   "name": "伊藤忠記念財団 子ども文庫助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 伊藤忠記念財団"
+   },
+   "url": "https://www.itc-zaidan.or.jp/",
+   "isBasedOn": [
+    "https://www.itc-zaidan.or.jp/summary",
+    "https://www.itc-zaidan.or.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.itc-zaidan.or.jp/pdf/support/2026_itiran.pdf",
+    "https://www.itc-zaidan.or.jp/pdf/support/2025_itiran.pdf"
+   ],
+   "条件:締切": "2027-06-18",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:naikakufu-kodoku-model",
+   "@type": "MonetaryGrant",
+   "name": "内閣府 地域における孤独・孤立対策に関する NPO 等の取組モデル調査",
+   "funder": {
+    "@type": "Organization",
+    "name": "内閣府"
+   },
+   "url": "https://www.cao.go.jp/kodoku_koritsu/torikumi/modelchousa.html",
+   "isBasedOn": [
+    "https://www.cao.go.jp/kodoku_koritsu/torikumi/pdf/r8_torikumi_model.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.cao.go.jp/kodoku_koritsu/torikumi/modelchousa.html"
+   ],
+   "条件:締切": "2027-06-01",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:manual-g0k2wr",
+   "@type": "MonetaryGrant",
+   "name": "Draper Richards Kaplan Foundation の助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "Draper Richards Kaplan Foundation"
+   },
+   "url": "https://www.drkfoundation.org/apply/",
+   "isBasedOn": [
+    "https://www.drkfoundation.org/apply/faq/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:manual-2z6nba",
+   "@type": "MonetaryGrant",
+   "name": "Global Innovation Fund の資金提供",
+   "funder": {
+    "@type": "Organization",
+    "name": "Global Innovation Fund"
+   },
+   "url": "https://www.globalinnovation.fund/apply-for-funding",
+   "過去の採択先の公式ページ": [
+    "https://www.globalinnovation.fund/investments"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:jka-kumamoto-jishin",
+   "@type": "MonetaryGrant",
+   "name": "JKA 令和8年熊本地震 被災地支援の補助",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 JKA"
+   },
+   "url": "https://www.city.kumamoto.jp/kiji00372340/index.html",
+   "isBasedOn": [
+    "https://www.city.kumamoto.jp/kiji00372340/index.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "熊本県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:manual-kntv1k",
+   "@type": "MonetaryGrant",
+   "name": "PARIS21 (統計のパートナーシップ)",
+   "funder": {
+    "@type": "Organization",
+    "name": "PARIS21"
+   },
+   "url": "https://www.paris21.org/our-partners",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "募集の記載なし",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:manual-h5nlqf",
+   "@type": "MonetaryGrant",
+   "name": "WFP Innovation Challenge",
+   "funder": {
+    "@type": "Organization",
+    "name": "国連世界食糧計画"
+   },
+   "url": "https://innovation.wfp.org/wfp-innovation-challenge",
+   "isBasedOn": [
+    "https://innovation.wfp.org/wfp-innovation-challenge"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "WFPの職員に限る",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kumamoto-kigyo-shienkin",
+   "@type": "MonetaryGrant",
+   "name": "熊本県 地域課題解決型起業支援補助金 (起業支援金)",
+   "funder": {
+    "@type": "Organization",
+    "name": "熊本県"
+   },
+   "url": "https://www.pref.kumamoto.jp/soshiki/21/276337.html",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "熊本県",
+   "条件:設立からの年数の上限": 1,
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:hc-zaidan-community",
+   "@type": "MonetaryGrant",
+   "name": "住まいとコミュニティづくり活動助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人 ハウジングアンドコミュニティ財団"
+   },
+   "url": "https://www.hc-zaidan.or.jp/josei.html",
+   "isBasedOn": [
+    "https://www.hc-zaidan.or.jp/josei.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.hc-zaidan.or.jp/organizations.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:fukuoka-social-startup",
+   "@type": "MonetaryGrant",
+   "name": "福岡市 ソーシャルスタートアップ成長支援事業補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "福岡市"
+   },
+   "url": "https://www.city.fukuoka.lg.jp/keizai/r-support/business/socialhojyokinn-r8nd.html",
+   "条件:締切": "2027-05-11",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "福岡県",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:akaihane-kikin",
+   "@type": "MonetaryGrant",
+   "name": "赤い羽根福祉基金 2027年度事業助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "社会福祉法人中央共同募金会"
+   },
+   "url": "https://www.akaihane.or.jp/subsidies/sub-kikin/50818/",
+   "isBasedOn": [
+    "https://www.akaihane.or.jp/subsidies/sub-kikin/50818/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.akaihane.or.jp/kikin/"
+   ],
+   "条件:締切": "2026-12-10",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:noritz-nukumori",
+   "@type": "MonetaryGrant",
+   "name": "ノーリツぬくもり財団 2027年度こども食堂ぬくもり助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人ノーリツぬくもり財団"
+   },
+   "url": "https://musubie.org/grant-list/open/34502",
+   "isBasedOn": [
+    "https://musubie.org/grant-list/open/34502"
+   ],
+   "条件:締切": "2026-12-10",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:nisshasai-josei",
+   "@type": "MonetaryGrant",
+   "name": "日本社会福祉弘済会 2027年度 社会福祉助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "日本社会福祉弘済会"
+   },
+   "url": "https://www.nisshasai.jp/fukusijyoseijigyo/jyoseiyoukou-2027.html",
+   "isBasedOn": [
+    "https://www.nisshasai.jp/fukusijyoseijigyo/jyoseiyoukou-2027.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.nisshasai.jp/fukusijyoseijigyo/index.html"
+   ],
+   "条件:締切": "2026-12-15",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:nippon-foundation-saigai",
+   "@type": "MonetaryGrant",
+   "name": "日本財団 2026年度 災害復興支援助成 (令和8年熊本地震)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人日本財団"
+   },
+   "url": "https://www.nippon-foundation.or.jp/grant_application/programs/disaster2026",
+   "isBasedOn": [
+    "https://www.nippon-foundation.or.jp/grant_application/programs/disaster2026"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.nippon-foundation.or.jp/wp-content/uploads/2026/09/wha_pro_disaster2026_01.pdf"
+   ],
+   "条件:締切": "2026-12-16",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "熊本県",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:susaki-keizoku",
+   "@type": "MonetaryGrant",
+   "name": "洲崎福祉財団 継続助成 (西日本・首都圏)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人洲崎福祉財団"
+   },
+   "url": "https://swf.or.jp/support2/",
+   "isBasedOn": [
+    "https://swf.or.jp/support2/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://swf.or.jp/support2-results"
+   ],
+   "条件:締切": "2026-12-19",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:対象の地域": "三重県・滋賀県・京都府・大阪府・兵庫県・奈良県・和歌山県・鳥取県・島根県・岡山県・広島県・山口県・徳島県・香川県・愛媛県・高知県・福岡県・佐賀県・長崎県・熊本県・大分県・宮崎県・鹿児島県・沖縄県・東京都・神奈川県・埼玉県・千葉県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:shinnyoen-kodomo",
+   "@type": "MonetaryGrant",
+   "name": "2026年度 真如苑「こども食堂応援プログラム」",
+   "funder": {
+    "@type": "Organization",
+    "name": "宗教法人真如苑"
+   },
+   "url": "https://kobo.shinnyo-en.or.jp/kodomo/",
+   "isBasedOn": [
+    "https://kobo.shinnyo-en.or.jp/kodomo/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://kobo.shinnyo-en.or.jp/kodomo/records"
+   ],
+   "条件:締切": "2026-12-22",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人は非営利徹底型に限る",
+   "条件:活動実績の年数の下限": 1,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:jnj-community-healthcare",
+   "@type": "MonetaryGrant",
+   "name": "2027年度 ジョンソン・エンド・ジョンソン コミュニティ・ヘルスケア・プログラム",
+   "funder": {
+    "@type": "Organization",
+    "name": "特定非営利活動法人市民社会創造ファンド"
+   },
+   "url": "https://civilfund.org/activity/jciprogram_entry2027/",
+   "isBasedOn": [
+    "https://civilfund.org/activity/jciprogram_entry2027/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://civilfund.org/activity/jciprogram_entry2026/result/",
+    "https://civilfund.org/activity/jciprogram_2025/result/"
+   ],
+   "条件:締切": "2027-01-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人は非営利徹底型に限る",
+   "条件:設立からの年数の下限": 2,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:rohto-yume",
+   "@type": "MonetaryGrant",
+   "name": "ロート子どもの夢基金 第4回助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "特定非営利活動法人ピースウィンズ・ジャパン"
+   },
+   "url": "https://warabe.peace-winds.org/news/1143/",
+   "isBasedOn": [
+    "https://warabe.peace-winds.org/news/1143/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.rohto.co.jp/sustainability/society/education/yumekikin/"
+   ],
+   "条件:締切": "2026-12-25",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 3,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:wam-josei",
+   "@type": "MonetaryGrant",
+   "name": "WAM助成 (社会福祉振興助成事業) 通常助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "独立行政法人福祉医療機構"
+   },
+   "url": "https://www.wam.go.jp/hp/wamjosei_boshu/",
+   "isBasedOn": [
+    "https://www.wam.go.jp/hp/wp-content/uploads/r8jyosei_youryou_tsujyo.pdf",
+    "https://www.wam.go.jp/hp/wp-content/uploads/r8tsujyo_QA.pdf"
+   ],
+   "条件:締切": "2027-01-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:任意団体に加わる条件": "理事が2人以上いて、意思決定の組織を規約に定めている団体に限る",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:famima-musubie-start",
+   "@type": "MonetaryGrant",
+   "name": "ファミリーマート&むすびえ こども食堂スタート応援助成プログラム 2026年度冬期",
+   "funder": {
+    "@type": "Organization",
+    "name": "認定NPO法人全国こども食堂支援センター・むすびえ"
+   },
+   "url": "https://musubie.org/grant-list/open/33876",
+   "isBasedOn": [
+    "https://musubie.org/wp/wp-content/uploads/2026/10/20261016_startouen_guideline.pdf",
+    "https://musubie.org/wp/wp-content/uploads/2026/10/20261016_startouen_yoko.pdf"
+   ],
+   "条件:締切": "2026-12-28",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:haruyama-shogai",
+   "@type": "MonetaryGrant",
+   "name": "はるやま財団 障害者支援団体等の活動に対する支援事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人はるやま財団"
+   },
+   "url": "http://www.haruyama.co.jp/zaidan/assistance.php",
+   "isBasedOn": [
+    "http://www.haruyama.co.jp/zaidan/common/pdf/joseikin_senkoukitei.pdf",
+    "http://www.haruyama.co.jp/zaidan/assistance.php"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.haruyama.co.jp/zaidan/assistance.php"
+   ],
+   "条件:締切": "2026-12-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "障害のある人などに限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:watanabe-civil-society",
+   "@type": "MonetaryGrant",
+   "name": "渡邉利三シビル・ソサエティ基金 (第1回公募)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人パブリックリソース財団"
+   },
+   "url": "https://www.public.or.jp/project/f0189",
+   "isBasedOn": [
+    "https://www.public.or.jp/project/f0189",
+    "https://www.public.or.jp/_files/ugd/6af0a2_2b6ddf23069b483c9859518e554e4be6.pdf"
+   ],
+   "条件:締切": "2027-01-04",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:活動実績の年数の下限": 3,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:susaki-ippan",
+   "@type": "MonetaryGrant",
+   "name": "洲崎福祉財団 一般助成 (2027年度上期・東日本エリア)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人洲崎福祉財団"
+   },
+   "url": "https://swf.or.jp/support1/",
+   "isBasedOn": [
+    "https://swf.or.jp/support1/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://swf.or.jp/support1-results"
+   ],
+   "条件:締切": "2027-02-13",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:任意団体に加わる条件": "3年以上の実績があり、2年以内に法人になる予定の団体に限る",
+   "条件:対象の地域": "北海道・青森県・岩手県・宮城県・秋田県・山形県・福島県・茨城県・栃木県・群馬県・埼玉県・千葉県・東京都・神奈川県・新潟県・富山県・石川県・福井県・山梨県・長野県・岐阜県・静岡県・愛知県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:nihon-manabi-fund",
+   "@type": "MonetaryGrant",
+   "name": "第6回「日本の学び応援基金」助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人日本フィランソロピック財団"
+   },
+   "url": "https://np-foundation.or.jp/information/000434.html",
+   "isBasedOn": [
+    "https://np-foundation.or.jp/information/media/6th_nihonnomanabi_bosyuyoukou.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://np-foundation.or.jp/list/jikotan.html"
+   ],
+   "条件:締切": "2027-01-07",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:活動実績の年数の下限": 2,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:lifull-homes-fund",
+   "@type": "MonetaryGrant",
+   "name": "第4回 LIFULL HOME'S基金",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人日本フィランソロピック財団"
+   },
+   "url": "https://np-foundation.or.jp/information/000435.html",
+   "isBasedOn": [
+    "https://np-foundation.or.jp/information/000435.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://np-foundation.or.jp/list/lifull.html"
+   ],
+   "条件:締切": "2027-01-07",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 2,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:akaihane-ashida",
+   "@type": "MonetaryGrant",
+   "name": "芦田金雄基金 障がいのある人が地域でいきいき働ける活動づくり助成 (第1回)",
+   "funder": {
+    "@type": "Organization",
+    "name": "社会福祉法人中央共同募金会"
+   },
+   "url": "https://www.akaihane.or.jp/subsidies/50985/",
+   "isBasedOn": [
+    "https://www.akaihane.or.jp/subsidies/50985/"
+   ],
+   "条件:締切": "2027-01-08",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 1,
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:parkinson-qol",
+   "@type": "MonetaryGrant",
+   "name": "第4回「パーキンソン病QOL基金」助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人日本フィランソロピック財団"
+   },
+   "url": "https://np-foundation.or.jp/information/000431.html",
+   "isBasedOn": [
+    "https://np-foundation.or.jp/information/000431.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://np-foundation.or.jp/list/pdqol.html"
+   ],
+   "条件:締切": "2027-01-08",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 1,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:hatachi-kikin",
+   "@type": "MonetaryGrant",
+   "name": "ハタチ基金 2027年度助成金",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益社団法人ハタチ基金"
+   },
+   "url": "https://hatachikikin.com/post-10722.html",
+   "isBasedOn": [
+    "https://hatachikikin.com/post-10722.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://hatachikikin.com/post-10462.html",
+    "https://hatachikikin.com/post-9867.html",
+    "https://hatachikikin.com/post-9293.html"
+   ],
+   "条件:締切": "2027-01-13",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "岩手県・宮城県・福島県",
+   "条件:活動実績の年数の下限": 3,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kagome-miraiyasai",
+   "@type": "MonetaryGrant",
+   "name": "2027年度 カゴメみらいやさい財団助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "カゴメみらいやさい財団"
+   },
+   "url": "https://kagome-miraiyasai.or.jp/support",
+   "isBasedOn": [
+    "https://kagome-miraiyasai.or.jp/support"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://kagome-miraiyasai.or.jp/bussiness/"
+   ],
+   "条件:締切": "2027-01-15",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mitsubishi-welfare",
+   "@type": "MonetaryGrant",
+   "name": "第58回 (2027年度) 三菱財団社会福祉事業並びに研究助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人三菱財団"
+   },
+   "url": "https://www.mitsubishi-zaidan.jp/support/social-welfare.html",
+   "isBasedOn": [
+    "https://www.mitsubishi-zaidan.jp/support/data/2027social-welfare-app-gui.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.mitsubishi-zaidan.jp/support/list.html"
+   ],
+   "条件:締切": "2027-01-15",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "研究者の共同体など、財団が認める団体に限る",
+   "条件:個人に加わる条件": "調査研究に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:noevir-green",
+   "@type": "MonetaryGrant",
+   "name": "ノエビアグリーン財団 2026年度助成事業 (団体)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人ノエビアグリーン財団"
+   },
+   "url": "https://www.noevirgreen.or.jp/grants/organization/",
+   "isBasedOn": [
+    "https://www.noevirgreen.or.jp/grants/organization/pdf/boshu_261104.pdf",
+    "https://noevirgreen.yoshida-p.net/file/shinsei_manual_org.pdf",
+    "https://www.noevirgreen.or.jp/faq/",
+    "https://www.noevirgreen.or.jp/grants/organization/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.noevirgreen.or.jp/grants/organization/list/"
+   ],
+   "条件:締切": "2027-01-15",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:任意団体に加わる条件": "規約と事務所があり、意思決定と会計の体制が整っている団体に限る",
+   "条件:活動実績の年数の下限": 3,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:sugai-green",
+   "@type": "MonetaryGrant",
+   "name": "菅井グリーン基金 (2027年)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人公益推進協会"
+   },
+   "url": "https://kosuikyo.com/wp-content/themes/standard_black_cmspro/img/sugai_youkou_2027.pdf",
+   "isBasedOn": [
+    "https://kosuikyo.com/wp-content/themes/standard_black_cmspro/img/sugai_youkou_2027.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://kosuikyo.com/2026%e5%b9%b4%e3%80%80%e5%8a%a9%e6%88%90%e5%85%88%e4%b8%80%e8%a6%a7"
+   ],
+   "条件:締切": "2027-01-26",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 1,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:zengokyo-kouken",
+   "@type": "MonetaryGrant",
+   "name": "第28回 社会貢献基金助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般社団法人全日本冠婚葬祭互助協会"
+   },
+   "url": "https://www.zengokyo.or.jp/social/fund/support/",
+   "isBasedOn": [
+    "https://www.zengokyo.or.jp/social/fund/support/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.zengokyo.or.jp/topics/detail.php?t=58"
+   ],
+   "条件:締切": "2027-01-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 3,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tohoku-chiiki-kyoso",
+   "@type": "MonetaryGrant",
+   "name": "東北電力 地域共想プログラム 第2期 (2027-2028)",
+   "funder": {
+    "@type": "Organization",
+    "name": "東北電力株式会社"
+   },
+   "url": "https://chiikikyoso.tohoku-epco.co.jp/",
+   "isBasedOn": [
+    "https://chiikikyoso.tohoku-epco.co.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tohoku-epco.co.jp/news/normal/1247614_2558.html"
+   ],
+   "条件:締切": "2027-01-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "青森県・岩手県・宮城県・秋田県・山形県・福島県・新潟県",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:wakaba-kikin",
+   "@type": "MonetaryGrant",
+   "name": "NHK厚生文化事業団 わかば基金 (第39回・2027年度)",
+   "funder": {
+    "@type": "Organization",
+    "name": "社会福祉法人NHK厚生文化事業団"
+   },
+   "url": "https://www.npwo.or.jp/category/wakaba",
+   "isBasedOn": [
+    "https://www.npwo.or.jp/category/wakaba"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.npwo.or.jp/info/33765",
+    "https://www.npwo.or.jp/info/32081",
+    "https://www.npwo.or.jp/info/30478"
+   ],
+   "条件:締切": "2027-03-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:shizen-koen-kikin",
+   "@type": "MonetaryGrant",
+   "name": "自然公園等保護基金 (2027年)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人公益推進協会"
+   },
+   "url": "https://kosuikyo.com/wp-content/themes/standard_black_cmspro/img/shizenhogo_yoko_2027.pdf",
+   "isBasedOn": [
+    "https://kosuikyo.com/wp-content/themes/standard_black_cmspro/img/shizenhogo_yoko_2027.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://kosuikyo.com/%E5%8A%A9%E6%88%90%E5%85%88%E4%B8%80%E8%A6%A7-3"
+   ],
+   "条件:締切": "2027-02-02",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:任意団体に加わる条件": "5人以上で、会則や予算書などを整えている団体に限る",
+   "条件:活動実績の年数の下限": 2,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:daido-senior-volunteer",
+   "@type": "MonetaryGrant",
+   "name": "大同生命厚生事業団 シニアボランティア活動助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人大同生命厚生事業団"
+   },
+   "url": "https://www.daido-life-welfare.or.jp/senior-volunteer.html",
+   "isBasedOn": [
+    "https://www.daido-life-welfare.or.jp/senior-volunteer.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.daido-life-welfare.or.jp/senior-volunteer.html"
+   ],
+   "条件:締切": "2027-05-18",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:taiyo-life-jigyo",
+   "@type": "MonetaryGrant",
+   "name": "太陽生命厚生財団 事業助成 (2027年度)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人太陽生命厚生財団"
+   },
+   "url": "https://www.taiyolife-zaidan.or.jp/promotion_recruitment/business/",
+   "isBasedOn": [
+    "https://www.taiyolife-zaidan.or.jp/promotion_recruitment/business/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.taiyolife-zaidan.or.jp/achievements/list.html"
+   ],
+   "条件:締切": "2027-06-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人は、定款で剰余金の分配を禁止している場合などに限る",
+   "条件:任意団体に加わる条件": "代表と規約があり、組織的に活動している団体に限る",
+   "条件:活動実績の年数の下限": 1,
+   "条件:活動人数の下限": 5,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:toto-mizu",
+   "@type": "MonetaryGrant",
+   "name": "TOTO水環境基金 (国内助成)",
+   "funder": {
+    "@type": "Organization",
+    "name": "TOTO株式会社"
+   },
+   "url": "https://jp.toto.com/company/sustainability/mizukikin/apply/",
+   "isBasedOn": [
+    "https://jp.toto.com/assets/files/TOTO_WEF_2026_%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85%20.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://jp.toto.com/company/sustainability/mizukikin/activitygroup/"
+   ],
+   "条件:締切": "2027-08-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kodomo-mirai-ouen",
+   "@type": "MonetaryGrant",
+   "name": "こどもの未来応援基金 未来応援ネットワーク事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "独立行政法人福祉医療機構"
+   },
+   "url": "https://www.wam.go.jp/hp/miraiouen_r9/",
+   "isBasedOn": [
+    "https://www.wam.go.jp/hp/miraiouen_r9/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://kodomonomiraiouen.cfa.go.jp/support/network"
+   ],
+   "条件:締切": "2027-09-17",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:zenrosai-chiiki",
+   "@type": "MonetaryGrant",
+   "name": "こくみん共済 coop 地域貢献助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "こくみん共済 coop"
+   },
+   "url": "https://www.zenrosai.coop/zenrosai/csr/josei",
+   "isBasedOn": [
+    "https://www.zenrosai.coop/zenrosai/csr/josei"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.zenrosai.coop/zenrosai/csr/josei/archive.html"
+   ],
+   "条件:締切": "2027-09-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の下限": 1,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:seven-eleven-kankyo",
+   "@type": "MonetaryGrant",
+   "name": "セブン-イレブン記念財団 環境市民活動助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人セブン-イレブン記念財団"
+   },
+   "url": "https://www.7midori.org/josei/",
+   "isBasedOn": [
+    "https://www.7midori.org/contents/wp-content/uploads/2026/07/7zaidan_panf_web02.pdf",
+    "https://www.7midori.org/josei/josei/faq/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.7midori.org/josei/dantai-old/"
+   ],
+   "条件:締切": "2027-10-29",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "公益社団法人・公益財団法人は対象外",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:kirin-chiiki",
+   "@type": "MonetaryGrant",
+   "name": "令和9年度 キリン・地域のちから応援事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人キリン福祉財団"
+   },
+   "url": "https://foundation.kirinholdings.com/subsidy/r9/r9_chiiki_guide.pdf",
+   "isBasedOn": [
+    "https://foundation.kirinholdings.com/subsidy/r9/r9_chiiki_guide.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://foundation.kirinholdings.com/subsidy/pastkobo.html"
+   ],
+   "条件:締切": "2027-10-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動人数の下限": 4,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:kirin-fukushi-kaitaku",
+   "@type": "MonetaryGrant",
+   "name": "令和9年度 キリン・福祉のちから開拓事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人キリン福祉財団"
+   },
+   "url": "https://foundation.kirinholdings.com/subsidy/r9/fukushi.html",
+   "isBasedOn": [
+    "https://foundation.kirinholdings.com/subsidy/r9/fukushi.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://foundation.kirinholdings.com/subsidy/pastkobo.html"
+   ],
+   "条件:締切": "2027-10-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:活動人数の下限": 10,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:nenga-kifu",
+   "@type": "MonetaryGrant",
+   "name": "日本郵便 年賀寄付金配分 (社会貢献事業助成)",
+   "funder": {
+    "@type": "Organization",
+    "name": "日本郵便株式会社"
+   },
+   "url": "https://www.post.japanpost.jp/about/csr/society/donation/topics/r080831_01.html",
+   "isBasedOn": [
+    "https://www.post.japanpost.jp/about/csr/society/donation/allocations/applications/applications.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.post.japanpost.jp/about/csr/society/donation/allocations/status.html"
+   ],
+   "条件:締切": "2027-11-17",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:NPO法人に加わる条件": "定款と決算書を内閣府のサイトに載せているNPO法人に限る",
+   "条件:設立からの年数の下限": 1,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:nippon-foundation-koeki",
+   "@type": "MonetaryGrant",
+   "name": "日本財団 公益・福祉の助成 (翌年度分の募集)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人日本財団"
+   },
+   "url": "https://www.nippon-foundation.or.jp/grant_application",
+   "isBasedOn": [
+    "https://www.nippon-foundation.or.jp/grant_application"
+   ],
+   "条件:締切": "2027-10-29",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:erca-jfge",
+   "@type": "MonetaryGrant",
+   "name": "地球環境基金助成金",
+   "funder": {
+    "@type": "Organization",
+    "name": "独立行政法人環境再生保全機構"
+   },
+   "url": "https://www.erca.go.jp/jfge/info/LP/index.html",
+   "isBasedOn": [
+    "https://www.erca.go.jp/jfge/info/LP/assets/doc/2027_Leaflet.pdf",
+    "https://www.erca.go.jp/jfge/info/LP/assets/doc/2027_Application.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.erca.go.jp/jfge/subsidy/organization/report/index.html"
+   ],
+   "条件:締切": "2027-11-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "一般社団法人・一般財団法人は非営利型に限る",
+   "条件:任意団体に加わる条件": "規約・役員・事務所などの要件を満たす団体に限る",
+   "条件:活動実績の年数の下限": 1,
+   "条件:支払い": "後払い（申請して認められれば、一部を先に受け取れる）",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-23"
+  },
+  {
+   "@id": "urn:grant:coop-kyosai-sasaeai",
+   "@type": "MonetaryGrant",
+   "name": "CO・OP共済 地域ささえあい助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "日本コープ共済生活協同組合連合会"
+   },
+   "url": "https://coopkyosai.coop/csr/socialwelfare/",
+   "isBasedOn": [
+    "https://coopkyosai.coop/csr/socialwelfare/pdf/flyer_hajimeru_hiromeru.pdf",
+    "https://coopkyosai.coop/csr/socialwelfare/info.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://coopkyosai.coop/csr/socialwelfare/achievements.html"
+   ],
+   "条件:締切": "2027-11-12",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:NPO法人に加わる条件": "応募できるのは「協働はじめる助成」か「協働ひろめる助成」だけ",
+   "条件:一般社団法人・一般財団法人に加わる条件": "応募できるのは「協働はじめる助成」か「協働ひろめる助成」だけ",
+   "条件:任意団体に加わる条件": "応募できるのは「協働はじめる助成」か「協働ひろめる助成」だけ",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:sawayaka-tasukeai",
+   "@type": "MonetaryGrant",
+   "name": "地域助け合い基金",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人さわやか福祉財団"
+   },
+   "url": "https://www.sawayakazaidan.or.jp/community-fund/subsidy/",
+   "isBasedOn": [
+    "https://www.sawayakazaidan.or.jp/community-fund/subsidy/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.sawayakazaidan.or.jp/community-fund/subsidy_list/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:soundhouse-kodomo",
+   "@type": "MonetaryGrant",
+   "name": "サウンドハウスこどものみらい財団 助成金",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人サウンドハウスこどものみらい財団"
+   },
+   "url": "https://www.kodomozaidan.org/requirements/",
+   "isBasedOn": [
+    "https://www.kodomozaidan.org/requirements/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.kodomozaidan.org/beneficiary/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:活動実績の年数の下限": 1,
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:yamato-fukushi",
+   "@type": "MonetaryGrant",
+   "name": "ヤマト福祉財団 障がい者福祉助成金",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人ヤマト福祉財団"
+   },
+   "url": "https://www.yamato-fukushi.jp/works/subsidy.html",
+   "isBasedOn": [
+    "https://www.yamato-fukushi.jp/works/subsidy.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.yamato-fukushi.jp/works/subsidy-results.html"
+   ],
+   "条件:締切": "2026-11-30",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:任意団体に加わる条件": "会則か規約と、直近の総会の議事録が必要",
+   "条件:活動実績の年数の下限": 1,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:harada-sekizen",
+   "@type": "MonetaryGrant",
+   "name": "原田積善会 助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人原田積善会"
+   },
+   "url": "http://www.haradasekizenkai.or.jp/grant/app.html",
+   "isBasedOn": [
+    "http://www.haradasekizenkai.or.jp/grant/app.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.haradasekizenkai.or.jp/grant/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:philanthropy-agemasu",
+   "@type": "MonetaryGrant",
+   "name": "物品寄贈「あげます・もらいます」",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益社団法人日本フィランソロピー協会"
+   },
+   "url": "https://www.philanthropy.or.jp/agemasu/",
+   "isBasedOn": [
+    "https://www.philanthropy.or.jp/agemasu/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.philanthropy.or.jp/project/agemasu/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:borasapo-kumamoto",
+   "@type": "MonetaryGrant",
+   "name": "ボラサポ・令和8年熊本地震 (災害ボランティア・NPO活動サポート募金の助成)",
+   "funder": {
+    "@type": "Organization",
+    "name": "社会福祉法人中央共同募金会"
+   },
+   "url": "https://www.akaihane.or.jp/saigai-news/50880/",
+   "isBasedOn": [
+    "https://www.akaihane.or.jp/wp/wp-content/uploads/ouboyoukou-kumamotolong2.pdf",
+    "https://www.akaihane.or.jp/saigai-news/50880/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.akaihane.or.jp/saigai/2026kumamoto_earthquake/"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "熊本県",
+   "条件:活動人数の下限": 5,
+   "条件:共同応募": "必要",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:meijiyasuda-dento",
+   "@type": "MonetaryGrant",
+   "name": "令和9年度 地域の伝統文化助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人明治安田クオリティオブライフ文化財団"
+   },
+   "url": "https://www.meijiyasuda-qol-bunka.or.jp/culture/guide/",
+   "isBasedOn": [
+    "https://www.meijiyasuda-qol-bunka.or.jp/culture/guide/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.meijiyasuda-qol-bunka.or.jp/culture/organpaper/pdf/qol_culture_33.pdf#page=17"
+   ],
+   "条件:締切": "2026-12-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:rengo-ai-no-campa",
+   "@type": "MonetaryGrant",
+   "name": "連合・愛のカンパ 助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "日本労働組合総連合会"
+   },
+   "url": "https://www.jtuc-rengo.or.jp/activity/kizuna/campa/",
+   "isBasedOn": [
+    "https://www.jtuc-rengo.or.jp/activity/kizuna/campa/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jtuc-rengo.or.jp/activity/kizuna/campa/"
+   ],
+   "条件:締切": "2027-03-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:一般社団法人・一般財団法人に加わる条件": "応募できるのは中央助成（全国や海外で活動する団体が対象）だけ。地域助成は対象外",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-tenjikai",
+   "@type": "MonetaryGrant",
+   "name": "展示会出展助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/tenjikai/r8/index.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/tenjikai/r8/h0iqeh000000fv8i-att/R8_tenjikai_boshuuyoukou_v1-1.pdf"
+   ],
+   "条件:締切": "2027-01-14",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の下限": 2,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:gsv-cup",
+   "@type": "MonetaryGrant",
+   "name": "GSV Cup 50 (ASU+GSV Summit)",
+   "funder": {
+    "@type": "Organization",
+    "name": "ASU+GSV Summit"
+   },
+   "url": "https://asugsvsummit.com/gsv-cup",
+   "isBasedOn": [
+    "https://asugsvsummit.com/gsv-cup",
+    "https://www.asugsvsummit.com/gsv-cup-faq"
+   ],
+   "条件:締切": "2026-12-02",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-soui",
+   "@type": "MonetaryGrant",
+   "name": "経営力強化に向けた創意工夫チャレンジ促進事業 (新市場・新分野進出コース)",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/soui-challenge/shin-shijou/index.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/soui-challenge/shin-shijou/index.html",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/soui-challenge/shin-shijou/h0iqeh000000pwvq-att/R8soui-challenge-shin-shijou_faq.pdf",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/soui-challenge/shin-shijou/h0iqeh000000pwvq-att/R8soui-challenge_shin-shijou_boshuyoukou_02.pdf"
+   ],
+   "条件:締切": "2027-01-14",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:adachi-homepage",
+   "@type": "MonetaryGrant",
+   "name": "足立区 ホームページ作成・更新補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "足立区"
+   },
+   "url": "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/2022ho-mupe-zisakusei-koushinhozyokin.html",
+   "isBasedOn": [
+    "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/2022ho-mupe-zisakusei-koushinhozyokin.html"
+   ],
+   "条件:締切": "2027-01-29",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tokyo-startup-teian",
+   "@type": "MonetaryGrant",
+   "name": "スタートアップによる事業提案制度",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都 スタートアップ戦略推進本部"
+   },
+   "url": "https://www.startupandglobalfinancialcity.metro.tokyo.lg.jp/startup/initiatives/post-53/",
+   "isBasedOn": [
+    "https://www.startupandglobalfinancialcity.metro.tokyo.lg.jp/startup/initiatives/post-53/"
+   ],
+   "条件:締切": "2027-01-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mitsubishi-mirai",
+   "@type": "MonetaryGrant",
+   "name": "三菱みらい育成財団 助成 (カテゴリー2 教育事業者等のプログラム)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 三菱みらい育成財団"
+   },
+   "url": "https://www.mmfe.or.jp/entry/category02/",
+   "isBasedOn": [
+    "https://www.mmfe.or.jp/entry/category02/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.mmfe.or.jp/partners/"
+   ],
+   "条件:締切": "2027-04-02",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:活動実績の年数の下限": 1,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:ict-startup-league",
+   "@type": "MonetaryGrant",
+   "name": "総務省 ICTスタートアップリーグ",
+   "funder": {
+    "@type": "Organization",
+    "name": "総務省"
+   },
+   "url": "https://ict.startupleague.go.jp/",
+   "isBasedOn": [
+    "https://ict.startupleague.go.jp/",
+    "https://ict.startupleague.go.jp/qa/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://ict.startupleague.go.jp/member/"
+   ],
+   "条件:締切": "2027-03-24",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "起業を目指すグループに限る",
+   "条件:個人に加わる条件": "起業を目指す個人に限る",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:go-tech",
+   "@type": "MonetaryGrant",
+   "name": "成長型中小企業等研究開発支援事業 (Go-Tech事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁"
+   },
+   "url": "https://mirasapo-plus.go.jp/infomation/31281/",
+   "isBasedOn": [
+    "https://mirasapo-plus.go.jp/infomation/31281/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.chusho.meti.go.jp/support/innovation/2025/250626saitaku_02.pdf",
+    "https://www.chusho.meti.go.jp/support/innovation/2024/240624saitaku_02.pdf"
+   ],
+   "条件:締切": "2027-04-16",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "ほかの団体と組めばできる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:xprize-accelerate-learning",
+   "@type": "MonetaryGrant",
+   "name": "XPRIZE Accelerate Learning",
+   "funder": {
+    "@type": "Organization",
+    "name": "XPRIZE Foundation"
+   },
+   "url": "https://www.xprize.org/competitions/accelerate-learning",
+   "isBasedOn": [
+    "https://www.xprize.org/competitions/accelerate-learning",
+    "https://assets-us-01.kc-usercontent.com:443/9bc15d1f-8a5c-007d-b507-e3496e85af86/427a9389-bb68-4206-985e-55905264df8c/v1.0_XPRIZE%20Accelerate%20Learning%20Guidelines_20261110.pdf"
+   ],
+   "条件:締切": "2027-02-16",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "1人だけのチームに限る",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:ipa-p4t-ed",
+   "@type": "MonetaryGrant",
+   "name": "P4T-Ed (Partnerships for Tech in Education) Research & Testing",
+   "funder": {
+    "@type": "Organization",
+    "name": "Innovations for Poverty Action・Jacobs Foundation"
+   },
+   "url": "https://www.poverty-action.org/p4t-ed",
+   "過去の採択先の公式ページ": [
+    "https://poverty-action.org/p4t-ed"
+   ],
+   "条件:締切": "2027-02-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tokyo-shinseihin",
+   "@type": "MonetaryGrant",
+   "name": "新製品・新技術開発助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shinseihin.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shinseihin.html",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/rmepal000000ec2j-att/03_R8shinseihin_bosyuuyoukou.pdf",
+    "https://www.tokyo-kosha.or.jp/support/josei/faq/hani.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tokyo-kosha.or.jp/support/josei/kigyo/index.html"
+   ],
+   "条件:締切": "2027-04-16",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:jica-quest",
+   "@type": "MonetaryGrant",
+   "name": "JICA 共創×革新プログラム QUEST",
+   "funder": {
+    "@type": "Organization",
+    "name": "JICA"
+   },
+   "url": "https://quest.jica.go.jp/",
+   "isBasedOn": [
+    "https://quest.jica.go.jp/",
+    "https://quest.jica.go.jp/wp-content/uploads/2026/04/59125440d05f9de837f14ec7b4767d3a.pdf",
+    "https://quest.jica.go.jp/wp-content/uploads/2026/04/3e61f31c0cfc78e2543336efa1ad2d90.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://quest.jica.go.jp/news/%E5%85%B1%E5%89%B5x%E9%9D%A9%E6%96%B0%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0%E3%80%8Cquest%E3%80%8D2026%E3%80%81%E6%8E%A1%E6%8A%9E%E4%BA%8B%E6%A5%AD%E3%81%8C%E6%B1%BA%E5%AE%9A%E3%81%97/",
+    "https://www.jica.go.jp/information/seminar/2025/1572824_66420.html"
+   ],
+   "条件:締切": "2027-05-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:toyota-international",
+   "@type": "MonetaryGrant",
+   "name": "トヨタ財団 国際助成プログラム",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人トヨタ財団"
+   },
+   "url": "https://www.toyotafound.or.jp/grant/international/",
+   "isBasedOn": [
+    "http://toyotafound.or.jp/grant/international/data/sample_JP_2026IGP_Applicationform.pdf",
+    "https://www.toyotafound.or.jp/grant/faq/international.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://toyotafound.my.salesforce-sites.com/pSearch2"
+   ],
+   "条件:締切": "2027-05-29",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "団体の名前ではなく、代表者個人の名前で申請する",
+   "条件:一般社団法人・一般財団法人に加わる条件": "団体の名前ではなく、代表者個人の名前で申請する",
+   "条件:任意団体に加わる条件": "団体の名前ではなく、代表者個人の名前で申請する",
+   "条件:対象の地域": "海外",
+   "条件:共同応募": "必要",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:adachi-shinseihin",
+   "@type": "MonetaryGrant",
+   "name": "足立区 新製品・新事業開発補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "足立区"
+   },
+   "url": "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/yushi-b-chosen.html",
+   "isBasedOn": [
+    "https://www.city.adachi.tokyo.jp/documents/1317/sinseihin_bosyuyoukou.pdf",
+    "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/yushi-b-chosen.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/30sinnseihinnhojyokigyou.html"
+   ],
+   "条件:締切": "2027-06-04",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の下限": 3,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-venture-award",
+   "@type": "MonetaryGrant",
+   "name": "東京都ベンチャー技術大賞",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都 産業労働局"
+   },
+   "url": "https://venture-award.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://venture-award.metro.tokyo.lg.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://venture-award.metro.tokyo.lg.jp/"
+   ],
+   "条件:締切": "2027-05-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:meti-global-south",
+   "@type": "MonetaryGrant",
+   "name": "経産省 グローバルサウス未来志向型共創等事業費補助金 (小規模実証・FS)",
+   "funder": {
+    "@type": "Organization",
+    "name": "経済産業省"
+   },
+   "url": "https://www.meti.go.jp/policy/external_economy/cooperation/oda/index.html",
+   "過去の採択先の公式ページ": [
+    "https://gs-hojo-web-fspoc.jp/r6h-saitaku.html"
+   ],
+   "条件:締切": "2027-05-11",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "海外",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:tokyo-tsi-tech-award",
+   "@type": "MonetaryGrant",
+   "name": "Tokyo Social Innovation Tech Award (先端技術を活用した社会課題解決促進事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都 産業労働局"
+   },
+   "url": "https://www.tsi-tech-award.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://www.tsi-tech-award.metro.tokyo.lg.jp/",
+    "https://www.tsi-tech-award.metro.tokyo.lg.jp/assets/doc/2026/募集要項.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tsi-tech-award.metro.tokyo.lg.jp/history/"
+   ],
+   "条件:締切": "2027-06-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:mic-digital-infra-overseas",
+   "@type": "MonetaryGrant",
+   "name": "総務省 デジタルインフラの海外展開支援事業「ローカル・スタートアップ枠」",
+   "funder": {
+    "@type": "Organization",
+    "name": "総務省"
+   },
+   "url": "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000343.html",
+   "isBasedOn": [
+    "https://www.soumu.go.jp/menu_news/s-news/01tsushin06_02000343.html"
+   ],
+   "条件:締切": "2027-05-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:agency-fund",
+   "@type": "MonetaryGrant",
+   "name": "The Agency Fund Open Call",
+   "funder": {
+    "@type": "Organization",
+    "name": "The Agency Fund"
+   },
+   "url": "https://www.agency.fund/apply",
+   "isBasedOn": [
+    "https://cdn.prod.website-files.com/66f6fc43ffcf11d6015f4b64/69d8487aad3fc8e0b2d47f5e_Spring%202026%20TAF%20Open%20Call%20.pdf"
+   ],
+   "条件:締切": "2027-04-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:任意団体に加わる条件": "研究チームに限る",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:hundred-global-collection",
+   "@type": "MonetaryGrant",
+   "name": "HundrED Global Collection",
+   "funder": {
+    "@type": "Organization",
+    "name": "HundrED"
+   },
+   "url": "https://hundred.org/en/collections/hundred-global-collection-2028",
+   "isBasedOn": [
+    "https://hundred.org/en/collections/hundred-global-collection-2028",
+    "https://hundred.org/en/materials/submission-guide-general/download"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://foundation.hundred.org/en/collections"
+   ],
+   "条件:締切": "2027-05-01",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:活動実績の年数の下限": 1,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:globalxpander-tokyo",
+   "@type": "MonetaryGrant",
+   "name": "GlobalXpander Tokyo",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都"
+   },
+   "url": "https://globalxpander.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://globalxpander.metro.tokyo.lg.jp/dl/gxt_boshuyoukou2025.pdf",
+    "https://globalxpander.metro.tokyo.lg.jp/dl/gxt_faq2025.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://globalxpander.metro.tokyo.lg.jp/companies/"
+   ],
+   "条件:締切": "2027-06-11",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "ほかの団体と組めばできる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の上限": 10,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:mext-edu-port",
+   "@type": "MonetaryGrant",
+   "name": "EDU-Portニッポン 応援プロジェクト",
+   "funder": {
+    "@type": "Organization",
+    "name": "文部科学省"
+   },
+   "url": "https://www.eduport.mext.go.jp/case/support-project/offering/",
+   "isBasedOn": [
+    "https://www.eduport.mext.go.jp/epsite/wp-content/uploads/2026/05/R8_SupportPro_Koubo.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.eduport.mext.go.jp/case/support-project/offering/"
+   ],
+   "条件:締切": "2027-06-10",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-shijo",
+   "@type": "MonetaryGrant",
+   "name": "市場開拓助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shijo.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shijo.html",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/rmepal000000ej7o-att/R8shijo_boshuyoukou_2.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tokyo-kosha.or.jp/support/josei/kigyo/index.html"
+   ],
+   "条件:締切": "2027-05-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "応募できるのは「東京都支援製品の市場開拓助成」の枠だけ",
+   "条件:一般社団法人・一般財団法人に加わる条件": "応募できるのは「東京都支援製品の市場開拓助成」の枠だけ",
+   "条件:対象の地域": "東京都",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:elearning-award",
+   "@type": "MonetaryGrant",
+   "name": "日本e-Learning大賞",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般社団法人 日本オンライン教育産業協会・産経新聞社"
+   },
+   "url": "https://www.online-learning-forum.jp/",
+   "isBasedOn": [
+    "https://www.online-learning-forum.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.online-learning-forum.jp/award-winner/"
+   ],
+   "条件:締切": "2027-07-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mext-edu-app",
+   "@type": "MonetaryGrant",
+   "name": "文科省 教育分野に特化したアプリケーションの実証研究事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "文部科学省"
+   },
+   "url": "https://www.mext.go.jp/content/20260825-ope_dev02-000051779-5.pdf",
+   "条件:締切": "2027-06-18",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "募集の記載なし",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-genba-taiwa",
+   "@type": "MonetaryGrant",
+   "name": "現場対話型スタートアップ協働プロジェクト",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都 スタートアップ戦略推進本部"
+   },
+   "url": "https://dialogue-startup.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://dialogue-startup.metro.tokyo.lg.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://dialogue-startup.metro.tokyo.lg.jp/"
+   ],
+   "条件:締切": "2027-06-11",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:unesco-king-hamad",
+   "@type": "MonetaryGrant",
+   "name": "UNESCO King Hamad Bin Isa Al-Khalifa Prize for the Use of ICT in Education",
+   "funder": {
+    "@type": "Organization",
+    "name": "UNESCO"
+   },
+   "url": "https://www.unesco.org/en/prizes/ict-education",
+   "isBasedOn": [
+    "https://www.unesco.org/sites/default/files/medias/fichiers/2026/04/ICT-in-education-prize-guidelines-fr.pdf",
+    "https://www.unesco.org/en/prizes/ict-education"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.unesco.org/en/prizes/ict-education"
+   ],
+   "条件:締切": "2027-05-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:活動実績の年数の下限": 1,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-kadai-kaihatsu",
+   "@type": "MonetaryGrant",
+   "name": "課題解決型製品・サービス等の試作品開発・改良助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-kaihatsu/index.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-kaihatsu/h0iqeh000000qjv4-att/r8_kadai_kaihatsu_bosyuuyoukou_0914.pdf",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-kaihatsu/index.html"
+   ],
+   "条件:締切": "2027-07-02",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:jica-kusanone",
+   "@type": "MonetaryGrant",
+   "name": "JICA 草の根技術協力事業 (草の根協力支援型・パートナー型)",
+   "funder": {
+    "@type": "Organization",
+    "name": "JICA"
+   },
+   "url": "https://www.jica.go.jp/activities/schemes/partner/kusanone/index.html",
+   "isBasedOn": [
+    "https://www.jica.go.jp/activities/schemes/partner/kusanone/application/shien.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jica.go.jp/activities/schemes/partner/kusanone/shien/index.html",
+    "https://www.jica.go.jp/activities/schemes/partner/kusanone/partner/index.html"
+   ],
+   "条件:締切": "2027-10-22",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の下限": 2,
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:deloitte-wellbeing",
+   "@type": "MonetaryGrant",
+   "name": "デロイト トーマツ ウェルビーイング財団「コレクティブ・インパクトによる社会課題解決の推進」助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人デロイト トーマツ ウェルビーイング財団"
+   },
+   "url": "https://www.deloitte.com/jp/ja/about/people/social-responsibility/public-offering-for-collective-impact.html",
+   "isBasedOn": [
+    "https://www.deloitte.com/jp/ja/about/people/social-responsibility/public-offering-for-collective-impact.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.deloitte.com/content/dam/assets-zone1/jp/ja/docs/about/2026/grant-recipient.pdf",
+    "https://www.deloitte.com/content/dam/assets-zone1/jp/ja/docs/about/2025/collective-impact-public-offering-results-2025v2.pdf",
+    "https://www.deloitte.com/jp/ja/about/press-room/20241216.html"
+   ],
+   "条件:締切": "2027-08-06",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "ほかの団体と組めばできる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "ほかの団体と組めばできる",
+   "条件:個人の応募": "できない",
+   "条件:共同応募": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:japan-venture-awards",
+   "@type": "MonetaryGrant",
+   "name": "Japan Venture Awards (JVA)",
+   "funder": {
+    "@type": "Organization",
+    "name": "独立行政法人 中小企業基盤整備機構"
+   },
+   "url": "https://j-venture.smrj.go.jp/",
+   "isBasedOn": [
+    "https://j-venture.smrj.go.jp/faq/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://j-venture.smrj.go.jp/outline/files/JVA_awardlist.pdf"
+   ],
+   "条件:締切": "2027-08-19",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "中小企業の経営者などに限る",
+   "条件:設立からの年数の上限": 15,
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:jetro-j-starx-ai",
+   "@type": "MonetaryGrant",
+   "name": "JETRO J-StarX AI GTM Support Course",
+   "funder": {
+    "@type": "Organization",
+    "name": "JETRO"
+   },
+   "url": "https://www.jetro.go.jp/services/j-starx/gtm.html",
+   "isBasedOn": [
+    "https://www.jetro.go.jp/ext_images/services/jstarx/pdf/2026/gtm_v3.pdf",
+    "https://www.jetro.go.jp/services/j-starx/gtm.html"
+   ],
+   "条件:締切": "2027-08-16",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-senryaku-innovation",
+   "@type": "MonetaryGrant",
+   "name": "TOKYO戦略的イノベーション促進事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/tokyo-innovation.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/tokyo-innovation.html",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/rmepal000002621v-att/R8_boshuyoukou3_tokyo-innovation.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tokyo-kosha.or.jp/support/josei/kigyo/index.html"
+   ],
+   "条件:締切": "2027-08-11",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-kadai-hanro",
+   "@type": "MonetaryGrant",
+   "name": "課題解決型製品・サービス等の販路拡大助成 (課題解決販路)",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-hanro/index.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-hanro/h0iqeh0000010n08-att/R8kadai-hanro_boshuyoukou.pdf",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-hanro/index.html",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-hanro/faq.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tokyo-kosha.or.jp/support/josei/kigyo/index.html"
+   ],
+   "条件:締切": "2027-07-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の下限": 1,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:t4-global-edtech-prize",
+   "@type": "MonetaryGrant",
+   "name": "Global EdTech Prize",
+   "funder": {
+    "@type": "Organization",
+    "name": "T4 Education"
+   },
+   "url": "https://t4.education/global-edtech-prize",
+   "isBasedOn": [
+    "https://t4.education/global-edtech-prize"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://t4.education/global-edtech-prize/winners-and-finalists/"
+   ],
+   "条件:締切": "2027-07-09",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:英語": "必要",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mirai-no-kyoshitsu",
+   "@type": "MonetaryGrant",
+   "name": "経産省「未来の教室」実証事業 (学びと社会の在り方改革推進事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "経済産業省"
+   },
+   "url": "https://www.meti.go.jp/policy/servicepolicy/mirai_no_kyoshitsu/kobo/r8_kobo.html",
+   "条件:締切": "2027-08-03",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:rise-up-festa",
+   "@type": "MonetaryGrant",
+   "name": "Rise Up Festa (MUFGビジネスサポート・プログラム)",
+   "funder": {
+    "@type": "Organization",
+    "name": "株式会社 三菱UFJ銀行"
+   },
+   "url": "https://www.bk.mufg.jp/houjin/festa/",
+   "isBasedOn": [
+    "https://www.bk.mufg.jp/houjin/festa/pdf/boshuyoko.pdf",
+    "https://www.bk.mufg.jp/houjin/festa/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.bk.mufg.jp/houjin/festa/"
+   ],
+   "条件:締切": "2027-07-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の上限": 15,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:qs-reimagine-education",
+   "@type": "MonetaryGrant",
+   "name": "QS Reimagine Education Awards",
+   "funder": {
+    "@type": "Organization",
+    "name": "QS Quacquarelli Symonds"
+   },
+   "url": "https://www.qs.com/conferences/reimagine",
+   "過去の採択先の公式ページ": [
+    "https://www.qs.com/conferences/reimagine/2026/award-winners",
+    "https://www.qs.com/insights/reimagine-education-award-winners-2025",
+    "https://www.qs.com/insights/qs-reimagine-education-awards-2024-winners-announced"
+   ],
+   "条件:締切": "2027-07-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:resona-award",
+   "@type": "MonetaryGrant",
+   "name": "中小企業優秀新技術・新製品賞 (ソフトウエア部門)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 りそな中小企業振興財団・日刊工業新聞社"
+   },
+   "url": "https://biz.nikkan.co.jp/sanken/shingizyutu/",
+   "isBasedOn": [
+    "https://biz.nikkan.co.jp/sanken/shingizyutu/requirements.pdf?20260807"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.resona-fdn.or.jp/work.html"
+   ],
+   "条件:締切": "2027-11-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "グループを代表する企業か個人の名前で応募する",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:toyota-tokutei",
+   "@type": "MonetaryGrant",
+   "name": "トヨタ財団 特定課題「先端技術と共創する新たな人間社会」",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人トヨタ財団"
+   },
+   "url": "https://www.toyotafound.or.jp/grant/advanced/",
+   "isBasedOn": [
+    "https://www.toyotafound.or.jp/grant/advanced/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://toyotafound.my.salesforce-sites.com/pSearch2/ProgramList?program=001RC00000eRfCvYAK&s=grant",
+    "https://toyotafound.my.salesforce-sites.com/pSearch2/ProgramList?program=001F900001iiqDcIAI&s=grant",
+    "https://toyotafound.my.salesforce-sites.com/pSearch2/ProgramList?program=0015F00001cgOz9QAE"
+   ],
+   "条件:締切": "2027-11-12",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "代表者が45歳以下の共同研究に限る",
+   "条件:個人に加わる条件": "個人研究は40歳以下、共同研究の代表者は45歳以下に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:gesawards",
+   "@type": "MonetaryGrant",
+   "name": "GESAwards (Global EdTech Startups Awards)",
+   "funder": {
+    "@type": "Organization",
+    "name": "GESAwards"
+   },
+   "url": "https://gesawards.io/",
+   "isBasedOn": [
+    "https://gesawards.io/",
+    "https://gesawards.io/terms-and-condition"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://gesawards.io/winners"
+   ],
+   "条件:締切": "2027-09-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mit-solve",
+   "@type": "MonetaryGrant",
+   "name": "MIT Solve Global Learning Challenge",
+   "funder": {
+    "@type": "Organization",
+    "name": "MIT Solve"
+   },
+   "url": "https://solve.mit.edu/challenges/2027-global-learning-challenge",
+   "isBasedOn": [
+    "https://5593819.fs1.hubspotusercontent-na1.net/hubfs/5593819/2027%20Global%20Challenges_%20Application%20Questions.pdf",
+    "https://solve.mit.edu/how-to-apply"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://solve.mit.edu/challenges/2025-global-learning-challenge"
+   ],
+   "条件:締切": "2027-11-05",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:wise-edtech-accelerator",
+   "@type": "MonetaryGrant",
+   "name": "WISE EdTech Accelerator",
+   "funder": {
+    "@type": "Organization",
+    "name": "WISE"
+   },
+   "url": "https://www.wise-qatar.org/innovation/edtech-accelerator",
+   "isBasedOn": [
+    "https://www.wise-qatar.org/innovation/edtech-accelerator"
+   ],
+   "条件:締切": "2027-10-31",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tools-competition",
+   "@type": "MonetaryGrant",
+   "name": "Tools Competition",
+   "funder": {
+    "@type": "Organization",
+    "name": "Renaissance Philanthropy / The Learning Agency"
+   },
+   "url": "https://tools-competition.org/",
+   "isBasedOn": [
+    "https://tools-competition.org/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://tools-competition.org/winners/"
+   ],
+   "条件:締切": "2027-10-13",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tokyo-kosha-chakushu",
+   "@type": "MonetaryGrant",
+   "name": "製品開発着手支援助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都中小企業振興公社"
+   },
+   "url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/chakushu.html",
+   "isBasedOn": [
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/chakushu.html",
+    "https://www.tokyo-kosha.or.jp/support/josei/jigyo/rmepal000000dtcu-att/R8_chakushu_bosyuuyoukou.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.tokyo-kosha.or.jp/support/josei/kigyo/index.html"
+   ],
+   "条件:締切": "2027-11-18",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:wise-prize",
+   "@type": "MonetaryGrant",
+   "name": "WISE Prize for Education",
+   "funder": {
+    "@type": "Organization",
+    "name": "WISE"
+   },
+   "url": "https://www.wise-qatar.org/innovation/wise-prize-for-education",
+   "isBasedOn": [
+    "https://www.wise-qatar.org/wise-prize-process.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.wise-qatar.org/innovation/wise-prize-for-education"
+   ],
+   "条件:締切": "2028-06-27",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の下限": 2,
+   "条件:従業員数の下限": 1,
+   "条件:活動人数の下限": 1,
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:aws-activate",
+   "@type": "MonetaryGrant",
+   "name": "AWS Activate (Founders)",
+   "funder": {
+    "@type": "Organization",
+    "name": "Amazon Web Services"
+   },
+   "url": "https://aws.amazon.com/startups/credits/",
+   "isBasedOn": [
+    "https://aws.amazon.com/startups/credits/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:microsoft-for-startups",
+   "@type": "MonetaryGrant",
+   "name": "Microsoft for Startups",
+   "funder": {
+    "@type": "Organization",
+    "name": "Microsoft"
+   },
+   "url": "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application",
+   "isBasedOn": [
+    "https://learn.microsoft.com/en-us/startups/microsoft-for-startups/application"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:unicef-learning-cabinet",
+   "@type": "MonetaryGrant",
+   "name": "UNICEF Learning Cabinet 掲載 (EdTech Innovators)",
+   "funder": {
+    "@type": "Organization",
+    "name": "UNICEF"
+   },
+   "url": "https://www.learningcabinet.org/edtech-innovators/",
+   "isBasedOn": [
+    "https://www.learningcabinet.org/edtech-innovators/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:edvation-open-lab",
+   "@type": "MonetaryGrant",
+   "name": "教育イノベーター支援プログラム (Edvation Open Lab: EOL)",
+   "funder": {
+    "@type": "Organization",
+    "name": "経済産業省"
+   },
+   "url": "https://www.meti.go.jp/policy/servicepolicy/mirai_no_kyoshitsu/eol/eol.html",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:adachi-mihonichi",
+   "@type": "MonetaryGrant",
+   "name": "足立区 見本市等助成事業補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "足立区"
+   },
+   "url": "https://www.city.adachi.tokyo.jp/s-shinko/shigoto/chushokigyo/yushi-shuttenjose.html",
+   "isBasedOn": [
+    "https://www.city.adachi.tokyo.jp/s-shinko/shigoto/chushokigyo/yushi-shuttenjose.html"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:smrj-kaigai-handson",
+   "@type": "MonetaryGrant",
+   "name": "中小機構 海外展開ハンズオン支援",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小機構"
+   },
+   "url": "https://www.smrj.go.jp/sme/overseas/consulting/advice/index.html",
+   "isBasedOn": [
+    "https://www.smrj.go.jp/sme/overseas/consulting/advice/index.html"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:google-ai-futures-kddi",
+   "@type": "MonetaryGrant",
+   "name": "AI Startup Support Program (Google AI Futures Fund・KDDI)",
+   "funder": {
+    "@type": "Organization",
+    "name": "Google"
+   },
+   "url": "https://labs.google/aifuturesfund/startupsupportprogram",
+   "isBasedOn": [
+    "https://labs.google/aifuturesfund/startupsupportprogram"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:aots-expert",
+   "@type": "MonetaryGrant",
+   "name": "AOTS 専門家派遣 (技術・人材協力を通じた新興国との共創推進事業)",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人海外産業人材育成協会"
+   },
+   "url": "https://www.aots.jp/hrd/technology-transfer/edp/",
+   "isBasedOn": [
+    "https://www.aots.jp/hrd/technology-transfer/edp/",
+    "https://www.aots.jp/application/files/4517/8729/4373/senmonka_tebiki_oda_ver.2.0-20260821.pdf"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:aspic-cloud-award",
+   "@type": "MonetaryGrant",
+   "name": "ASPIC AI・クラウドアワード",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般社団法人 日本クラウド産業協会"
+   },
+   "url": "https://www.aspicjapan.org/event/award/index.html",
+   "過去の採択先の公式ページ": [
+    "https://www.aspicjapan.org/event/award/index.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:aws-education-accelerator",
+   "@type": "MonetaryGrant",
+   "name": "AWS Education Accelerator",
+   "funder": {
+    "@type": "Organization",
+    "name": "Amazon Web Services"
+   },
+   "url": "https://startups.aws.com/programs/education-accelerator",
+   "isBasedOn": [
+    "https://startups.aws.com/programs/education-accelerator"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:設立からの年数の上限": 10,
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:anthropic-startups",
+   "@type": "MonetaryGrant",
+   "name": "Claude Startups (Anthropic)",
+   "funder": {
+    "@type": "Organization",
+    "name": "Anthropic"
+   },
+   "url": "https://claude.com/programs/startups",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:cloudflare-for-startups",
+   "@type": "MonetaryGrant",
+   "name": "Cloudflare for Startups",
+   "funder": {
+    "@type": "Organization",
+    "name": "Cloudflare"
+   },
+   "url": "https://www.cloudflare.com/forstartups/",
+   "isBasedOn": [
+    "https://www.cloudflare.com/forstartups/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:nvidia-inception",
+   "@type": "MonetaryGrant",
+   "name": "NVIDIA Inception",
+   "funder": {
+    "@type": "Organization",
+    "name": "NVIDIA"
+   },
+   "url": "https://www.nvidia.com/en-us/startups/",
+   "isBasedOn": [
+    "https://www.nvidia.com/en-us/startups/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:upgrade-with-tokyo",
+   "@type": "MonetaryGrant",
+   "name": "UPGRADE with TOKYO",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都"
+   },
+   "url": "https://upgrade-tokyo.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://upgrade-tokyo.metro.tokyo.lg.jp/",
+    "https://upgrade-tokyo.metro.tokyo.lg.jp/theme/?theme=65"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://upgrade-tokyo.metro.tokyo.lg.jp/winning/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できる",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-boostup",
+   "@type": "MonetaryGrant",
+   "name": "課題即応型官民協働ブーストアップ事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都 スタートアップ戦略推進本部"
+   },
+   "url": "https://boost-startup.metro.tokyo.lg.jp/",
+   "isBasedOn": [
+    "https://boost-startup.metro.tokyo.lg.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://boost-startup.metro.tokyo.lg.jp/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の上限": 10,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:jica-biz",
+   "@type": "MonetaryGrant",
+   "name": "JICA 中小企業・SDGsビジネス支援事業 (JICA Biz)",
+   "funder": {
+    "@type": "Organization",
+    "name": "JICA 民間連携事業部"
+   },
+   "url": "https://www.jica.go.jp/activities/schemes/priv_partner/announce/index.html",
+   "isBasedOn": [
+    "https://www.jica.go.jp/about/announce/sdg_bncs_bvs/2026/detail/__icsFiles/afieldfile/2026/09/01/01_JICABizApplicationGuidelines2026.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jica.go.jp/information/press/2025/20251222_11.html",
+    "https://www.jica.go.jp/information/press/2024/20241223_41.html",
+    "https://www.jica.go.jp/information/press/2023/1527096_25245.html"
+   ],
+   "条件:締切": "2027-09-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:設立からの年数の下限": 1,
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:fastar",
+   "@type": "MonetaryGrant",
+   "name": "中小機構 アクセラレーションプログラム FASTAR",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小機構"
+   },
+   "url": "https://fastar.smrj.go.jp/program/16/",
+   "isBasedOn": [
+    "https://fastar.smrj.go.jp/program/16/",
+    "https://fastar.smrj.go.jp/program/16/docs/fastar_16th_application_requirements_terms.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://fastar.smrj.go.jp/startups.html"
+   ],
+   "条件:締切": "2026-12-04",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "起業を予定している個人に限る",
+   "条件:設立からの年数の上限": 5,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:panasonic-kyoiku",
+   "@type": "MonetaryGrant",
+   "name": "パナソニック教育財団 実践研究助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 パナソニック教育財団"
+   },
+   "url": "https://www.pef.or.jp/school/grant/entry/",
+   "isBasedOn": [
+    "https://www.pef.or.jp/school/grant/entry/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.pef.or.jp/school/grant/grant_list/"
+   ],
+   "条件:締切": "2027-01-20",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:任意団体に加わる条件": "学校や教育委員会などに所属する人の研究グループに限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:deloitte-kodomo-mirai",
+   "@type": "MonetaryGrant",
+   "name": "子どもを未来につなげる奨学助成プログラム",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人デロイト トーマツ ウェルビーイング財団"
+   },
+   "url": "https://www.deloitte.com/jp/ja/about/people/social-responsibility/live-well-private-education-fund.html",
+   "isBasedOn": [
+    "https://www.deloitte.com/jp/ja/about/people/social-responsibility/live-well-private-education-fund.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.deloitte.com/jp/ja/about/press-room/info20260515.html",
+    "https://www.deloitte.com/jp/ja/about/press-room/20250523.html",
+    "https://www.deloitte.com/jp/ja/about/press-room/nr20240607.html"
+   ],
+   "条件:締切": "2027-02-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:yidan-prize",
+   "@type": "MonetaryGrant",
+   "name": "Yidan Prize (Education Development)",
+   "funder": {
+    "@type": "Organization",
+    "name": "Yidan Prize Foundation"
+   },
+   "url": "https://yidanprize.org/the-prize-and-nominations/nominations",
+   "isBasedOn": [
+    "https://yidanprize.org/the-prize-and-nominations/nominations"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.yidanprize.org/events-and-news/news/press-releases/2026-yidan-prize-announcement",
+    "https://yidanprize.org/newsroom/press-releases/2025-yidan-prize-announcement",
+    "https://yidanprize.org/newsroom/press-releases/2024-yidan-prize-announcement"
+   ],
+   "条件:締切": "2027-03-02",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mext-sentan-gijutsu",
+   "@type": "MonetaryGrant",
+   "name": "文科省 次世代の学校・教育現場を見据えた先端技術の利活用推進",
+   "funder": {
+    "@type": "Organization",
+    "name": "文部科学省"
+   },
+   "url": "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00082.html",
+   "isBasedOn": [
+    "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_00082.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.mext.go.jp/a_menu/shotou/zyouhou/detail/mext_03203.html",
+    "https://www.mext.go.jp/content/20230829-mxt_shuukyo02-000027064_01.pdf",
+    "https://www.mext.go.jp/content/20220922-mxt_syoto01-100013299_01.pdf"
+   ],
+   "条件:締切": "2027-03-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:nedo-nep",
+   "@type": "MonetaryGrant",
+   "name": "NEDO NEP (ディープテック分野での人材発掘・起業家育成事業) 躍進コース",
+   "funder": {
+    "@type": "Organization",
+    "name": "NEDO"
+   },
+   "url": "https://www.nedo.go.jp/koubo/CA2_100514.html",
+   "isBasedOn": [
+    "https://www.nedo.go.jp/koubo/CA2_100514.html",
+    "https://www.nedo.go.jp/koubo/CA1_100549.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://nep.nedo.go.jp/portfolio"
+   ],
+   "条件:締切": "2027-01",
+   "条件:締切の区分": "予定（1月下旬）",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:ipa-mitou",
+   "@type": "MonetaryGrant",
+   "name": "IPA 未踏IT人材発掘・育成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "IPA"
+   },
+   "url": "https://www.ipa.go.jp/jinzai/mitou/it/2027/koubo.html",
+   "isBasedOn": [
+    "https://www.ipa.go.jp/jinzai/mitou/it/2027/koubo.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.ipa.go.jp/jinzai/mitou/it/index.html"
+   ],
+   "条件:締切": "2027-03-08",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "個人だけのグループに限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:ichimura-shingijutsu",
+   "@type": "MonetaryGrant",
+   "name": "市村清新技術財団 新技術開発助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 市村清新技術財団"
+   },
+   "url": "https://www.sgkz.or.jp/project/newtech/",
+   "isBasedOn": [
+    "https://www.sgkz.or.jp/project/newtech/download/outline.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.sgkz.or.jp/project/newtech/results.html"
+   ],
+   "条件:締切": "2027-04-20",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:tokyo-sogyo",
+   "@type": "MonetaryGrant",
+   "name": "創業助成事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都・東京都中小企業振興公社"
+   },
+   "url": "https://startup-station.jp/m2/services/sogyokassei/",
+   "isBasedOn": [
+    "https://startup-station.jp/m2/services/sogyokassei/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://startup-station.jp/m2/services/sogyokassei/sogyojosei-saitaku/"
+   ],
+   "条件:締切": "2027-04-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の上限": 5,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:elevate-prize",
+   "@type": "MonetaryGrant",
+   "name": "Elevate Prize",
+   "funder": {
+    "@type": "Organization",
+    "name": "Elevate Prize Foundation"
+   },
+   "url": "https://www.elevateprize.org/nominate/",
+   "isBasedOn": [
+    "https://www.elevateprize.org/nominate/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.elevateprize.org/alumni/"
+   ],
+   "条件:締切": "2027-05-07",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:NPO法人に加わる条件": "団体の代表者か創設者が、本人の名前で応募する",
+   "条件:一般社団法人・一般財団法人に加わる条件": "団体の代表者か創設者が、本人の名前で応募する",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:jica-kikin",
+   "@type": "MonetaryGrant",
+   "name": "世界の人びとのためのJICA基金活用事業",
+   "funder": {
+    "@type": "Organization",
+    "name": "JICA 国内事業部"
+   },
+   "url": "https://www.jica.go.jp/activities/schemes/partner/private/kifu/09.html",
+   "isBasedOn": [
+    "https://www.jica.go.jp/activities/schemes/partner/private/kifu/n_files/boshuyoko2026.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jica.go.jp/activities/schemes/partner/private/kifu/09_list.html"
+   ],
+   "条件:締切": "2027-05-28",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:任意団体に加わる条件": "団体名義の国内の銀行口座が必要",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:hakuhodo-kyoiku",
+   "@type": "MonetaryGrant",
+   "name": "博報堂教育財団 児童教育実践についての研究助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 博報堂教育財団"
+   },
+   "url": "https://www.hakuhodofoundation.or.jp/subsidy/",
+   "isBasedOn": [
+    "https://www.hakuhodofoundation.or.jp/subsidy/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.hakuhodofoundation.or.jp/subsidy/research/"
+   ],
+   "条件:締切": "2027-10-13",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "全員が応募資格を満たす研究グループに限る",
+   "条件:個人に加わる条件": "学校などで教育に携わる人か、大学などの研究者に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:benesse-kodomo",
+   "@type": "MonetaryGrant",
+   "name": "ベネッセこども基金 助成 (こどもの学び支援活動助成ほか)",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 ベネッセこども基金"
+   },
+   "url": "https://benesse-kodomokikin.or.jp/subsidy/",
+   "isBasedOn": [
+    "https://benesse-kodomokikin.or.jp/subsidy/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://benesse-kodomokikin.or.jp/subsidy/"
+   ],
+   "条件:締切": "2027-10-19",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:aws-generative-ai-accelerator",
+   "@type": "MonetaryGrant",
+   "name": "AWS Generative AI Accelerator",
+   "funder": {
+    "@type": "Organization",
+    "name": "Amazon Web Services"
+   },
+   "url": "https://aws.amazon.com/aws-startups/learn/aws-generative-ai-accelerator-seeks-the-next-generation-of-global-ai-leaders/",
+   "isBasedOn": [
+    "https://aws.amazon.com/aws-startups/learn/aws-generative-ai-accelerator-seeks-the-next-generation-of-global-ai-leaders/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://aws.amazon.com/aws-startups/learn/the-2025-aws-generative-ai-accelerator-40-startups-shooting-for-the-stars/",
+    "https://aws.amazon.com/aws-startups/learn/announcing-the-80-startups-selected-for-the-2024-aws-generative-ai-accelerator/"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:出資を受けていること": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:elevenlabs-grants",
+   "@type": "MonetaryGrant",
+   "name": "ElevenLabs Startup Grants",
+   "funder": {
+    "@type": "Organization",
+    "name": "ElevenLabs"
+   },
+   "url": "https://elevenlabs.io/startup-grants",
+   "isBasedOn": [
+    "https://elevenlabs.io/startup-grants"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "一部を公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:google-for-startups-cloud",
+   "@type": "MonetaryGrant",
+   "name": "Google for Startups Cloud Program",
+   "funder": {
+    "@type": "Organization",
+    "name": "Google"
+   },
+   "url": "https://startup.google.com/cloud/",
+   "isBasedOn": [
+    "https://startup.google.com/cloud/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:設立からの年数の上限": 5,
+   "条件:出資を受けていること": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:openai-startups",
+   "@type": "MonetaryGrant",
+   "name": "OpenAI for Startups",
+   "funder": {
+    "@type": "Organization",
+    "name": "OpenAI"
+   },
+   "url": "https://openai.com/startups/",
+   "isBasedOn": [
+    "https://openai.com/startups/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:出資を受けていること": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:startup-bangladesh",
+   "@type": "MonetaryGrant",
+   "name": "Startup Bangladesh Ltd の投資",
+   "funder": {
+    "@type": "Organization",
+    "name": "Startup Bangladesh Limited"
+   },
+   "url": "https://startupbangladesh.gov.bd/",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:unicef-venture-fund",
+   "@type": "MonetaryGrant",
+   "name": "UNICEF Venture Fund",
+   "funder": {
+    "@type": "Organization",
+    "name": "UNICEF"
+   },
+   "url": "https://www.unicefventurefund.org/apply-funding",
+   "isBasedOn": [
+    "https://www.unicefventurefund.org/apply-funding"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できない",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mofa-n-ren",
+   "@type": "MonetaryGrant",
+   "name": "外務省 日本NGO連携無償資金協力 (N連)",
+   "funder": {
+    "@type": "Organization",
+    "name": "外務省 国際協力局"
+   },
+   "url": "https://www.mofa.go.jp/mofaj/gaiko/oda/shimin/oda_ngo/shien/j_ngo_musho.html",
+   "過去の採択先の公式ページ": [
+    "https://www.mofa.go.jp/mofaj/gaiko/oda/shimin/oda_ngo.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:対象の地域": "海外",
+   "条件:活動実績の年数の下限": 2,
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:adachi-sogyo-plan",
+   "@type": "MonetaryGrant",
+   "name": "足立区 創業プランコンテスト",
+   "funder": {
+    "@type": "Organization",
+    "name": "足立区"
+   },
+   "url": "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/28sogyoplan.html",
+   "isBasedOn": [
+    "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/28sogyoplan.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.city.adachi.tokyo.jp/chusho/shigoto/chushokigyo/sogyo-plan-list.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:対象の地域": "東京都",
+   "条件:設立からの年数の上限": 5,
+   "条件:支払い": "後払い",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:seicho-kasoku",
+   "@type": "MonetaryGrant",
+   "name": "中小企業成長加速化補助金",
+   "funder": {
+    "@type": "Organization",
+    "name": "中小企業庁・中小機構"
+   },
+   "url": "https://growth-100-oku.smrj.go.jp/",
+   "isBasedOn": [
+    "https://growth-100-oku.smrj.go.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://growth-100-oku.smrj.go.jp/documents/info/info260804/2nd_list.pdf",
+    "https://growth-100-oku.smrj.go.jp/documents/info/info250919/1st_list.pdf"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:ai-biz",
+   "@type": "MonetaryGrant",
+   "name": "日本マイクロソフト 生成AI事業化支援プログラム (AI-Biz)",
+   "funder": {
+    "@type": "Organization",
+    "name": "日本マイクロソフト"
+   },
+   "url": "https://www.microsoft.com/ja-jp/biz/find-new-value-on-azure/ai-biz",
+   "isBasedOn": [
+    "https://www.microsoft.com/ja-jp/biz/find-new-value-on-azure/ai-biz"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:mitou-advanced",
+   "@type": "MonetaryGrant",
+   "name": "IPA 未踏アドバンスト事業 (2027 年度上期)",
+   "funder": {
+    "@type": "Organization",
+    "name": "独立行政法人 情報処理推進機構"
+   },
+   "url": "https://www.ipa.go.jp/jinzai/mitou/advanced/about.html",
+   "isBasedOn": [
+    "https://www.ipa.go.jp/jinzai/mitou/advanced/about.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.ipa.go.jp/jinzai/mitou/advanced/index.html"
+   ],
+   "条件:締切": "2027-03-23",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:webby-awards",
+   "@type": "MonetaryGrant",
+   "name": "Webby Awards 2027 (第 31 回)",
+   "funder": {
+    "@type": "Organization",
+    "name": "The Webby Awards"
+   },
+   "url": "https://www.webbyawards.com/",
+   "isBasedOn": [
+    "https://www.webbyawards.com/eligibility-and-guidelines/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://winners.webbyawards.com/"
+   ],
+   "条件:締切": "2026-12-18",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:lodc",
+   "@type": "MonetaryGrant",
+   "name": "LOD チャレンジ 2026 データ活用部門",
+   "funder": {
+    "@type": "Organization",
+    "name": "LOD チャレンジ実行委員会"
+   },
+   "url": "https://2026.lodc.jp/entry.html",
+   "isBasedOn": [
+    "https://2026.lodc.jp/entry.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://2026.lodc.jp/previous.html"
+   ],
+   "条件:締切": "2027-01-05",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:prix-ars-electronica",
+   "@type": "MonetaryGrant",
+   "name": "Prix Ars Electronica 2027 (Digital Humanity 部門)",
+   "funder": {
+    "@type": "Organization",
+    "name": "Ars Electronica"
+   },
+   "url": "https://ars.electronica.art/prix/en/opencall/",
+   "isBasedOn": [
+    "https://ars.electronica.art/prix/en/faq/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://ars.electronica.art/prix/en/winners/"
+   ],
+   "条件:締切": "2027-03-03",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:atlas-of-design",
+   "@type": "MonetaryGrant",
+   "name": "Atlas of Design Volume VIII",
+   "funder": {
+    "@type": "Organization",
+    "name": "NACIS"
+   },
+   "url": "https://atlasofdesign.org/submit",
+   "過去の採択先の公式ページ": [
+    "https://atlasofdesign.org/"
+   ],
+   "条件:締切": "2027-01-19",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:inno-vation-generation",
+   "@type": "MonetaryGrant",
+   "name": "異能vation ジェネレーションアワード 2026年度",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般財団法人 UPDATE EARTH"
+   },
+   "url": "https://inno-vation.jp/",
+   "isBasedOn": [
+    "https://inno-vation.jp/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://inno-vation.jp/#winner"
+   ],
+   "条件:締切": "2027-01-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:dh-awards",
+   "@type": "MonetaryGrant",
+   "name": "Digital Humanities Awards",
+   "funder": {
+    "@type": "Organization",
+    "name": "DH Awards"
+   },
+   "url": "http://dhawards.org/",
+   "isBasedOn": [
+    "http://dhawards.org/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://dhawards.org/"
+   ],
+   "条件:締切": "2026-12-31",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:good-design-award",
+   "@type": "MonetaryGrant",
+   "name": "グッドデザイン賞",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 日本デザイン振興会"
+   },
+   "url": "https://www.g-mark.org/apply/gda/schedule",
+   "過去の採択先の公式ページ": [
+    "https://www.g-mark.org/learn/past-awards/gda-2026/results",
+    "https://www.g-mark.org/learn/past-awards/gda-2025/results",
+    "https://www.g-mark.org/learn/past-awards/gda-2024/results"
+   ],
+   "条件:締切": "2027-05-21",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:rosenzweig-prize",
+   "@type": "MonetaryGrant",
+   "name": "Roy Rosenzweig Prize for Creativity in Digital History",
+   "funder": {
+    "@type": "Organization",
+    "name": "American Historical Association"
+   },
+   "url": "https://www.historians.org/award-grant/roy-rosenzweig-prize-for-creativity-in-digital-history/",
+   "過去の採択先の公式ページ": [
+    "https://www.historians.org/award-grant/roy-rosenzweig-prize-for-creativity-in-digital-history/"
+   ],
+   "条件:締切": "2027-05-15",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:tokyo-startup-gateway",
+   "@type": "MonetaryGrant",
+   "name": "TOKYO STARTUP GATEWAY",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都"
+   },
+   "url": "https://tsg.metro.tokyo.lg.jp/2026/guideline",
+   "isBasedOn": [
+    "https://tsg.metro.tokyo.lg.jp/2026/guideline"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://tsg.metro.tokyo.lg.jp/2026/winning2026",
+    "https://tsg.metro.tokyo.lg.jp/2025/winning2025",
+    "https://tsg.metro.tokyo.lg.jp/2024/winning2024"
+   ],
+   "条件:締切": "2027-07-14",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "15〜39歳で、応募する事業の法人をまだ設立していない人に限る",
+   "条件:対象の地域": "東京都",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:tokyo-opendata-hackathon",
+   "@type": "MonetaryGrant",
+   "name": "都知事杯オープンデータ・ハッカソン",
+   "funder": {
+    "@type": "Organization",
+    "name": "東京都 デジタルサービス局"
+   },
+   "url": "https://www.metro.tokyo.lg.jp/information/press/2026/06/2026061207",
+   "isBasedOn": [
+    "https://www.metro.tokyo.lg.jp/information/press/2026/06/2026061207"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://odhackathon.metro.tokyo.lg.jp/"
+   ],
+   "条件:締切": "2027-07-27",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:geo-activity-contest",
+   "@type": "MonetaryGrant",
+   "name": "Geoアクティビティコンテスト (G空間EXPO)",
+   "funder": {
+    "@type": "Organization",
+    "name": "国土交通省 国土地理院"
+   },
+   "url": "https://www.gsi.go.jp/chirikukan/chirikukan41052.html",
+   "isBasedOn": [
+    "https://www.gsi.go.jp/chirikukan/chirikukan41052.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.gsi.go.jp/common/000269805.pdf",
+    "https://www.gsi.go.jp/common/000268431.pdf",
+    "https://www.gsi.go.jp/common/000258320.pdf"
+   ],
+   "条件:締切": "2027-09-09",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:daj-award",
+   "@type": "MonetaryGrant",
+   "name": "デジタルアーカイブジャパン・アワード",
+   "funder": {
+    "@type": "Organization",
+    "name": "内閣府 知的財産戦略推進事務局"
+   },
+   "url": "https://jpsearch.go.jp/daj-award",
+   "過去の採択先の公式ページ": [
+    "https://jpsearch.go.jp/daj-award"
+   ],
+   "条件:締切": "2027-06-18",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:gisa-award",
+   "@type": "MonetaryGrant",
+   "name": "地理情報システム学会賞 (ソフトウェア・データ部門)",
+   "funder": {
+    "@type": "Organization",
+    "name": "地理情報システム学会"
+   },
+   "url": "https://www.gisa-japan.org/awards/guideline.html",
+   "isBasedOn": [
+    "https://www.gisa-japan.org/awards/guideline.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.gisa-japan.org/awards/recipients.html"
+   ],
+   "条件:締切": "2027-07-09",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "原則として、地理情報システム学会の会員が1人以上いるグループに限る",
+   "条件:個人に加わる条件": "原則として、地理情報システム学会の会員に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:das-award",
+   "@type": "MonetaryGrant",
+   "name": "デジタルアーカイブ学会 学会賞 (実践賞)",
+   "funder": {
+    "@type": "Organization",
+    "name": "デジタルアーカイブ学会"
+   },
+   "url": "https://awards.digitalarchivejapan.org/awards/8thawards/8thawards-nominate/",
+   "isBasedOn": [
+    "https://awards.digitalarchivejapan.org/awards/8thawards/8thawards-nominate/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://awards.digitalarchivejapan.org/"
+   ],
+   "条件:締切": "2027-09-24",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:heroes-league",
+   "@type": "MonetaryGrant",
+   "name": "ヒーローズ・リーグ (旧 Mashup Awards)",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般社団法人 MA"
+   },
+   "url": "https://heroes-league.net/",
+   "isBasedOn": [
+    "https://heroes-league.net/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://we-are-ma.jp/news/hl2025_awards/",
+    "https://we-are-ma.jp/news/hl2024_awards/",
+    "https://we-are-ma.jp/news/hl2023_awards/"
+   ],
+   "条件:締切": "2027-11-08",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:urban-data-challenge",
+   "@type": "MonetaryGrant",
+   "name": "アーバンデータチャレンジ (UDC)",
+   "funder": {
+    "@type": "Organization",
+    "name": "アーバンデータチャレンジ実行委員会"
+   },
+   "url": "https://urbandata-challenge.jp/udc2026_entry",
+   "isBasedOn": [
+    "https://urbandata-challenge.jp/udc2026_entry"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://urbandata-challenge.jp/news/udc2025prize",
+    "https://urbandata-challenge.jp/news/udc2024prize",
+    "https://urbandata-challenge.jp/news/udc2023prize"
+   ],
+   "条件:締切": "2027-11-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:cloudflare-alexandria",
+   "@type": "MonetaryGrant",
+   "name": "Cloudflare Project Alexandria",
+   "funder": {
+    "@type": "Organization",
+    "name": "Cloudflare"
+   },
+   "url": "https://blog.cloudflare.com/expanding-our-support-for-oss-projects-with-project-alexandria/",
+   "isBasedOn": [
+    "https://blog.cloudflare.com/expanding-our-support-for-oss-projects-with-project-alexandria/"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:iib-awards",
+   "@type": "MonetaryGrant",
+   "name": "Information is Beautiful Awards",
+   "funder": {
+    "@type": "Organization",
+    "name": "Information is Beautiful"
+   },
+   "url": "https://www.informationisbeautifulawards.com/news",
+   "isBasedOn": [
+    "https://www.informationisbeautifulawards.com/awards-terms-and-conditions"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.informationisbeautifulawards.com/showcase?page=1&pcategory=winner&type=awards"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:osm-awards",
+   "@type": "MonetaryGrant",
+   "name": "OpenStreetMap Awards",
+   "funder": {
+    "@type": "Organization",
+    "name": "OpenStreetMap コミュニティ"
+   },
+   "url": "https://awards.openstreetmap.org/",
+   "過去の採択先の公式ページ": [
+    "https://wiki.openstreetmap.org/wiki/OpenStreetMap_Awards"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:world-summit-awards",
+   "@type": "MonetaryGrant",
+   "name": "World Summit Awards (WSA)",
+   "funder": {
+    "@type": "Organization",
+    "name": "World Summit Awards"
+   },
+   "url": "https://wsa-global.org/",
+   "isBasedOn": [
+    "https://wsa-global.org/contest-global-award/participate-submission-guide/",
+    "https://wsa-global.org/faq-wsa-and-how-it-works-in-a-nutshell/",
+    "https://wsa-global.org/contest-global-award/wsa-rules-condition/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://wsa-global.org/2026/01/21/announcing-the-winners-of-2025/",
+    "https://wsa-global.org/2025/02/16/announcing-wsas-winners-of-2024/",
+    "https://wsa-global.org/2024/02/07/announcing-wsas-winners-of-2023/"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:英語": "必要",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-23"
+  },
+  {
+   "@id": "urn:grant:mozilla-fellowship",
+   "@type": "MonetaryGrant",
+   "name": "Mozilla Foundation Fellowship 2027",
+   "funder": {
+    "@type": "Organization",
+    "name": "Mozilla Foundation"
+   },
+   "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "過去の採択先の公式ページ": [
+    "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/"
+   ],
+   "条件:締切": "2026-12-18",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:nlnet-ngi-zero",
+   "@type": "MonetaryGrant",
+   "name": "NLnet / NGI Zero",
+   "funder": {
+    "@type": "Organization",
+    "name": "NLnet Foundation"
+   },
+   "url": "https://nlnet.nl/news/2026/20261020-AI-policy.html",
+   "isBasedOn": [
+    "https://nlnet.nl/commonsfund/faq/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://nlnet.nl/project/"
+   ],
+   "条件:締切": "2027-01-03",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:masason-foundation",
+   "@type": "MonetaryGrant",
+   "name": "孫正義育英財団 財団生の募集",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 孫正義育英財団"
+   },
+   "url": "https://masason-foundation.org/en/requirements/",
+   "isBasedOn": [
+    "https://masason-foundation.org/en/requirements/"
+   ],
+   "条件:締切": "2027-03-03",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "25歳以下に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:wikimedia-rapid-fund",
+   "@type": "MonetaryGrant",
+   "name": "Wikimedia Rapid Fund",
+   "funder": {
+    "@type": "Organization",
+    "name": "Wikimedia Foundation"
+   },
+   "url": "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund",
+   "isBasedOn": [
+    "https://meta.wikimedia.org/wiki/Grants:Administration/Eligibility",
+    "https://meta.wikimedia.org/wiki/Grants:Programs/Wikimedia_Community_Fund/Rapid_Fund"
+   ],
+   "条件:締切": "2027-02-01",
+   "条件:締切の区分": "確定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:NPO法人に加わる条件": "非営利の団体であることの証明が必要",
+   "条件:一般社団法人・一般財団法人に加わる条件": "非営利の団体であることの証明が必要",
+   "条件:任意団体に加わる条件": "18歳以上の人がいて、複数人で使える口座がある団体に限る",
+   "条件:支払い": "先に支払われる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-22"
+  },
+  {
+   "@id": "urn:grant:mitou-junior",
+   "@type": "MonetaryGrant",
+   "name": "未踏ジュニア",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般社団法人 未踏"
+   },
+   "url": "https://jr.mitou.org/",
+   "isBasedOn": [
+    "https://jr.mitou.org/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://jr.mitou.org/projects/"
+   ],
+   "条件:締切": "2027-03-27",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "全員が17歳以下のグループに限る",
+   "条件:個人に加わる条件": "17歳以下に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:jst-act-x",
+   "@type": "MonetaryGrant",
+   "name": "JST ACT-X",
+   "funder": {
+    "@type": "Organization",
+    "name": "国立研究開発法人 科学技術振興機構"
+   },
+   "url": "https://www.jst.go.jp/kisoken/boshuu/teian/koubo/2026youkou_qa.pdf",
+   "isBasedOn": [
+    "https://www.jst.go.jp/kisoken/boshuu/teian/koubo/2026youkou_qa.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jst.go.jp/kisoken/act-x/application/index.html"
+   ],
+   "条件:締切": "2027-05-26",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "研究者か大学院生に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:waseda-bizcon",
+   "@type": "MonetaryGrant",
+   "name": "早稲田大学ビジネスプランコンテスト (一般公募枠)",
+   "funder": {
+    "@type": "Organization",
+    "name": "早稲田大学アントレプレナーシップセンター"
+   },
+   "url": "https://www.waseda.jp/inst/entrepreneur/news/2026/05/07/8679/",
+   "isBasedOn": [
+    "https://www.waseda.jp/inst/entrepreneur/news/2026/05/07/8679/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.waseda.jp/fcom/riba/education/contest"
+   ],
+   "条件:締切": "2027-06-17",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "早稲田大学の学部生に限る",
+   "条件:個人に加わる条件": "早稲田大学の学部生に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:waseda-gapfund",
+   "@type": "MonetaryGrant",
+   "name": "WASEDA ギャップファンド・プロジェクト",
+   "funder": {
+    "@type": "Organization",
+    "name": "早稲田大学アントレプレナーシップセンター"
+   },
+   "url": "https://www.waseda.jp/inst/entrepreneur/news/2026/05/12/8695/",
+   "isBasedOn": [
+    "https://www.waseda.jp/inst/entrepreneur/news/2026/05/12/8695/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.waseda.jp/inst/entrepreneur/news/2026/04/02/8624/"
+   ],
+   "条件:締切": "2027-07-02",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "早稲田大学の学生に限る",
+   "条件:個人に加わる条件": "早稲田大学の学生に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:plateau-award",
+   "@type": "MonetaryGrant",
+   "name": "PLATEAU AWARD",
+   "funder": {
+    "@type": "Organization",
+    "name": "国土交通省"
+   },
+   "url": "https://www.mlit.go.jp/plateau-next/award/",
+   "isBasedOn": [
+    "https://www.mlit.go.jp/plateau-next/award/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.mlit.go.jp/plateau/file/consortium/consortium2025_meeting2_documents.pdf#page=70"
+   ],
+   "条件:締切": "2027-11-19",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "取得できず"
+  },
+  {
+   "@id": "urn:grant:nakayama-zaidan",
+   "@type": "MonetaryGrant",
+   "name": "中山隼雄科学技術文化財団 助成研究",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 中山隼雄科学技術文化財団"
+   },
+   "url": "https://www.nakayama-zaidan.or.jp/subsidy/subsidy01.html",
+   "isBasedOn": [
+    "https://www.nakayama-zaidan.or.jp/subsidy/subsidy01.html"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.nakayama-zaidan.or.jp/subsidy/subsidy02_archive_2025.html"
+   ],
+   "条件:締切": "2027-10-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "大学や非営利の研究機関などの研究者に限る",
+   "条件:個人に加わる条件": "大学や非営利の研究機関などの研究者に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:taf-research-grant",
+   "@type": "MonetaryGrant",
+   "name": "電気通信普及財団 研究調査助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 電気通信普及財団"
+   },
+   "url": "https://www.taf.or.jp/grant-a/",
+   "isBasedOn": [
+    "https://www.taf.or.jp/grant-a/",
+    "https://www.taf.or.jp/files/items/158/File/%EF%BC%88%E5%85%AC%E8%B2%A1%EF%BC%89%E9%9B%BB%E6%B0%97%E9%80%9A%E4%BF%A1%E6%99%AE%E5%8F%8A%E8%B2%A1%E5%9B%A3-2026%E5%B9%B4%E5%BA%A6%E7%A0%94%E7%A9%B6%E8%AA%BF%E6%9F%BB%E5%8A%A9%E6%88%90-%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.taf.or.jp/grant-a/adoption/"
+   ],
+   "条件:締切": "2027-11-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "大学や研究機関の研究者か、博士後期課程の大学院生に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:sasakawa-grant",
+   "@type": "MonetaryGrant",
+   "name": "笹川科学研究助成",
+   "funder": {
+    "@type": "Organization",
+    "name": "公益財団法人 日本科学協会"
+   },
+   "url": "https://www.jss.or.jp/ikusei/sasakawa/",
+   "isBasedOn": [
+    "https://www.jss.or.jp/ikusei/sasakawa/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.jss.or.jp/ikusei/sasakawa/data/30th_book05.pdf#page=32"
+   ],
+   "条件:締切": "2027-10-15",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "大学院生・若手の研究者か、学芸員などの専門職に限る",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:prototype-fund",
+   "@type": "MonetaryGrant",
+   "name": "Prototype Fund",
+   "funder": {
+    "@type": "Organization",
+    "name": "Prototype Fund"
+   },
+   "url": "https://www.prototypefund.de/en/application",
+   "isBasedOn": [
+    "https://www.prototypefund.de/en/application"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.prototypefund.de/en/projects?technology=development-software"
+   ],
+   "条件:締切": "2027-11-30",
+   "条件:締切の区分": "目安",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:任意団体に加わる条件": "ドイツに住む個人の開発者に限る",
+   "条件:個人に加わる条件": "ドイツに住む個人の開発者に限る",
+   "条件:対象の地域": "海外",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:awesome-foundation",
+   "@type": "MonetaryGrant",
+   "name": "Awesome Foundation",
+   "funder": {
+    "@type": "Organization",
+    "name": "Awesome Foundation"
+   },
+   "url": "https://www.awesomefoundation.org/en/faq",
+   "isBasedOn": [
+    "https://www.awesomefoundation.org/en/faq"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://www.awesomefoundation.org/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "制度の説明",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:civictech-challenge-cup",
+   "@type": "MonetaryGrant",
+   "name": "Civictech Challenge Cup U-22",
+   "funder": {
+    "@type": "Organization",
+    "name": "一般社団法人 コード・フォー・ジャパン"
+   },
+   "url": "https://ccc.code4japan.org/",
+   "isBasedOn": [
+    "https://ccc.code4japan.org/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://ccc.code4japan.org/"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "できない",
+   "条件:NPO法人の応募": "できない",
+   "条件:一般社団法人・一般財団法人の応募": "できない",
+   "条件:任意団体の応募": "できない",
+   "条件:個人の応募": "できる",
+   "条件:個人に加わる条件": "学生か、2001年4月2日以降に生まれた人に限る",
+   "条件:活動人数の下限": 2,
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:floss-fund",
+   "@type": "MonetaryGrant",
+   "name": "FLOSS/fund",
+   "funder": {
+    "@type": "Organization",
+    "name": "Zerodha"
+   },
+   "url": "https://floss.fund/faq/",
+   "isBasedOn": [
+    "https://floss.fund/faq/"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://floss.fund/projects/"
+   ],
+   "条件:締切の区分": "通年",
+   "条件:会社の応募": "できる",
+   "条件:NPO法人の応募": "できる",
+   "条件:一般社団法人・一般財団法人の応募": "できる",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページで確認",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:github-sosf",
+   "@type": "MonetaryGrant",
+   "name": "GitHub Secure Open Source Fund",
+   "funder": {
+    "@type": "Organization",
+    "name": "GitHub"
+   },
+   "url": "https://github.com/open-source/github-secure-open-source-fund",
+   "isBasedOn": [
+    "https://github.com/open-source/github-secure-open-source-fund"
+   ],
+   "過去の採択先の公式ページ": [
+    "https://github.com/open-source/github-secure-open-source-fund/projects"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "できる",
+   "条件:個人の応募": "できる",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "今回の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:soumu-inno-vation",
+   "@type": "MonetaryGrant",
+   "name": "総務省 異能vation (破壊的な挑戦部門)",
+   "funder": {
+    "@type": "Organization",
+    "name": "総務省"
+   },
+   "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/scope/innovation.html",
+   "過去の採択先の公式ページ": [
+    "https://www.soumu.go.jp/main_sosiki/joho_tsusin/scope/innovation/subject.html"
+   ],
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページに条件の記載なし",
+   "条件:確認したページ": "過去の募集",
+   "条件:確認日": "2026-12-16"
+  },
+  {
+   "@id": "urn:grant:japan-oss-award",
+   "@type": "MonetaryGrant",
+   "name": "日本 OSS 貢献者賞・日本 OSS 奨励賞",
+   "funder": {
+    "@type": "Organization",
+    "name": "日本 OSS 推進フォーラム"
+   },
+   "url": "https://ossforum.jp/",
+   "条件:締切の区分": "未定",
+   "条件:会社の応募": "確認できていない",
+   "条件:NPO法人の応募": "確認できていない",
+   "条件:一般社団法人・一般財団法人の応募": "確認できていない",
+   "条件:任意団体の応募": "確認できていない",
+   "条件:個人の応募": "確認できていない",
+   "条件:確認の状態": "公式ページで未確認",
+   "条件:確認したページ": "募集の記載なし",
+   "条件:確認日": "2026-12-16"
+  }
+ ]
+}

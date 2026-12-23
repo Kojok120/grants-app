@@ -1,0 +1,40 @@
+/* 上の帯の中の知らせ */
+.jobs{position:relative;flex:none;margin-left:auto;align-self:center;display:flex;align-items:center;gap:10px;box-sizing:border-box;min-height:40px;padding:0 14px;border-radius:6px;background:#eef2f8;font-size:14px;line-height:1.5}
+.jobs.is-end{padding-right:5px}
+.jobs~.org{margin-left:0}
+.jobs~.dr-word{margin-left:0}
+.jobs svg,.jobs .wait-spin{flex:none;color:#1c2f6b}
+.jobs .wait-spin{width:16px;height:16px;box-sizing:border-box}
+.top .jobs span,.top .jobs a{display:inline;min-height:0;white-space:nowrap}
+/* 下書きの画面の帯は、狭い幅でリンクを 1 行に広げるので、知らせの中では戻す */
+.dr-top .jobs a{flex:none;min-height:0}
+.dr-top .jobs a:not(.btn){display:inline}
+.top .jobs .wait-spin{display:block}
+.top .jobs .jobs-ic{display:flex}
+.jobs a:not(.btn),.top .jobs a:not(.btn),.jobs-more{font-weight:700;color:#1c2f6b;text-decoration:underline;text-underline-offset:3px}
+.jobs-more{border:0;background:none;padding:0;font-size:14px}
+.jobs-t{white-space:nowrap;color:#4a5672;font-size:13px;font-variant-numeric:tabular-nums}
+.jobs .jobs-go,.top .jobs .jobs-go,.dr-top .jobs .jobs-go{display:inline-flex;min-height:32px;padding:0 14px;color:#fff}
+.jobs-pop{position:absolute;top:calc(100% + 8px);right:0;z-index:3;box-sizing:border-box;width:460px;background:#fff;border:1px solid #c3ccdb;border-radius:6px;box-shadow:0 6px 20px rgba(23,32,46,.18);padding:4px 16px}
+.jobs-pop ul{list-style:none;margin:0;padding:0}
+.jobs-pop li{display:grid;grid-template-columns:20px minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:12px 0;border-top:1px solid #d9dfe9}
+.jobs-pop li:first-child{border-top:0}
+.jobs-pop .jobs-sub,.top .jobs-pop .jobs-sub{grid-column:2/-1;display:block;overflow:hidden;text-overflow:ellipsis}
+.top .jobs-pop li>span:not(.jobs-sub){white-space:normal}
+.jobs-ask{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;padding:6px 0 4px}
+.jobs-ask p{flex:1 1 100%;margin:0;line-height:1.7}
+/* 幅が足りないときは、帯のすぐ下に 1 行で出す */
+@media (max-width:1060px){
+.top:has(.jobs){height:auto;flex-wrap:wrap;row-gap:0}
+.top:has(.jobs)>.brand,.top:has(.jobs)>.org,.top:has(.jobs)>nav>*{min-height:60px}
+.top:has(.jobs)>.org{margin-left:auto}
+.dr-top:has(.jobs){height:auto;flex-wrap:wrap;row-gap:0;padding-bottom:0}
+.jobs{order:4;flex:1 1 100%;min-height:52px;margin:0 -16px;padding:0 16px;border-radius:0}
+.jobs.is-end{padding-right:8px}
+.jobs-x{flex:1}
+.jobs .jobs-go,.top .jobs .jobs-go,.dr-top .jobs .jobs-go{min-height:44px}
+.jobs-more{min-height:44px}
+.jobs-pop{left:8px;right:8px;top:calc(100% + 4px);width:auto}
+}
+@media (max-width:760px){.top:has(.jobs)>.brand,.top:has(.jobs)>.org,.top:has(.jobs)>nav>*{min-height:44px}.dr-top:has(.jobs){padding-bottom:0}}
+@media print{.jobs{display:none!important}}

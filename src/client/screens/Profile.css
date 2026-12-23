@@ -1,0 +1,51 @@
+/* 団体の情報 */
+.pf-note{margin:2px 0 0}
+.pf-private{margin:0}
+.pf-texts{display:flex;flex-direction:column;gap:20px}
+.pf-fld{display:flex;flex-direction:column;gap:6px}
+.pf-fld textarea,.pf-fld input{box-sizing:border-box;width:100%;font-family:inherit;font-size:16px;line-height:1.7;color:inherit;border:1px solid #74809b;border-radius:6px;background:#fff;padding:10px 12px}
+/* 読み取った文が長くても、欄の中で隠れないように伸ばす (対応していないブラウザでは rows の高さ) */
+.pf-fld textarea{resize:vertical;field-sizing:content}
+.pf-fld textarea[rows="2"]{min-height:76px}.pf-fld textarea[rows="3"]{min-height:104px}.pf-fld textarea[rows="4"]{min-height:131px}.pf-fld textarea[rows="5"]{min-height:158px}
+.pf-fld textarea:focus-visible{outline:3px solid #4f74d9;outline-offset:2px}
+.pf-fld input{height:44px}
+.pf-fld ::placeholder{color:#5f6b86;opacity:1}
+.pf-list{padding-top:10px}
+.pf-act{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:14px;align-items:start;padding:13px 0;border-top:1px solid #d9dfe9}
+/* 事業・実績の 1 件のうち、チェックを押す所。「修正」と入力欄はこの外に置く */
+.pf-pick{display:grid;grid-template-columns:20px minmax(0,1fr);gap:14px;cursor:pointer;overflow-wrap:anywhere}
+.pf-pick input{width:18px;height:18px;margin:4px 0 0;accent-color:#1c2f6b}
+.pf-stage{text-align:right}
+.pf-none{margin:0;padding-top:12px;border-top:1px solid #d9dfe9}
+.pf-track{grid-template-columns:minmax(0,1fr) auto}.pf-track .st{gap:6px}
+.pf-quote{font-size:13px}
+.pf-from{white-space:pre-line}
+.pf-act.is-open{grid-template-columns:minmax(0,1fr)}
+.pf-fields{display:flex;flex-direction:column;gap:12px;overflow-wrap:anywhere}
+.pf-act .pf-fields{padding-left:34px}
+.pf-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px}.pf-head h1{min-width:0;overflow-wrap:anywhere}
+.pf-head+.sub+.pf-fields{margin-top:14px}
+.pf-ask{margin:2px 0 14px}
+.pf-h3{font-size:15px;margin:18px 0 6px}
+.pf-h3.is-absent{margin-top:26px}
+.pf-h3+.pf-ask{margin:0 0 8px}
+.pf-got{padding:12px 0;border-top:1px solid #d9dfe9;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center}
+.pf-got-v{display:flex;flex-direction:column;align-items:flex-start;gap:2px;overflow-wrap:anywhere}
+.pf-v{font-size:15px;font-weight:600}
+.pf-unsure{font-size:13px}
+.pf-link{font-size:14px;color:#1c2f6b;background:none;border:0;padding:0 4px;min-height:40px;text-decoration:underline;text-underline-offset:3px}
+.pf-link:hover{color:#12204d;text-decoration-thickness:2px}
+.pf-got-v .pf-link{padding:0}
+.pf-act>.pf-link,.pf-head>.pf-link{flex:none;min-height:24px;padding:0 0 0 6px}
+.pf-acts{display:flex;gap:16px}.pf-acts .pf-link{padding:0}
+.pf-bar{display:flex;gap:2px;height:10px;margin:6px 0 8px}
+.pf-bar span{flex:0 1 0;min-width:0}
+.pf-bar .is-match{background:#1c2f6b}.pf-bar .is-undecided{background:#ffe14d}.pf-bar .is-advance{background:#74809b}.pf-bar .is-excluded{background:#c3ccdb}
+.pf-counts{display:flex;justify-content:space-between;padding-bottom:14px}
+.pf-counts.is-four{display:grid;grid-template-columns:1fr 1fr}
+.pf-counts strong{font-size:16px;font-variant-numeric:tabular-nums}
+.pf-go{width:100%}
+.pf-go.is-off,.pf-go.is-off:hover{background:#d9dfe9;border-color:#d9dfe9;color:#4a5672;cursor:not-allowed}
+.pf-why{margin:8px 0 0}
+/* 狭い幅では、段階を内容の下に置き、「修正」を指で押せる高さにする */
+@media (max-width:760px){.pf-act{grid-template-columns:minmax(0,1fr) auto}.pf-stage{grid-area:2/1;padding-left:34px;text-align:left;margin-top:-10px}.pf-stage:empty{display:none}.pf-act>.pf-link{grid-area:1/2;min-height:40px;margin-top:-8px}.pf-head>.pf-link{min-height:40px}}

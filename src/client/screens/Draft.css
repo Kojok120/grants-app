@@ -1,0 +1,110 @@
+/* 応募書類の下書き */
+.dr-top{position:sticky;top:0;z-index:2;height:60px;box-sizing:border-box;display:flex;align-items:center;gap:20px;padding:0 20px;background:#fff;border-bottom:1px solid #c3ccdb}
+.dr-top a{display:flex;align-items:center;gap:6px;min-height:44px;min-width:0;text-decoration:none}.dr-top a svg{flex:none}
+.dr-top-nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dr-top h1{font-size:16px;white-space:nowrap}
+.dr-top-d{color:#4a5672;white-space:nowrap}
+.dr-word{position:relative;margin-left:auto}.dr-word .btn{min-height:40px;padding:0 16px}
+.dr-word-ng{position:absolute;right:0;top:48px;box-sizing:border-box;width:340px;max-width:calc(100vw - 32px);padding:12px 16px;background:#fff;border:1px solid #74809b;border-radius:6px;box-shadow:0 2px 8px rgba(23,32,46,.2)}
+.dr-cols{display:grid;grid-template-columns:212px minmax(0,1fr) 400px;align-items:start}
+.dr-cols textarea:focus-visible,.dr-cols [tabindex]:focus-visible{outline:3px solid #4f74d9;outline-offset:2px}
+.dr-cols .dr-box textarea:focus-visible,.dr-cols .dr-paper:focus-visible,.paper:focus-visible{outline:0}
+.dr-cols [id]{scroll-margin-top:84px}
+/* 目次 */
+.dr-toc{position:sticky;top:60px;box-sizing:border-box;max-height:calc(100vh - 60px);overflow-y:auto;padding:24px 8px 24px 14px}
+.dr-toc-h{display:flex;justify-content:space-between;align-items:baseline;padding:0 10px 8px}
+.dr-toc button,.dr-trow{display:grid;box-sizing:border-box;grid-template-columns:20px 1fr auto;gap:6px;align-items:baseline;width:100%;text-align:left;border:0;background:none;color:#141c33;font-size:14px;line-height:1.5;padding:9px 10px;border-radius:5px}
+.dr-toc button:hover{background:#d2dae7}
+.dr-trow{grid-template-columns:20px 1fr 22px;align-items:center}
+.dr-trow.is-done{color:#4a5672}.dr-trow.is-now{font-weight:700}.dr-trow.is-todo{color:#4a5672}
+.dr-need{font-size:12px;font-weight:600;background:#ffe14d;min-width:12px;text-align:center;padding:1px 4px;white-space:nowrap}
+/* 書類 */
+.dr-paper{box-sizing:border-box;max-width:700px;margin:0 auto;background:#fff;padding:52px 60px 64px;box-shadow:0 0 0 1px #c3ccdb,0 1px 3px rgba(23,32,46,.12)}
+.dr-doc{font-family:'BIZ UDPMincho','Yu Mincho','Hiragino Mincho ProN',serif;font-size:16px;line-height:2;margin:0;text-align:justify;overflow-wrap:anywhere}
+.dr-h{font-size:20px;font-weight:700;line-height:1.6;margin:0;text-wrap:balance;text-spacing-trim:trim-start;word-break:auto-phrase;overflow-wrap:anywhere}
+.dr-blank{font-family:'IBM Plex Sans JP','Hiragino Sans','Yu Gothic',Meiryo,sans-serif;font-size:14px;font-weight:600;background:#ffe14d;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.dr-h .dr-blank{font-size:inherit}.dr-ans .dr-blank{font-size:13px}
+.dr-blank.is-short{white-space:nowrap}
+/* 【】は、コピーと読み上げには残し、画面では見せない */
+.dr-br{font-size:0}
+.dr-head{display:flex;flex-direction:column;gap:22px;padding-bottom:34px;border-bottom:1px solid #c3ccdb}
+.dr-lab{display:flex;justify-content:space-between;font-size:13px;color:#4a5672;padding-bottom:4px}
+.dr-sec{padding-top:40px;display:flex;flex-direction:column;gap:20px}
+.dr-chg{position:relative}
+.dr-chg:before{content:'';position:absolute;left:-24px;top:4px;bottom:8px;width:3px;background:#1c2f6b}
+.dr-tag{font-size:13px;color:#4a5672;padding-top:2px}
+.dr-foot{display:flex;flex-wrap:wrap;gap:0 16px;align-items:flex-start;justify-content:space-between;padding-top:4px}
+.dr-src{flex:1 1 240px;min-width:0;font-size:13px;color:#4a5672;line-height:1.7}
+.dr-src summary{cursor:pointer;width:fit-content;padding:4px 0}
+.dr-src-g{padding:8px 0 0 14px;overflow-wrap:anywhere}.dr-src-g:last-child{padding-bottom:8px}
+.dr-acts{display:flex;gap:16px;margin-left:auto}
+.dr-act{font-size:13px;color:#1c2f6b;background:none;border:0;padding:5px 0;min-height:30px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.dr-act:disabled{color:#5f6b86;text-decoration:none;cursor:default}
+.dr-prev{background:#eef2f8;padding:8px 16px 12px;margin:4px 0 8px}.dr-prev .dr-doc{font-size:15px;line-height:1.9;color:#4a5672}
+.dr-flag{display:flex;gap:8px;align-items:flex-start;font-size:13px;padding-top:4px}.dr-flag .mark{flex:none}.dr-flag>div{min-width:0;overflow-wrap:anywhere}
+.dr-check{margin-top:44px;padding-top:26px;border-top:1px solid #c3ccdb}
+.dr-check h2{font-size:16px;padding-bottom:8px}
+.dr-check ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;line-height:1.75}
+.dr-re{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-top:36px}
+.dr-notices{display:flex;flex-direction:column;gap:10px}.dr-notices:not(:empty){padding-bottom:28px}
+/* 知らせ。黄は入力や確認が必要なものだけに使うので、薄い青の地で示す */
+.dr-notice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 20px;padding:12px 16px;background:#eef2f8;border-radius:6px}
+.dr-notice>:first-child{flex:1 1 240px}
+.dr-confirm{flex:1 1 100%}.dr-confirm p{margin:0 0 10px}
+.dr-btns{display:flex;flex-wrap:wrap;gap:8px}
+.dr-none{display:flex;flex-direction:column;align-items:flex-start;gap:18px}.dr-none p{margin:0}.dr-none .dr-notice{align-self:stretch}.dr-none-h{font-size:26px}
+.dr-small{min-height:40px}
+.dr-jump{display:none}
+/* 作っている途中 */
+.dr-status{display:grid;grid-template-columns:18px minmax(0,1fr) auto;align-items:center;gap:2px 10px;padding:12px 16px;background:#eef2f8;border-radius:6px}
+.dr-status .btn{grid-row:1/3;grid-column:3;padding:0 14px}
+.dr-status-2{grid-column:2;color:#4a5672;font-size:13px}
+.dr-status .wait-spin,.dr-pend .wait-spin{width:16px;height:16px;color:#4a5672}
+.dr-note{margin:10px 0 0}.dr-note~.dr-head{padding-top:28px;padding-bottom:20px}
+.dr-note~.dr-sec{padding-top:30px;gap:14px}
+/* 右の欄 */
+.dr-ai{position:sticky;top:60px;height:calc(100vh - 60px);min-height:0;box-sizing:border-box;border-left:1px solid #c3ccdb;background:#fff;display:flex;flex-direction:column}
+.band~.dr-cols>.dr-ai{height:calc(100vh - 105px);box-shadow:0 45px 0 #fff,-1px 45px 0 #c3ccdb}
+.dr-ai-h{padding:18px 22px 14px;border-bottom:1px solid #d9dfe9}.dr-ai-h h2{font-size:16px}.dr-ai-h p{margin:3px 0 0;color:#4a5672}
+/* 高さが足りないときは、返事の欄を先に縮め、それでも足りなければ入力欄の側を縦に送れるようにする (送信に届かなくならないように) */
+/* 下から積むので、開いたときも返事が届いたときも、最後の返事が見える */
+.dr-log{flex:1 1 0;min-height:0;overflow-y:auto;display:flex;flex-direction:column-reverse}
+.dr-log-in{padding:20px 22px;display:flex;flex-direction:column;gap:20px;line-height:1.75}
+.dr-turn{display:flex;flex-direction:column;gap:20px}
+.dr-ans{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.dr-ans ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.dr-me{align-self:flex-end;max-width:86%;border-right:3px solid #141c33;padding:2px 14px 2px 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.dr-me-f{font-size:13px;font-weight:600}.dr-me-f+:not(.dr-me-f){margin-top:8px}
+.dr-pend{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:2px 10px;align-items:start}.dr-pend .wait-spin{margin-top:4px}.dr-pend .btn{padding:0 14px}
+.dr-ask{flex:0 1 auto;min-height:0;overflow-y:auto;padding:12px 22px 20px;display:flex;flex-direction:column;gap:10px}
+.dr-chips{display:flex;flex-wrap:wrap;gap:4px 16px}
+.dr-box{border:1px solid #74809b;border-radius:8px;background:#fff;display:flex;flex-direction:column}
+.dr-box:focus-within{border-color:#1c2f6b;box-shadow:0 0 0 1px #1c2f6b}
+.dr-box textarea{border:0;outline:none;resize:none;font:inherit;font-size:16px;line-height:1.6;color:inherit;background:none;padding:12px 14px 4px;field-sizing:content;min-height:93px;max-height:220px;box-sizing:border-box;width:100%}
+.dr-box textarea::placeholder{color:#4a5672;font-size:14px}
+.dr-send{display:flex;align-items:center;justify-content:flex-end;padding:4px 8px 8px 6px}
+/* 添付した資料 */
+.dr-file{position:relative;display:inline-flex;align-items:center;gap:6px;min-height:40px;margin-right:auto;padding:0 10px;font-size:14px;font-weight:600;border-radius:6px;cursor:pointer}
+.dr-file:hover{background:#eef2f8}.dr-file:focus-within{outline:3px solid #4f74d9;outline-offset:2px}
+.dr-file.is-off{color:#4a5672;background:none;cursor:default}
+.dr-file input{position:absolute;width:1px;height:1px;opacity:0}
+.dr-files{list-style:none;margin:0;padding:10px 14px 0;display:flex;flex-direction:column;gap:6px;max-height:220px;overflow-y:auto}
+.dr-files li{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#eef2f8;border-radius:4px;padding:4px 10px}.dr-files li>div{min-width:0}
+.dr-files .dr-act{flex:none}
+.dr-file-nm{font-size:13px;font-weight:600;line-height:1.5;overflow-wrap:anywhere}
+.dr-file-sub{display:flex;align-items:center;gap:6px;font-size:12px;color:#4a5672}.dr-file-sub .wait-spin{width:12px;height:12px}
+.dr-files-cut{margin:0;padding:8px 14px 0;font-size:13px}
+.dr-attach-note{margin:0;line-height:1.6}
+.dr-fails{display:flex;flex-direction:column;gap:10px}.dr-fails strong{overflow-wrap:anywhere}
+.dr-box.is-off{border-color:#c3ccdb;background:#f4f6fa}.dr-box .btn:disabled{color:#4a5672;background:#d9dfe9;border-color:#d9dfe9;cursor:default}
+@media (max-width:1060px){
+.dr-top{position:static;height:auto;flex-wrap:wrap;gap:0 16px;padding:6px 16px 10px}.dr-top a{flex:1 1 100%}.dr-word .btn{min-height:44px}
+.dr-cols{display:block}.dr-cols [id]{scroll-margin-top:16px}
+.dr-toc{position:static;max-height:none;background:#fff;border-bottom:1px solid #c3ccdb;padding:16px 8px 12px}
+.dr-toc-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr))}.dr-toc button,.dr-trow{min-height:44px;align-items:center;padding:4px 10px}
+.dr-paper{padding:32px 34px}
+.dr-act,.dr-src summary{min-height:44px;box-sizing:border-box;padding-top:10px;padding-bottom:10px}
+.dr-ai,.band~.dr-cols>.dr-ai{position:static;height:auto;box-shadow:none;border-left:0;border-top:1px solid #c3ccdb}.dr-log{flex:none;max-height:420px}.dr-ai.is-wait{display:none}
+/* 書類を読んでいるあいだ下に留まり、修正の依頼の欄に着くと書類と一緒に流れる */
+.dr-jump{display:flex;justify-content:flex-end;position:sticky;bottom:12px;max-width:700px;margin:12px auto 0;pointer-events:none}.dr-jump .btn{pointer-events:auto;box-shadow:0 2px 8px rgba(23,32,46,.3)}}
+@media (max-width:760px){.dr-paper{padding:26px 22px 34px}.dr-chg:before{left:-13px}.dr-ai-h,.dr-log-in,.dr-ask{padding-left:18px;padding-right:18px}.dr-doc{text-align:start}}
+@media print{.dr-top,.dr-toc,.dr-ai,.dr-jump,.dr-acts,.dr-re,.dr-notices,.band{display:none!important}.dr-cols{display:block}.dr-paper{box-shadow:none;padding:0;max-width:none}body{background:#fff}.dr-br{font-size:inherit}.dr-blank,.mark{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

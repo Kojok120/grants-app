@@ -1,0 +1,7 @@
+/* 見本の帯 */
+.band{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px;padding:10px 24px;background:#eef2f8;border-bottom:1px solid #c3ccdb;font-size:14px}
+.band a{font-weight:600}
+/* 帯 (高さ 45px) が上にあるとき、右の欄の下のボタンが画面の外に出ないようにする。
+   スクロールして帯が隠れた後に下に空く分は、影で欄の続きに見せる */
+@media (min-width:1061px){.band~.cols>.panel{height:calc(100vh - 105px);box-shadow:0 45px 0 #fff,-1px 45px 0 #c3ccdb}}
+@media (max-width:760px){.band{padding:10px 16px}.band a{padding:8px 0}}

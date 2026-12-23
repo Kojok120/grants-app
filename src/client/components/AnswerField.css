@@ -1,0 +1,14 @@
+/* 判定に使う項目の入力欄 */
+.af{padding:14px 0;border-top:1px solid #d9dfe9;display:flex;flex-direction:column;gap:8px}
+.af-h{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.af select,.af-count input{height:44px;box-sizing:border-box;padding:0 12px;font-size:16px;color:inherit;border:1px solid #74809b;border-radius:6px;background:#fff}
+.af select:focus-visible{outline:3px solid #4f74d9;outline-offset:2px}
+.af-select{width:100%;max-width:260px}
+.af-ym,.af-count{display:flex;align-items:center;gap:8px}
+.af-count input{width:120px;font-variant-numeric:tabular-nums}
+.af-count input[aria-invalid="true"]{border:2px solid #141c33}
+.af-error{font-size:13px;font-weight:600}
+.af-opts{display:flex;flex-wrap:wrap;gap:8px}
+.af-opts button{min-height:44px;padding:0 13px;font-size:14px;border-radius:6px;border:1px solid #74809b;background:#fff;color:#141c33}
+.af-opts button:hover{background:#eef2f8}
+.af-opts button[aria-pressed="true"]{border-color:#1c2f6b;background:#1c2f6b;color:#fff;font-weight:700}

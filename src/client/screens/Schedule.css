@@ -1,0 +1,32 @@
+/* スケジュール */
+.sch-head{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-bottom:20px}
+.sch-lead{margin:0}
+.sch-stale{padding-bottom:20px}
+.sch-h2{padding-bottom:10px}
+/* 月の帯。スマホの幅では出さない (表に同じ日程がある) */
+.sch-gantt{overflow:hidden}
+@media (max-width:760px){.sch-gantt{display:none}}
+.sch-axis{position:relative;height:28px;margin-left:256px;border-bottom:1px solid #141c33}
+.sch-axis span{position:absolute;bottom:4px;font-size:13px;color:#4a5672;white-space:nowrap}
+.sch-axis .sch-today{color:#141c33;font-weight:600;transform:translateX(-30%)}
+.sch-lane{display:flex;border-bottom:1px solid #d9dfe9}
+.sch-name{flex:0 0 256px;box-sizing:border-box;padding:11px 12px 8px 0;font-weight:600;line-height:1.45}
+.sch-track{position:relative;flex:1;min-height:56px}
+.sch-grid{position:absolute;top:0;bottom:0;width:1px;background:#d9dfe9}
+.sch-now{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#141c33}
+.sch-bar{position:absolute;top:19px;height:2px;background:#1c2f6b}
+.sch-dot{position:absolute;top:13.5px;width:13px;height:13px;margin-left:-6.5px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 2px #1c2f6b}
+.sch-dot.is-due{top:12px;width:16px;height:16px;margin-left:-8px;background:#1c2f6b;box-shadow:none}
+.sch-dot.is-pay{border-radius:0;background:#1c2f6b;box-shadow:none}
+.sch-pt{position:absolute;top:31px;font-size:12px;line-height:1.4;white-space:nowrap}
+.sch-pt.is-due{font-weight:600}
+/* 日程と注意点の表 */
+.sch-d{font-size:18px}
+.sch-dp{font-weight:600}
+.sch-sub{font-weight:400}
+.sch-notes{gap:4px}
+.sch-legend{margin:0;display:grid;gap:4px;font-size:13px}
+.sch-legend>div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px}
+.sch-legend dt{font-weight:600}.sch-legend dd{margin:0;color:#4a5672}
+.sch-check{margin:8px 0 14px}
+@media (max-width:760px){.sch-legend{gap:8px}.sch-legend>div{grid-template-columns:1fr;gap:0}}

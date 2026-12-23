@@ -1,0 +1,58 @@
+/* おすすめの制度。結果 (.prog・.go) と、選んでいるあいだ (.live・.picks・.why) */
+.pl-h1{outline:none}
+.pl-head{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;padding-bottom:18px}
+.pl-head>div{flex:1 1 320px}
+.pl-order{margin:4px 0 0}
+.pl-h2{padding-bottom:10px}
+.pl-lead{margin:0}
+.pl-none{display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.pl-acts{display:flex;flex-wrap:wrap;gap:8px}
+/* 結果の上の知らせ。黄は準備が必要なものだけに使うので、薄い青の地で示す */
+.pl-notice{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px 16px;background:#eef2f8;border-radius:6px}
+.pl-notice>.st{flex:1 1 320px}
+.pl-prog{display:grid;grid-template-columns:132px minmax(0,1.25fr) minmax(0,1fr) 150px;gap:28px;padding:24px 0;border-top:1px solid #141c33}
+.pl-prog+.pl-prog{border-top-color:#c3ccdb}
+.pl-prog ul{margin:0;padding-left:18px}.pl-prog dl,.pl-prog dd{margin:0}.pl-prog dt{font-size:13px;color:#4a5672}.pl-prog dd+dt{padding-top:14px}
+/* 応募までに準備すること。1 項目を 1 行にし、右に「入力」か「修正」を置く */
+.pl-needs{display:flex;flex-direction:column}
+.pl-need{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:start;padding:8px 0;border-bottom:1px solid #d9dfe9}
+.pl-need.is-open{grid-template-columns:minmax(0,1fr)}
+.pl-need .mark{line-height:1.7}
+.pl-need,.pl-text{overflow-wrap:anywhere}.pl-text{white-space:pre-line}
+.pl-in{font-size:14px;color:#1c2f6b;background:none;border:0;padding:0 2px;min-height:26px;text-decoration:underline;text-underline-offset:3px;justify-self:start;align-self:start}
+.pl-in:hover{color:#12204d;text-decoration-thickness:2px}
+.pl-need textarea{box-sizing:border-box;width:100%;min-height:104px;font-family:inherit;font-size:16px;line-height:1.7;color:inherit;background:#fff;border:1px solid #74809b;border-radius:6px;padding:10px 12px;resize:vertical;field-sizing:content}
+.pl-need textarea:focus-visible{outline:3px solid #4f74d9;outline-offset:2px}
+.pl-need .af{padding:0;border-top:0;gap:4px}.pl-need .af-opts{padding:4px 0}.pl-need .af-opts button{flex:1}
+.pl-need .af-ym{flex-wrap:wrap}.pl-need .af-count input{min-width:0}
+/* 「反映する」の途中で折り返さない (折り返すのは wbr の所だけ) */
+.pl-put{word-break:keep-all}
+.pl-needs>.btn{margin-top:8px;white-space:normal;line-height:1.4;padding:8px 10px}.pl-needs+.pl-lacking{margin-top:8px}
+.pl-date{font-size:25px;line-height:1.3}
+.pl-name{font-size:20px}
+.pl-main{gap:10px}
+.pl-case+.pl-case,.pl-case+.pl-results{padding-top:10px}
+.pl-go{display:flex;flex-direction:column;gap:8px}.pl-go .btn{white-space:normal;line-height:1.4;padding:8px 10px}
+.pl-go .btn:disabled,.pl-needs>.btn:disabled{background:#d9dfe9;border-color:#d9dfe9;color:#4a5672;cursor:not-allowed}
+.pl-what{font-weight:400}
+/* 制度名は「制度を探す」と同じく下線を付けず、公式ページへのリンク (団体名) と見分ける */
+.pl-link{text-decoration:none}.pl-link:hover{text-decoration:underline}
+.pl-award{display:inline-block}
+.pl-reasons{margin:6px 0 0;padding-left:1.2em;font-weight:400;font-size:13px}
+.pl-lacking{margin:0;padding-left:1.2em}
+.pl-more>td{border-bottom:0;padding-bottom:0}
+@media (max-width:1000px){.pl-prog{grid-template-columns:1fr;gap:14px}.pl-go{flex-direction:row;flex-wrap:wrap}.pl-go .btn{padding:8px 22px}}
+/* 狭い幅では「入力」「修正」「閉じる」を指で押せる高さにする */
+@media (max-width:760px){.pl-in{min-height:40px}.pl-need>span+.pl-in{margin-top:-8px}.t .pl-more{border-bottom:0;padding-bottom:0}}
+/* 選んでいるあいだ */
+.pl-wait{display:grid;grid-template-columns:minmax(0,400px) minmax(0,1fr);gap:48px;align-items:start}
+.pl-live{display:flex;flex-direction:column;gap:6px}
+.pl-grp{font-size:13px;font-weight:700;color:#4a5672;margin-top:16px;padding-bottom:4px;border-bottom:1px solid #d9dfe9}
+.pl-grp:first-child{margin-top:0}
+.pl-why{display:flex;flex-direction:column;gap:6px;line-height:1.8}.pl-why p{margin:0}
+.pl-picks{list-style:none;margin:0;padding:0}
+.pl-picks li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:4px 10px;padding:12px 0;border-bottom:1px solid #eef2f8}
+.pl-no{font-weight:700;font-variant-numeric:tabular-nums;color:#4a5672}
+.pl-nm{font-weight:700;font-size:15px}
+.pl-rs{grid-column:2}
+@media (max-width:900px){.pl-wait{grid-template-columns:1fr;gap:32px}}

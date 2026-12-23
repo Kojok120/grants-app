@@ -1,0 +1,8 @@
+/* 下の帯 */
+/* 中身が短い画面でも、帯を画面の下端に置く */
+.page{display:flex;flex-direction:column}
+/* 右の欄 (.panel・.dr-ai) は position:sticky で、見本の帯があるときは下に 45px の影を伸ばす。その上に重ねて、影で隠れないようにする */
+.sitefoot{position:relative;z-index:1;box-sizing:border-box;margin-top:auto;min-height:48px;display:flex;align-items:center;gap:4px 24px;flex-wrap:wrap;padding:0 24px;border-top:1px solid #c3ccdb;background:#fff;font-size:13px;color:#4a5672}
+.sitefoot a,.sitefoot span[aria-current]{display:flex;align-items:center;min-height:44px}
+@media (max-width:760px){.sitefoot{padding:0 18px 12px}}
+@media print{.page{display:block}.sitefoot{display:none}}

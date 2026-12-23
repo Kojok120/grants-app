@@ -1,0 +1,24 @@
+/* 制度の詳細 */
+.dtl-back{display:inline-flex;align-items:center;gap:6px;padding-bottom:8px;text-decoration:none}
+.dtl-kv{margin-top:16px;border-top:1px solid #141c33}
+.dtl-kv tbody th{font-weight:400;color:#4a5672}
+.dtl-big{font-size:16px}
+.dtl-h2{padding-bottom:8px}
+.dtl-verdict{margin:0 0 12px}
+.dtl-cond tbody th{font-weight:400}
+.dtl-check{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 16px;margin:14px 0 0;font-size:13px}
+.dtl-check dt{color:#4a5672}
+.dtl-check dd{margin:0}
+.dtl-check a{word-break:break-all}
+.dtl-panel-h{padding-bottom:12px}
+.dtl-item{padding:13px 0;margin:0}
+.dtl-panel section+section{padding-top:20px}
+/* 提出前の確認事項が無い制度でも、ボタンを同じ場所 (欄の一番下) に置く。欄が下に回る幅では、空の余白を作らない */
+@media (max-width:1060px){.dtl-panel{min-height:0}}
+.dtl-foot{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+.dtl-foot .btn{width:100%}
+.dtl-stale{margin:0 0 8px}
+.dtl-case{padding:14px 0;gap:4px}
+.dtl-case-h{display:flex;justify-content:space-between;gap:16px}
+.dtl-fact{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:24px;padding:13px 0}
+@media (max-width:900px){.dtl-fact{grid-template-columns:1fr;gap:4px}}
