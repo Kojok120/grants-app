@@ -1,4 +1,4 @@
-// History API だけの小さな切り替え。パスは routes の 7 画面
+// History API だけの小さな切り替え。パスは parse の画面だけ
 import { useEffect, useState } from "preact/hooks";
 
 export type Route =
@@ -10,6 +10,7 @@ export type Route =
 	| { name: "schedule" }
 	| { name: "draft"; id: string }
 	| { name: "about" }
+	| { name: "terms" }
 	| { name: "notFound" };
 
 export function parse(path: string): Route {
@@ -20,6 +21,7 @@ export function parse(path: string): Route {
 	if (p === "/search") return { name: "search" };
 	if (p === "/schedule") return { name: "schedule" };
 	if (p === "/about") return { name: "about" };
+	if (p === "/terms") return { name: "terms" };
 	const d = /^\/programs\/([\w-]+)$/.exec(p);
 	if (d?.[1]) return { name: "detail", id: d[1] };
 	const w = /^\/programs\/([\w-]+)\/draft$/.exec(p);

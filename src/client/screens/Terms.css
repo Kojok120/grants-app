@@ -1,0 +1,10 @@
+/* 制度のデータの項目 */
+.tm-lead{margin:8px 0 0;font-size:15px;line-height:1.8}.tm-lead+.tm-lead{margin-top:4px}
+.tm-sec{display:flex;flex-direction:column;gap:12px}
+.tm-sec p{margin:0;line-height:1.8;overflow-wrap:anywhere}.tm-sec td{overflow-wrap:anywhere}
+.tm-names{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+/* URL の # で開いた行と項目。下線は上の帯の選択中と同じ */
+.tm-hit>*{background:#eef2f8}
+.tm-hit>th{box-shadow:-12px 0 0 #eef2f8,1px 0 0 #eef2f8}.tm-hit>td:last-child{box-shadow:12px 0 0 #eef2f8}
+.tm-names [aria-current]{padding-bottom:3px;margin-bottom:-3px;box-shadow:inset 0 -3px 0 #1c2f6b}
+@media (max-width:760px){.tm-hit{background:#eef2f8;box-shadow:-12px 0 0 #eef2f8,12px 0 0 #eef2f8}.tm-hit>th,.tm-hit>td:last-child{box-shadow:none}}

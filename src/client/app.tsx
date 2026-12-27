@@ -13,6 +13,7 @@ import { Plan } from "./screens/Plan.tsx";
 import { Profile } from "./screens/Profile.tsx";
 import { Schedule } from "./screens/Schedule.tsx";
 import { Search } from "./screens/Search.tsx";
+import { Terms } from "./screens/Terms.tsx";
 import { useSampleTrial } from "./store.ts";
 
 export function App() {
@@ -38,6 +39,8 @@ export function App() {
 				return <Draft key={`${who} ${route.id}`} id={route.id} onCreating={setCreating} />;
 			case "about":
 				return <About />;
+			case "terms":
+				return <Terms />;
 			case "notFound":
 				return <NotFound />;
 		}

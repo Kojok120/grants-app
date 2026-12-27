@@ -4,21 +4,11 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { accountProblems, termsProblems } from "../scripts/check-publish.ts";
 import { ProgramsFileSchema, type Program } from "../src/shared/programs.ts";
+import { parseCsv } from "./csv.ts";
 
 const read = (path: string): string => readFileSync(new URL(`../${path}`, import.meta.url), "utf8");
 const { programs } = ProgramsFileSchema.parse(JSON.parse(read("src/data/programs.json")));
 const STATE = { checked: "公式ページで確認", partial: "一部を公式ページで確認", unchecked: "公式ページで未確認", none: "公式ページに条件の記載なし" };
-
-/** RFC 4180 の CSV を読む */
-function parseCsv(text: string): string[][] {
-	const rows: string[][] = [[]];
-	for (const [, quoted, plain, end] of text.matchAll(/(?:"((?:[^"]|"")*)"|([^",\r\n]*))(,|\r\n|$)/g)) {
-		rows.at(-1)?.push(quoted?.replaceAll('""', '"') ?? plain ?? "");
-		if (end === "\r\n") rows.push([]);
-		else if (end === "") break;
-	}
-	return rows.filter((r) => r.length > 1);
-}
 
 const csv = read("public/data/programs.csv");
 const [head = [], ...body] = parseCsv(csv.replace(/^\uFEFF/, ""));

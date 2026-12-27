@@ -183,6 +183,7 @@ function Reuse() {
 						<a href="/data/programs.jsonld" download="programs.jsonld">
 							JSON-LDをダウンロード
 						</a>
+						<a href="/terms">データの項目の意味</a>
 						<Out href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0の説明</Out>
 					</span>
 				</Item>
